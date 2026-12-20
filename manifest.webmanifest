@@ -1,7 +1,7 @@
 {
   "name": "Trophäen",
   "short_name": "Trophäen",
-  "description": "Trophäen und Erfolge abhaken, mit Notizen und Anleitungen",
+  "description": "Spielebibliothek im Regal und Trophäenlisten zum Abhaken, mit Notizen und Anleitungen",
   "lang": "de",
   "start_url": "./",
   "scope": "./",
