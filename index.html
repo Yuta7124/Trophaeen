@@ -308,7 +308,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .cbk{display:block;margin-bottom:.35em;color:var(--acc,#ff9ec4);font:900 1.45em/1.02 Archivo,sans-serif;font-stretch:78%;letter-spacing:.06em;text-transform:uppercase}
 .cbd{margin:0;hyphens:auto}
 .cbs{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:4.5% 5% 6%}
-.cbs i{aspect-ratio:16/10;overflow:hidden;box-shadow:0 0 0 1.5px #fff}.cbs img{width:100%;height:100%;object-fit:cover;display:block}.cbs.lb img{transform:scale(1.36)}
+.cbs i{aspect-ratio:16/10;overflow:hidden;box-shadow:0 0 0 1.5px #fff}.cbs img{width:100%;height:100%;object-fit:cover;display:block}.cbs.lb img{transform:scale(1.36)}.cbh.lb img{transform:scale(1.36)}
 #artv{background:none;width:fit-content;height:fit-content;max-width:94vw;max-height:94vh;margin:auto;border-radius:10px;overflow:hidden;cursor:zoom-out}#artv img{display:block;max-width:94vw;max-height:90vh}
 .vdesc{display:flex;flex-direction:column;gap:6px}.vdesc h3{margin:0;font-size:17px;font-weight:800}.vdesc p{margin:0;line-height:1.55}
 .bk b{position:absolute;left:0;right:0;bottom:0;padding:22% 10% 9%;background:linear-gradient(transparent,rgb(0 0 0/.78));color:#fff;font:900 15px/1.1 Archivo,sans-serif;text-shadow:0 1px 3px rgb(0 0 0/.6)}
@@ -573,7 +573,7 @@ async function gameMeta(g){
 // m undefined = lädt noch, null = keine Verbindung.
 function backInner(g,m){
   const hero=m?.hero||g.img,sh=m?.shots||[];
-  return `<div class="cbh">${hero?`<img src="${esc(hero)}" alt="" style="object-position:${esc(m?.pos||'50%')} 50%">`:''}`
+  return `<div class="cbh${m?.herolb?' lb':''}">${hero?`<img src="${esc(hero)}" alt="" style="object-position:${esc(m?.pos||'50%')} 50%">`:''}`
     +`<div class="cbx ${{left:'l',bottom:'b'}[m?.box]||''}" style="--acc:${esc(m?.acc||'#ff9ec4')}"><b class="cbk">${esc(m?.head||g.name)}</b><p class="cbd">${esc(m===undefined?'Beschreibung wird geladen …':m?.text||'')}</p></div></div>`
     +(sh.length?`<div class="cbs${m.lb?' lb':''}">${sh.slice(0,3).map(u=>`<i><img src="${esc(u)}" alt=""></i>`).join('')}</div>`:'');
 }

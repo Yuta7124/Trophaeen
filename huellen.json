@@ -119,5 +119,61 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_3abc2dfc77f8bb39eb36bf37eef23b1ab021a554.600x338.jpg?t=1750784115",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_848b5bc068eddc72b4156aecd8d9346a6321bb70.600x338.jpg?t=1750784115"
   ]
+ },
+ {
+  "match": [
+   "death stranding"
+  ],
+  "head": "Verbinde Amerika",
+  "acc": "#e9c46a",
+  "text": "Nach dem Death Stranding ist Amerika zerfallen, und zwischen den Ruinen lauern unsichtbare Gestrandete Dinger. Als Bote Sam Porter Bridges trägst du Fracht durch ein zerrissenes Land, schließt die letzten Städte an das chirale Netzwerk an und bringst die Menschen wieder zusammen – mit dem kleinen BB als einzigem Schutz.",
+  "art": "https://i.pinimg.com/736x/8f/c9/8a/8fc98a6eb648edad53ac3ce66db05609.jpg",
+  "artpos": "50%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/ss_f64a1140651ff5af30eb63bb6e5b41753d00a98e.jpg?t=1793287496",
+  "herolb": true,
+  "pos": "15%",
+  "box": "right",
+  "lb": true,
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/ss_4b6d7d010d1701b2b57bf8ef1b4975a04b3d632f.600x338.jpg?t=1793287496",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/ss_0d8ccac035eb175f8f19571c45c89be6ff46c2c6.600x338.jpg?t=1793287496",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/ss_5b02880a924e3abccfad07b3cb28112e9926d65f.600x338.jpg?t=1793287496"
+  ]
+ },
+ {
+  "match": [
+   "fortnite"
+  ],
+  "head": "Landen. Looten. Bauen.",
+  "acc": "#7fd6ff",
+  "text": "100 Spieler springen aus dem Kampfbus über einer Insel ab, die mit jeder Season anders aussieht. Waffen finden, Deckung bauen, vor dem Sturm fliehen – bis nur noch einer oder ein Team übrig ist. Wer nicht bauen will, spielt Zero Build, und daneben warten LEGO Fortnite, Rocket Racing, Fortnite Festival und unzählige Inseln aus dem Kreativmodus.",
+  "art": "https://i.pinimg.com/736x/04/f3/ae/04f3ae492f0d76dce4b5ab22a9adec18.jpg",
+  "artpos": "50%",
+  "hero": "https://image.api.playstation.com/vulcan/ap/rnd/202604/1521/2cf971e7c91a3a98ef7610c69a51fb0891536d0ff252acf2.jpg?w=900&thumb=false",
+  "pos": "40%",
+  "box": "right",
+  "shots": [
+   "https://image.api.playstation.com/vulcan/ap/rnd/202311/3018/aec6384fa65e1c8bdaea54be563e91b68d48dbb1f1a24c18.jpg?w=400&thumb=false",
+   "https://image.api.playstation.com/vulcan/ap/rnd/202612/1707/5073c7ae85405f161d57a48ce147c58758ac5f7795cb4690.jpg?w=400&thumb=false",
+   "https://image.api.playstation.com/vulcan/ap/rnd/202604/1521/4569041f9aaefde9b520dd19096045ecac9ce4845137a9d7.jpg?w=400&thumb=false"
+  ]
+ },
+ {
+  "match": [
+   "moon sweepers"
+  ],
+  "head": "Ein ganzer Mond voll Staub",
+  "acc": "#ffa94d",
+  "text": "Irgendwer muss den Mond ja putzen. Ihr fangt mit einer Zahnbürste an, kehrt Mondstaub zusammen und macht ihn zu Geld. Vom Gewinn gibt es bessere Besen, größere Behälter und am Ende ganze Kehrmaschinen – im Koop mit bis zu 16 Leuten, solange auch wirklich alle mit anpacken.",
+  "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b/ss_cdc8a6a06cf8d682b5e9b5cd2d740feb913bba2b.jpg?t=1797545746",
+  "artpos": "60%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/63b9ea049e9f963379a0c671043965a8241818f9/ss_63b9ea049e9f963379a0c671043965a8241818f9.jpg?t=1797545746",
+  "pos": "55%",
+  "box": "left",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/6985c316ef6f0988ea33b17954c097268134e3d1/ss_6985c316ef6f0988ea33b17954c097268134e3d1.600x338.jpg?t=1797545746",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076/ss_e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076.600x338.jpg?t=1797545746",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/97f7ee1528784482fe81959261e1763fccede379/ss_97f7ee1528784482fe81959261e1763fccede379.600x338.jpg?t=1797545746"
+  ]
  }
 ]
