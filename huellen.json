@@ -27,7 +27,7 @@
   "head": "Erhebe dich, Befleckter",
   "acc": "#e9c46a",
   "text": "Einst wurde dein Geschlecht aus dem Zwischenland verbannt – nun ruft dich die Gnade zurück. Durchstreife eine riesige offene Welt voller Ruinen, Drachen und Halbgötter, entreiße ihnen die Großen Runen und werde zum Eldenfürsten. Ob mit Klinge, Zauber oder Geisterasche: Wie du kämpfst, entscheidest du.",
-  "art": "https://i.pinimg.com/736x/38/44/54/384454331ddcd4a3e01d1dbe06c35af8.jpg",
+  "art": "https://i.pinimg.com/736x/1f/52/02/1f5202c70d77e3f6feb4fee86293b560.jpg",
   "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_hero.jpg?t=1790290043",
   "pos": "46%",
   "box": "right",
@@ -58,5 +58,66 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/9732214efafbe68e6618806556cd448578217a04/ss_9732214efafbe68e6618806556cd448578217a04.600x338.jpg?t=1774022345"
   ],
   "artpos": "50%"
+ },
+ {
+  "match": [
+   "wolfenstein the new order",
+   "wolfenstein new order",
+   "the new order"
+  ],
+  "head": "Die Welt gehört dem Regime",
+  "acc": "#ff5a4a",
+  "text": "1946 endet der Angriff auf die Festung von General Totenkopf für B.J. Blazkowicz beinahe tödlich. Als er 14 Jahre später erwacht, hat das Regime den Krieg gewonnen und beherrscht die Welt. Mit einer kleinen Widerstandsgruppe nimmt B.J. den Kampf wieder auf – von Berlin bis hinauf zum Mond.",
+  "art": "https://i.pinimg.com/736x/be/67/be/be67be5c8fb856596f8829287c770f19.jpg",
+  "artpos": "50%",
+  "hero": "https://i.pinimg.com/736x/9b/6d/d8/9b6dd89afa0a239210c8f0deb6f104a8.jpg",
+  "pos": "30%",
+  "box": "right",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201810/ss_5a2e74c1d7290052d36a340fd22b350690e20069.600x338.jpg?t=1750784496",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201810/ss_7ca56142f1670fd1381d6fb66f22504fb376e671.600x338.jpg?t=1750784496",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201810/ss_11710ec7eb5aa699806e725e0f59a88c4cc918c6.600x338.jpg?t=1750784496"
+  ]
+ },
+ {
+  "match": [
+   "wolfenstein the old blood",
+   "wolfenstein old blood",
+   "the old blood"
+  ],
+  "head": "Die Burg ruft",
+  "acc": "#ff5a4a",
+  "text": "1946, kurz vor dem großen Angriff: B.J. Blazkowicz soll sich in Burg Wolfenstein schleichen und herausfinden, wo sich General Totenkopf versteckt. Doch die Mission geht schief – und im nahen Wulfburg graben Helga von Schabbs' Leute etwas aus, das besser für immer verborgen geblieben wäre.",
+  "art": "https://i.pinimg.com/736x/7d/63/ae/7d63ae35f63c1fde860c341df555f995.jpg",
+  "artpos": "50%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/ss_3896c9e33382a9fa01e77e117276cc6747acea10.jpg?t=1750784023",
+  "pos": "55%",
+  "box": "right",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/ss_9b11ca32b4d911518a1a8739b37821e4edd93568.600x338.jpg?t=1750784023",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/ss_dd8d0a9a8a012ec1324d9775e15651628fb5a502.600x338.jpg?t=1750784023",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/ss_01ec432da051cd7af48cdfbb518f5fd992a5b9dd.600x338.jpg?t=1750784023"
+  ]
+ },
+ {
+  "match": [
+   "wolfenstein ii",
+   "wolfenstein 2",
+   "the new colossus",
+   "new colossus"
+  ],
+  "head": "Die zweite Revolution",
+  "acc": "#ffc93c",
+  "text": "Nach dem Sieg über Totenkopf kehrt B.J. schwer verwundet in die besetzten USA zurück. Mit der Crew der Hammerfaust zieht er von Manhattan über Roswell bis nach New Orleans, um den Widerstand zu einen und die zweite amerikanische Revolution zu entfachen – gejagt von der skrupellosen Frau Engel.",
+  "art": "https://i.pinimg.com/736x/4b/be/9a/4bbe9a42f4711b600725ca5bbba9a63c.jpg",
+  "artpos": "50%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_c018a8ebefa05f2f4761cfad4d8189cbf2e31ec1.jpg?t=1750784115",
+  "pos": "30%",
+  "box": "right",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_c195852422ed8e92ffa4d68ea4bfd34291823c3e.600x338.jpg?t=1750784115",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_3abc2dfc77f8bb39eb36bf37eef23b1ab021a554.600x338.jpg?t=1750784115",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_848b5bc068eddc72b4156aecd8d9346a6321bb70.600x338.jpg?t=1750784115"
+  ]
  }
 ]

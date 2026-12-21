@@ -118,6 +118,7 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 <span class="find"><input id="q" type="search" placeholder="Spiel suchen …" aria-label="Spiel suchen" autocomplete="off"><select id="pf" aria-label="Plattform"><option value="">Alle Plattformen</option><option>Steam</option><option>Epic Games</option><option>Switch</option><option>Switch 2</option><option>PS3</option><option>PS4</option><option>PS5</option><option>Xbox Series</option></select><button type="button" class="btn pri" id="add">+ Spiel</button></span>
 </div>
 <p class="note" id="note" role="status"></p>
+<div class="hmiss" id="hmiss" hidden></div>
 </div>
 
 <style>
@@ -295,6 +296,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .door-back{position:absolute;inset:0;transform:rotateY(180deg);border-radius:4px;background:#16181c;box-shadow:inset 0 0 0 2px #1f232a}
 .bk{position:absolute;inset:7% 9%;overflow:hidden;border-radius:2px;background:#fff5ec;box-shadow:0 2px 6px rgb(0 0 0/.5)}
 .bk img{width:100%;height:100%;object-fit:cover}
+.hmiss{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px;padding:12px 14px;border-radius:14px;background:#fff3e0;color:#5a3000}.hmiss p{margin:0;flex:1 1 240px;line-height:1.45}
 .bk.art b{display:none}.bk.art{cursor:zoom-in}.bk.lb img{transform:scale(1.36)}
 .bk:not(.art){background:linear-gradient(160deg,#e5186b,#ff8a00 70%,#2a1640)}
 /* Rückseite wie bei einer echten Hülle: großes Artwork mit Textkasten, darunter drei Bilder */
@@ -543,6 +545,8 @@ function setSt(st){
 // Sonst automatisch: Text aus der deutschen Wikipedia, Bilder vom Steam-CDN über die Steam-ID aus Wikidata (P1733).
 // Automatische Ergebnisse bleiben 30 Tage im Browser, damit nicht bei jedem Öffnen neu gesucht wird.
 const META={},mkey=g=>'huelle2:'+g.name.toLowerCase(),HUE=fetch('huellen.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
+let HUES=null;HUE.then(h=>{HUES=h;render()});
+const hueFor=g=>HUES?.find(e=>e.match.some(a=>nrm(g.name).includes(' '+a+' ')));
 const steam=(a,f)=>`https://cdn.cloudflare.steamstatic.com/steam/apps/${a}/${f}`,steam2=(a,f)=>`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${a}/${f}`;
 const firstOk=async l=>{for(const u of l)if(await new Promise(r=>{const i=new Image();i.onload=()=>r(1);i.onerror=()=>r(0);i.src=u}))return u;return null};
 async function gameMeta(g){
@@ -581,11 +585,11 @@ function fitBack(root){
     for(let f=10;f>=5.5;f-=.25){x.style.fontSize=f+'px';if(x.scrollHeight<=x.clientHeight+1)return}
     if(s.length<2)return;s.pop()}
 }
-// Heft im Deckel: nie das Cover von vorne, sondern eigenes Artwork, sonst das große Spielbild, sonst nur der Titel.
+// Heft im Deckel: nur ein von Claude geprüftes Artwork aus huellen.json – nie das Cover von vorne. Fehlt es, zeigt die Bibliothek einen Hinweis.
 function paintBk(g,m){
-  const bk=el('vwc').querySelector('.bk'),src=[m?.art,m?.hero].find(u=>u&&u!==g.img);
-  bk.className='bk'+(src?' art':'')+(src&&src===m.art&&m.artlb?' lb':'');
-  bk.innerHTML=(src?`<img src="${esc(src)}" alt="" style="object-position:${esc(src===m.art&&m.artpos||'50%')} 50%">`:'')+`<b>${esc(g.name)}</b>`;
+  const bk=el('vwc').querySelector('.bk'),src=m?.match&&m.art!==g.img?m.art:null;
+  bk.className='bk'+(src?' art':'')+(src&&m.artlb?' lb':'');
+  bk.innerHTML=(src?`<img src="${esc(src)}" alt="" style="object-position:${esc(m.artpos||'50%')} 50%">`:'')+`<b>${esc(g.name)}</b>`;
   bk.querySelector('img')?.addEventListener('error',()=>{bk.querySelector('img').remove();bk.className='bk'});
 }
 function applyMeta(g,m){
@@ -648,6 +652,15 @@ vw.addEventListener('close',()=>{
 });
 vw.addEventListener('click',e=>{if(e.target===vw)putBack()});
 vw.addEventListener('cancel',e=>{e.preventDefault();putBack()});
+// Spiele ohne geprüftes Heft-Bild: Text zum Kopieren, damit Claude Bild und Rückseite ergänzt.
+function hmiss(show){
+  const x=el('hmiss'),l=show&&HUES?sorted(games.filter(g=>g.owned&&!hueFor(g))):[];
+  x.hidden=!l.length;if(!l.length)return;
+  x.dataset.t=`Mach mir bitte die Hüllen (Bild im Deckel und Rückseite) für: ${l.map(g=>`${g.name} (${g.plat})`).join(', ')}.`;
+  x.innerHTML=`<p><b>${l.length===1?'1 Spiel hat':l.length+' Spiele haben'} noch kein eigenes Bild im Deckel:</b> ${l.map(g=>esc(g.name)).join(', ')}</p><button type="button" class="btn" data-hm>Text für Claude kopieren</button>`;
+}
+el('hmiss').addEventListener('click',async e=>{const b=e.target.closest('[data-hm]');if(!b)return;
+  try{await navigator.clipboard.writeText(el('hmiss').dataset.t);b.textContent='Kopiert – jetzt im Chat einfügen'}catch{b.textContent='Kopieren ging nicht'}});
 function render(){
   if(mode==='tov')return tov();
   if(mode!=='lib')return;
@@ -666,6 +679,7 @@ function render(){
   if(dbErr){grid.innerHTML=`<div class="regal"><div class="empty err">${dbErr==='permission-denied'?'<b>Kein Zugriff auf deine Spiele.</b> In Firebase fehlen die Regeln für die Spiele-App.':'Deine Spiele konnten nicht geladen werden ('+esc(dbErr)+'). Prüf dein Internet und lade die App neu.'}</div><div class="brett"></div></div>`;return}
   const empty=t=>`<div class="regal"><p class="empty">${t}</p><div class="brett"></div></div>`;
   if(!loaded||!any){grid.innerHTML=empty(!loaded?'Lädt …':own?'Noch keine Spiele. Tippe auf „+ Spiel“, um dein erstes einzutragen.':'Deine Wunschliste ist leer. Tippe auf „+ Spiel“, um ein Spiel draufzusetzen.');return}
+  hmiss(own);
   if(!own){const l=sorted(base.filter(g=>!g.owned&&hit(g)));grid.innerHTML=l.length?shelf(l):empty('Hier ist nichts.');return}
   // „Alle“ zeigt alle Regale untereinander (erst die drei festen, dann die eigenen), die anderen Filter nur ihr eigenes.
   const all=[['open','Noch zu spielen','nuss'],['done','100 % geschafft','eiche'],['play','Nur spielen','blau'],...regale.map(x=>['r:'+x.id,x.name,x.color,x.id])];
