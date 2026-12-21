@@ -388,6 +388,8 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .vacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
 /* Info-Fenster einer Trophäe */
 #tdlg{max-width:640px}
+.hst{margin:8px 0 14px;padding-left:22px;line-height:1.5}.hst li{margin:6px 0}
+#hcmd{width:100%;box-sizing:border-box;padding:10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:13px/1.4 ui-monospace,Consolas,monospace;resize:none;margin-bottom:10px}#hmsg{margin:10px 0 0;font-weight:700}
 .tdw{padding:18px 18px 26px}
 .tdh{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .tdh h2{margin:6px 0 2px;font-size:24px;font-weight:900}
@@ -442,6 +444,12 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 </form>
 </dialog>
 
+<dialog id="hdlg" aria-labelledby="hdt"><div class="tdw">
+<div class="tdh"><h2 id="hdt">Steam-Helfer einrichten</h2><button type="button" class="x" data-hclose aria-label="Schließen">×</button></div>
+<ol class="hst"><li>Befehl kopieren – mit dem Knopf unten oder: Text anklicken, <b>Strg+A</b>, <b>Strg+C</b>.</li><li><b>Windows-Taste + R</b> drücken, mit <b>Strg+V</b> einfügen, <b>Enter</b>.</li><li>Ein Fenster meldet kurz „Fertig“. Fragt der Browser nach Zugriff auf <b>Geräte im lokalen Netzwerk</b>: Zulassen.</li><li>Hülle zurückstellen und neu öffnen.</li></ol>
+<textarea id="hcmd" readonly rows="4" aria-label="Befehl für den Steam-Helfer"></textarea>
+<button type="button" class="btn pri" id="hcopy">Befehl kopieren</button><p id="hmsg" role="status"></p>
+</div></dialog>
 <dialog id="tdlg" aria-labelledby="tdt"><div class="tdw">
 <div class="tdh"><div><div id="tdg"></div><h2 id="tdt"></h2><div id="tden"></div></div><button type="button" class="x" id="tdx" aria-label="Schließen">×</button></div>
 <div id="tdb"></div>
@@ -829,7 +837,8 @@ document.addEventListener('click',e=>{
   const tr=e.target.closest('[data-tro]');if(tr){if(vw.open)vw.close();location.hash=tr.dataset.tro;return}
   const ci=e.target.closest('[data-ci]');if(ci)return csPick(+ci.dataset.ci);
   const re=e.target.closest('[data-redit],[data-rnew]');if(re)return openShelf(re.dataset.redit||null);
-  const hb=e.target.closest('[data-helfer]');if(hb){navigator.clipboard.writeText(HCMD).then(()=>{hb.textContent='Kopiert – Windows-Taste + R, einfügen, Enter'},()=>{hb.textContent='Kopieren ging nicht'});return}
+  if(e.target.closest('[data-helfer]')){el('hcmd').value=HCMD;el('hmsg').textContent='';el('hdlg').showModal();return copyCmd()}
+  if(e.target.closest('[data-hclose]'))return el('hdlg').close();
   if(e.target.closest('[data-rclose]'))return rd.close();
   if(e.target.closest('[data-flip]')&&!flying)return setSt(el('vwc').dataset.st==='back'?'closed':'back');
   const bk=e.target.closest('.bk');if(bk&&['open','info'].includes(el('vwc').dataset.st)){
@@ -996,6 +1005,13 @@ function why(g){
   if(!INST)return "Steam-Helfer am PC läuft nicht";
   return INST.includes(+h.app)?"":"Nicht installiert";
 }
+// Kopieren mit Ausweichweg: Manche Browser (oder eingebettete Fenster) sperren die Zwischenablage-Schnittstelle.
+async function copyCmd(){
+  const t=el("hcmd");t.focus();t.select();let ok=false;
+  try{await navigator.clipboard.writeText(HCMD);ok=true}catch{try{t.select();ok=document.execCommand("copy")}catch{}}
+  el("hmsg").textContent=ok?"Kopiert. Jetzt Windows-Taste + R drücken, mit Strg+V einfügen und Enter drücken.":"Kopieren ging hier nicht. Der Befehl ist markiert – drück Strg+C.";
+}
+el("hcopy").addEventListener("click",copyCmd);
 function paintDisc(){
   const v=el("vwc"),g=games.find(x=>x.id===v?.dataset.gid),w=v?.querySelector(".dw");if(!g||!w)return;
   const y=why(g);w.className="dw "+(y?"off":"on");
