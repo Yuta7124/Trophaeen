@@ -9,7 +9,7 @@
   "head": "Jason und Lucia",
   "acc": "#ff9ec4",
   "text": "Das Glück war nie auf ihrer Seite. Als ein vermeintlich leichter Coup platzt, landen die beiden mitten in einer kriminellen Verschwörung, die sich quer durch den Sonnenstaat Leonida zieht. Jetzt zählt nur noch eins: sich blind aufeinander verlassen – und lebend wieder herauskommen. Willkommen in Vice City.",
-  "art": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1818/1c8e3e304f0bad2d99ffed828ad460ebe5949608cb82a5dd.png?w=900&thumb=false",
+  "art": "https://i.pinimg.com/736x/ed/2c/1a/ed2c1afd438c3b8714715e868fed9eb2.jpg",
   "hero": "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/1b1bb3a94bbd1a8a4e7514763d016f510e24247b4d864ff6.jpg?w=900&thumb=false",
   "pos": "30%",
   "box": "right",
@@ -18,7 +18,7 @@
    "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/b3c84f0fb852eb9c6f42b2403f03682ae2e8aeb286445266.jpg?w=400&thumb=false",
    "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/6e2a7c7eb29de1f04c32820823f66858fbc3d9ab9adf88a9.jpg?w=400&thumb=false"
   ],
-  "artpos": "65%"
+  "artpos": "50%"
  },
  {
   "match": [
@@ -27,7 +27,7 @@
   "head": "Erhebe dich, Befleckter",
   "acc": "#e9c46a",
   "text": "Einst wurde dein Geschlecht aus dem Zwischenland verbannt – nun ruft dich die Gnade zurück. Durchstreife eine riesige offene Welt voller Ruinen, Drachen und Halbgötter, entreiße ihnen die Großen Runen und werde zum Eldenfürsten. Ob mit Klinge, Zauber oder Geisterasche: Wie du kämpfst, entscheidest du.",
-  "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_510a02cf3045e841e180f2b77fb87545e0c8b59d.jpg?t=1790290043",
+  "art": "https://i.pinimg.com/736x/38/44/54/384454331ddcd4a3e01d1dbe06c35af8.jpg",
   "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_hero.jpg?t=1790290043",
   "pos": "46%",
   "box": "right",
@@ -36,7 +36,7 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_c494372930ca791bdc6221eca134f2270fb2cb9f.600x338.jpg?t=1790290043",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_fa6b881ef7c30522012ab2b2b83001e79baee093.600x338.jpg?t=1790290043"
   ],
-  "artpos": "88%"
+  "artpos": "50%"
  },
  {
   "match": [
@@ -47,7 +47,7 @@
   "head": "Sam bricht wieder auf",
   "acc": "#ffb347",
   "text": "Nach seiner Reise durch Amerika ist Sam erneut unterwegs – diesmal mit der Crew der Magellan, von Mexiko bis nach Australien. Trotze Unwettern, Gestrandeten und übernatürlichen Feinden, bring deine Fracht ans Ziel und knüpfe Verbindungen, die die Menschheit vor dem Aussterben bewahren könnten.",
-  "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/8ea28dc4cc4259eb31103a0e0e221ab55ee3dd23/ss_8ea28dc4cc4259eb31103a0e0e221ab55ee3dd23.jpg?t=1774022345",
+  "art": "https://i.pinimg.com/736x/c0/7d/33/c07d338737b593347f3f90ec6c4234e3.jpg",
   "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/972e2623410ee0701001fb07373fef4ea94f7b31/library_hero.jpg?t=1774022345",
   "pos": "52%",
   "box": "bottom",
@@ -57,7 +57,6 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/bd110a9cea11491856671de276441b37449734b6/ss_bd110a9cea11491856671de276441b37449734b6.600x338.jpg?t=1774022345",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/9732214efafbe68e6618806556cd448578217a04/ss_9732214efafbe68e6618806556cd448578217a04.600x338.jpg?t=1774022345"
   ],
-  "artpos": "74%",
-  "artlb": true
+  "artpos": "50%"
  }
 ]
