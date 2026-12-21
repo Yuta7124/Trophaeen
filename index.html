@@ -48,7 +48,6 @@ header .in>*:not(.sun){position:relative}
 .appnav{display:inline-flex;gap:4px;padding:4px;margin-bottom:14px;border-radius:26px;background:rgb(0 0 0/.18)}
 .appnav button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:none;color:#fff;font-weight:800;cursor:pointer;white-space:nowrap}
 .appnav [aria-current=page]{background:#fff;color:#c90f5b}
-.appnav small{font-weight:600;opacity:.8;margin-left:4px}
 h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-bottom:4px}
 .sub{margin:0 0 6px;font-weight:600}
 .sub b{font-weight:900}
@@ -61,15 +60,15 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 </style>
 <header><div class="in">
 <svg class="sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#ff8a00"/><g fill="#e5186b"><rect y="110" width="200" height="5"/><rect y="126" width="200" height="7"/><rect y="144" width="200" height="9"/><rect y="164" width="200" height="11"/><rect y="186" width="200" height="14"/></g></svg>
-<nav class="appnav" aria-label="Bereiche" id="appnav" hidden><button type="button" data-go="bibliothek">Bibliothek</button><button type="button" data-go="trophaeen">Trophäen<small id="trc"></small></button></nav>
+<nav class="appnav" aria-label="Bereiche" id="appnav" hidden><button type="button" data-go="bibliothek">Bibliothek</button><button type="button" data-go="trophaeen">Trophäen</button></nav>
 <div id="hlib"><h1>Bibliothek</h1><p class="sub" id="stats">Deine Spiele im Regal und ihre Trophäen</p></div>
 <div id="htro" hidden>
 <button type="button" class="back" data-go="trophaeen" id="tback">← Alle Spiele</button>
 <h1 id="title">Trophäen</h1>
 <p class="sub" id="sub"></p>
-<div class="hst"><span class="big" id="cnt">0 / 0</span><span id="pct">0 %</span></div>
+<div id="hprog"><div class="hst"><span class="big" id="cnt">0 / 0</span><span id="pct">0 %</span></div>
 <div class="bar"><i id="fill"></i></div>
-<div class="hst" id="grades"></div>
+<div class="hst" id="grades"></div></div>
 </div>
 </div></header>
 
@@ -762,9 +761,8 @@ function showList(id){
 // Übersicht: erst die Spiele mit Liste, dann die angefragten ohne Liste.
 const thumb=(g,name)=>`<span class="tth">${g?.img?`<img src="${esc(g.img)}" alt="">`:esc(g?.name||name)}</span>`;
 function tov(){
-  const own=games.filter(g=>g.owned),ls=LISTS.filter(l=>TRO[l.id]),p=ls.map(l=>prog(l.id)),d=p.reduce((a,x)=>a+x.d,0),t=p.reduce((a,x)=>a+x.t,0);
+  const own=games.filter(g=>g.owned),ls=LISTS.filter(l=>TRO[l.id]),p=ls.map(l=>prog(l.id));
   document.title="Trophäen";el("title").textContent="Trophäen";el("sub").textContent=`${ls.length} ${ls.length===1?"Spiel":"Spiele"} mit Trophäenliste`;
-  el("cnt").textContent=d+" / "+t;el("pct").textContent=(t?Math.round(d/t*100):0)+" %";el("fill").style.width=(t?d/t*100:0)+"%";el("grades").innerHTML="";
   const cards=ls.map((l,i)=>{const g=own.find(x=>listFor(x)===l.id);return `<button type="button" class="tc" data-go="${l.id}">${thumb(g,l.name)}<span class="tci"><b>${esc(g?.name||l.name)}</b><small>${esc(TRO[l.id].title)}</small><span class="bar"><i style="width:${p[i].t?p[i].d/p[i].t*100:0}%"></i></span><span>${p[i].d} von ${p[i].t} geschafft</span></span></button>`}).join("");
   const miss=sorted(own.filter(g=>wished(g)&&!listFor(g))).map(g=>`<div class="tc miss">${thumb(g)}<span class="tci"><b>${esc(g.name)}</b><small>${esc(g.plat)} · Liste fehlt noch</small><span class="hint">Claude sucht dir die Trophäen mit Anleitungen online raus. Kopier den Text und schick ihn im Chat.</span><button type="button" class="btn" data-ask="${esc(g.id)}">Text kopieren</button></span></div>`).join("");
   el("tov").innerHTML=(cards?`<div class="tog">${cards}</div>`:"")+(miss?`<h2>Noch ohne Liste</h2><div class="tog">${miss}</div>`:"")+(loaded&&!miss?`<p class="tov0">Weitere Spiele kommen hierher, wenn du in der Bibliothek beim Spiel „Unter Trophäen anzeigen“ anhakst.</p>`:"");
@@ -796,8 +794,6 @@ function tfilt(){
   document.querySelectorAll(".cat").forEach(c=>{let any=0;c.querySelectorAll(".t").forEach(a=>{const t=byId[a.id],d=!!s[a.id]?.d;const ok=(TF==="all"||(TF==="done")===d)&&(!q||(t.de+" "+t.en+" "+t.d+" "+(s[a.id]?.n||"")).toLowerCase().includes(q));a.hidden=!ok;if(ok)any=1});c.hidden=!any;if(any)all=1});
   el("tnone").hidden=!!all;
 }
-// Zähler im Reiter „Trophäen“: alle Listen zusammen.
-function trc(){const p=LISTS.map(l=>prog(l.id)),d=p.reduce((a,x)=>a+x.d,0),t=p.reduce((a,x)=>a+x.t,0);el("trc").textContent=t?` ${d}/${t}`:""}
 // Speichern: Firestore puffert offline selbst und schickt nach, sobald wieder Netz da ist.
 function put(id){
   if(!tcol)return;const s=S()[id]||{};
@@ -805,7 +801,7 @@ function put(id){
 }
 function later(id,ms){const k=G.id+"_"+id;clearTimeout(tm[k]);tm[k]=setTimeout(()=>{tm[k]=0;put(id)},ms)}
 function flush(id){const k=G.id+"_"+id;if(tm[k]){clearTimeout(tm[k]);tm[k]=0;put(id)}}
-function setDone(id,v){S()[id]={...S()[id],d:v};tpatch(id);tstats();tfilt();trc();put(id)}
+function setDone(id,v){S()[id]={...S()[id],d:v};tpatch(id);tstats();tfilt();put(id)}
 
 TL.addEventListener("change",e=>{if(e.target.matches(".ck input"))setDone(e.target.closest(".t").id,e.target.checked)});
 TL.addEventListener("click",e=>{
@@ -841,7 +837,7 @@ function route(){
   const h=location.hash.slice(1),tid=LISTS.some(l=>l.id===h&&TRO[h])?h:null;
   mode=tid?"tro":h==="trophaeen"?"tov":"lib";
   el("lib").hidden=el("hlib").hidden=mode!=="lib";el("tro").hidden=el("htro").hidden=mode==="lib";
-  el("tlv").hidden=el("tback").hidden=mode!=="tro";el("tov").hidden=mode!=="tov";
+  el("tlv").hidden=el("tback").hidden=el("hprog").hidden=mode!=="tro";el("tov").hidden=mode!=="tov";
   for(const b of document.querySelectorAll("#appnav [data-go]"))(b.dataset.go==="trophaeen")===(mode!=="lib")?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");
   if(mode==="tro")showList(tid);else if(mode==="tov")tov();else{document.title="Bibliothek";lastDims="";render()}
   scrollTo(0,0);
@@ -864,7 +860,7 @@ el("forgot").addEventListener("click",()=>{const m=LF.em.value.trim();if(!m)retu
 el("out").addEventListener("click",()=>auth?.signOut());
 
 // Trophäenlisten laden (klein, liegen neben der Seite).
-Promise.all(LISTS.map(l=>fetch(l.id+".json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{j.id=l.id;TRO[l.id]=j}).catch(()=>{}))).then(()=>{trc();route()});
+Promise.all(LISTS.map(l=>fetch(l.id+".json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{j.id=l.id;TRO[l.id]=j}).catch(()=>{}))).then(route);
 
 if(!window.firebase||!window.TURNIER_CONFIG){el("login").hidden=false;lmsg("Die App konnte nicht laden. Prüf dein Internet und lade die Seite neu.")}
 else{
@@ -888,7 +884,7 @@ else{
       for(const x of sn.docs){const v=x.data()||{},g=typeof v.g==="string"?v.g:"",id=x.id.slice(g.length+1);if(!g||!id)continue;
         (np[g]??={})[id]=tm[x.id]?P[g]?.[id]||{}:{d:!!v.d,n:typeof v.n==="string"?v.n:""}}
       for(const k in tm)if(tm[k]){const[g,...r]=k.split("_"),id=r.join("_");(np[g]??={})[id]=P[g]?.[id]||{}}
-      P=np;trc();
+      P=np;
       if(mode==="tro"&&G){T.forEach(t=>tpatch(t.id));tstats();tfilt();tsync(sn.metadata.fromCache?"Offline – wird gespeichert, sobald du wieder online bist.":"Gespeichert – auf PC und Handy gleich.",!sn.metadata.fromCache)}
       else render();
     },e=>tsync(e.code==="permission-denied"?"Kein Zugriff: Die Firebase-Regeln für die Trophäen fehlen.":"Laden hat nicht geklappt ("+e.code+")."));
