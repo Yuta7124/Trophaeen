@@ -57,14 +57,14 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .bar{height:14px;background:rgba(255,255,255,.3);border-radius:8px;overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--orng);transition:width .3s}
 #grades{font-weight:600;font-size:15px}
-#game{min-height:44px;margin:0 0 10px;padding:0 12px;border-radius:12px;border:0;background:#fff;color:#1b0f1a;font-weight:700;font-size:16px}
+.back{min-height:40px;margin:0 0 8px;padding:0 14px 0 10px;border:0;border-radius:20px;background:rgb(0 0 0/.18);color:#fff;font-weight:800;cursor:pointer}
 </style>
 <header><div class="in">
 <svg class="sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#ff8a00"/><g fill="#e5186b"><rect y="110" width="200" height="5"/><rect y="126" width="200" height="7"/><rect y="144" width="200" height="9"/><rect y="164" width="200" height="11"/><rect y="186" width="200" height="14"/></g></svg>
 <nav class="appnav" aria-label="Bereiche" id="appnav" hidden><button type="button" data-go="bibliothek">Bibliothek</button><button type="button" data-go="trophaeen">Trophäen<small id="trc"></small></button></nav>
 <div id="hlib"><h1>Bibliothek</h1><p class="sub" id="stats">Deine Spiele im Regal und ihre Trophäen</p></div>
 <div id="htro" hidden>
-<select id="game" aria-label="Trophäenliste wählen" hidden></select>
+<button type="button" class="back" data-go="trophaeen" id="tback">← Alle Spiele</button>
 <h1 id="title">Trophäen</h1>
 <p class="sub" id="sub"></p>
 <div class="hst"><span class="big" id="cnt">0 / 0</span><span id="pct">0 %</span></div>
@@ -205,6 +205,20 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 #tnone{color:var(--mute);text-align:center;padding:30px 0}
 .tchips{display:flex;gap:6px}
 </style>
+<style>
+#tov{max-width:860px;margin:0 auto;padding:18px 12px 24px}
+.tog{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:12px}
+#tov h2{font-size:20px;font-weight:800;margin:22px 4px 10px}#tov h2:first-child{margin-top:0}
+.tc{display:flex;gap:14px;align-items:flex-start;padding:12px;border:1px solid var(--line);border-radius:16px;background:var(--card);text-align:left;cursor:pointer;width:100%}
+.tc:hover{border-color:var(--pink)}.tc.miss{cursor:default;border-style:dashed}.tc.miss:hover{border-color:var(--line)}
+.tth{flex:none;width:72px;aspect-ratio:3/4;border-radius:8px;overflow:hidden;display:grid;place-items:center;padding:6px;background:linear-gradient(150deg,#e5186b,#ff8a00);color:#fff;font-weight:900;font-size:13px;line-height:1.05;text-align:center;overflow-wrap:anywhere}
+.tth img{width:calc(100% + 12px);height:calc(100% + 12px);margin:-6px;object-fit:cover}
+.tci{flex:1;display:flex;flex-direction:column;gap:6px}.tci b{font-size:18px;font-weight:900;line-height:1.15}.tci small{color:var(--mute);font-size:14px}
+.tci .bar{height:10px;background:var(--line)}.tci .btn{align-self:flex-start;min-height:40px}
+.tov0{color:var(--mute);text-align:center;padding:20px 0}
+</style>
+<section id="tov" hidden></section>
+<div id="tlv">
 <section class="tips" id="tipsec"><details><summary id="tipsum">Wichtig vor dem Start</summary><ul id="tips"></ul></details></section>
 <div class="tctl">
 <input id="tq" type="search" placeholder="Trophäe suchen …" aria-label="Trophäe suchen">
@@ -212,6 +226,7 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 <p class="note" id="tsync" role="status"></p>
 </div>
 <main id="tlist"></main>
+</div>
 </div>
 
 <style>
@@ -353,6 +368,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 <fieldset><legend>Status</legend><div class="seg"><label><input type="radio" name="o" value="1"><span>Gekauft</span></label><label><input type="radio" name="o" value="0"><span>Wunschliste</span></label></div></fieldset>
 <fieldset><legend>Ziel</legend><div class="seg"><label><input type="radio" name="g" value="play"><span>Nur spielen</span></label><label><input type="radio" name="g" value="100"><span>100 % Erfolge</span></label></div></fieldset>
 <label class="chk own"><input type="checkbox" name="x"> Als Nächstes spielen</label>
+<fieldset class="own"><legend>Trophäen</legend><p class="hint" id="trst"></p><label class="chk" id="trwl"><input type="checkbox" name="tw"> Unter „Trophäen“ anzeigen</label></fieldset>
 <label class="f own">Regal<select name="rg"></select></label>
 <fieldset class="own ach"><legend>Erfolge</legend><div class="seg"><label><input type="radio" name="a" value="0"><span>Sammle noch</span></label><label><input type="radio" name="a" value="1"><span>Alle geschafft</span></label></div></fieldset>
 <fieldset class="own"><legend>Test – Wertung von 1 bis 10 (ganz links = keine Note)</legend><label class="rv"><span>Grafik</span><input type="range" name="r_gfx" min="0" max="10" step="1"><output id="o_gfx">–</output></label><label class="rv"><span>Sound</span><input type="range" name="r_snd" min="0" max="10" step="1"><output id="o_snd">–</output></label><label class="rv"><span>Gameplay</span><input type="range" name="r_gp" min="0" max="10" step="1"><output id="o_gp">–</output></label><label class="rv"><span>Story</span><input type="range" name="r_story" min="0" max="10" step="1"><output id="o_story">–</output></label><label class="rv"><span>Umfang</span><input type="range" name="r_umf" min="0" max="10" step="1"><output id="o_umf">–</output></label><label class="rv"><span>Erfolge</span><input type="range" name="r_erf" min="0" max="10" step="1"><output id="o_erf">–</output></label><p class="hint" id="tot"></p><label class="f">Fazit<textarea name="fz" rows="3" maxlength="1000" placeholder="Dein Urteil in ein paar Sätzen"></textarea></label></fieldset>
@@ -473,7 +489,7 @@ const vw=el('vw');
 function showView(g,flying){
   vw.classList.toggle('wait',flying);vw.classList.toggle('flown',flying);
   const s=score(g.rev),a=ach(g),v=!g.owned&&verdict(g),tl=g.owned&&listFor(g),p=tl&&prog(tl);
-  const meta=[g.plat,g.owned&&regale.find(r=>r.id===g.regal)?.name,g.owned?'Gekauft':'Wunschliste',g.owned?(g.goal==='100'?'Ziel 100 %':'Nur spielen'):'',a==='done'?'Alle Erfolge':a==='open'?'Sammle noch Erfolge':'',g.owned&&g.next?'Als Nächstes':''].filter(Boolean).map(esc).join(' · ');
+  const meta=[g.plat,g.owned&&regale.find(r=>r.id===g.regal)?.name,g.owned?'Gekauft':'Wunschliste',g.owned?(g.goal==='100'?'Ziel 100 %':'Nur spielen'):'',a==='done'?'Alle Erfolge':a==='open'?'Sammle noch Erfolge':'',g.owned&&g.next?'Als Nächstes':'',g.owned&&!tl&&wished(g)?'Trophäenliste angefragt':''].filter(Boolean).map(esc).join(' · ');
   const test=s==null?'':`<div class="vtest"><div class="vscore"><b class="${tier(s)}">${fmt1(s)}</b><span>von 10</span></div>${CATS.filter(([k])=>g.rev[k]).map(([k,l])=>`<div class="vrow"><span>${l}</span><span class="b"><i style="width:${g.rev[k]*10}%"></i></span><b>${g.rev[k]}</b></div>`).join('')}</div>`;
   const tro=p?`<div class="vtro"><div class="h">${cup('var(--orng)')}Trophäen<b>${p.d} / ${p.t}</b></div><div class="bar"><i style="width:${p.t?p.d/p.t*100:0}%"></i></div><button class="btn" data-tro="${tl}">Trophäenliste öffnen</button></div>`:'';
   const art=g.img?`<img src="${esc(g.img)}" alt="">`:'';
@@ -544,6 +560,7 @@ vw.addEventListener('close',()=>{
 vw.addEventListener('click',e=>{if(e.target===vw)putBack()});
 vw.addEventListener('cancel',e=>{e.preventDefault();putBack()});
 function render(){
+  if(mode==='tov')return tov();
   if(mode!=='lib')return;
   if(filt.startsWith('r:')&&!regale.some(x=>'r:'+x.id===filt))filt='all';
   const owned=games.filter(g=>g.owned),done=owned.filter(g=>ach(g)==='done').length,own=view==='own';
@@ -649,6 +666,7 @@ function openGame(id){
   cs.seq++;cs.q='';csPaint();clearTimeout(csT);
   for(const[k]of CATS)F['r_'+k].value=g.rev[k]||0;F.fz.value=g.fazit;updateRev();salesRows(g.sales);showPic(g.img);
   el('dt').textContent=cur?'Spiel bearbeiten':'Spiel hinzufügen';del.hidden=!cur;del.textContent='Löschen';armed=false;
+  F.tw.checked=!!cur&&wished(cur);trForm();
   fmsg('');fmode();dlg.showModal();
 }
 
@@ -678,6 +696,7 @@ el('csb').addEventListener('click',()=>{fmsg('');csRun(F.n.value)});
 el('rmimg').addEventListener('click',()=>{pic={data:null,remove:true};el('file').value='';showPic(null)});
 el('file').addEventListener('change',e=>{if(e.target.files[0])setPicFile(e.target.files[0])});
 frm.addEventListener('input',e=>{
+  if(e.target.name==='n')trForm();
   if(e.target.type==='range')updateRev();
   // Neues Spiel ohne Bild: kurz nach dem Tippen von selbst Cover suchen.
   if(e.target.name==='n'&&!hasPic()){clearTimeout(csT);csT=setTimeout(()=>F.n.value.trim().length>1&&csRun(F.n.value),900)}
@@ -694,13 +713,18 @@ frm.addEventListener('submit',e=>{
   const g100=F.g.value==='100',got=g100?(F.a.value==='1'?1:0):null,total=g100?1:null;
   const data={name,regal:F.o.value!=='0'&&F.rg.value||null,img:pic.remove?null:pic.data||cur?.img||null,plat:plat(F.pl.value),owned:F.o.value!=='0',goal:F.g.value==='100'?'100':'play',next:F.x.checked,got,total,rev:Object.fromEntries(CATS.map(([k])=>[k,Math.round(+F['r_'+k].value||0)])),fazit:F.fz.value.trim().slice(0,1000),sales:keep3(readSales()),cur:num(F.cur.value),updated:Date.now()};
   // Nicht auf den Server warten: Firestore zeigt die Änderung sofort und schickt sie nach, auch bei schlechtem Netz.
-  (cur?col.doc(cur.id):col.doc()).set(data).catch(saveErr);
+  const ref=cur?col.doc(cur.id):col.doc();ref.set(data).catch(saveErr);
+  wish(ref.id,data.owned&&F.tw.checked&&!listFor(data));
   dlg.close();
 });
 del.addEventListener('click',()=>{
   if(!cur)return;if(!armed){armed=true;del.textContent='Wirklich löschen?';return}
-  col.doc(cur.id).delete().catch(saveErr);dlg.close();
+  col.doc(cur.id).delete().catch(saveErr);wish(cur.id,false);dlg.close();
 });
+// „Unter Trophäen anzeigen“ für Spiele ohne Liste: liegt als _wunsch_<Spiel> bei den Trophäen, damit die Firebase-Regeln gleich bleiben.
+const W=()=>P._wunsch||{},wished=g=>!!W()[g.id]?.d;
+function wish(id,on){if(!tcol||on===!!W()[id]?.d)return;const r=tcol.doc('_wunsch_'+id);(on?r.set({g:'_wunsch',d:true,n:''}):r.delete()).catch(()=>{})}
+function trForm(){const id=listFor({name:F.n.value}),p=id&&prog(id);el('trst').textContent=id?`Trophäenliste vorhanden: ${p.d} von ${p.t} geschafft. Das Spiel steht automatisch unter „Trophäen“.`:'Noch keine Trophäenliste. Hak an, dann steht das Spiel unter „Trophäen“ und Claude sucht dir die Liste mit Anleitungen online raus.';el('trwl').hidden=!!id}
 
 /* ============ Trophäenliste ============ */
 const GR={P:["Platin","#7fa8d6"],G:["Gold","#d9a21b"],S:["Silber","#9aa3ad"],B:["Bronze","#b8733a"]};
@@ -710,9 +734,6 @@ const TL=el('tlist'),TD=el('tdlg'),tm={};
 let G=null,T=[],byId={},TF="all",tcol=null,tunsub=null,tcur=null;
 const S=()=>P[G.id]||(P[G.id]={});
 const tsync=(t,good)=>{const s=el('tsync');s.textContent=t;s.classList.toggle("good",!!good)};
-const gsel=el('game');
-gsel.innerHTML=LISTS.map(l=>`<option value="${l.id}">${esc(l.name)}</option>`).join("");gsel.hidden=LISTS.length<2;
-gsel.addEventListener("change",()=>{location.hash=gsel.value});
 
 const trow=t=>`<article class="t" id="${t.id}">
 <label class="ck"><input type="checkbox" aria-label="${esc(t.de)} erledigt"><span></span></label>
@@ -726,15 +747,28 @@ const trow=t=>`<article class="t" id="${t.id}">
 function showList(id){
   if(!TRO[id])return;
   if(G?.id!==id){
-    G=TRO[id];T=G.trophies;byId=Object.fromEntries(T.map(t=>[t.id,t]));gsel.value=id;
-    el("title").textContent=G.title;el("sub").textContent=G.sub||"";
+    G=TRO[id];T=G.trophies;byId=Object.fromEntries(T.map(t=>[t.id,t]));
     el("tips").innerHTML=(G.tips||[]).map(x=>`<li>${x}</li>`).join("");el("tipsec").hidden=!G.tips?.length;
     el("tipsum").textContent=`Wichtig vor dem Start – ${G.tips?.length||0} Tipps`;
     TL.innerHTML=G.cats.map(([k,l])=>`<section class="cat" id="c-${k}" data-k="${k}"><h2>${l} <small></small></h2>${T.filter(t=>t.c===k).map(trow).join("")}</section>`).join("")+`<section class="cat" id="erl"><h2>Erledigt <small></small></h2></section><p id="tnone" hidden>Keine Trophäe gefunden.</p>`;
   }
-  document.title=G.title;
+  document.title=G.title;el("title").textContent=G.title;el("sub").textContent=G.sub||"";
   T.forEach(t=>tpatch(t.id));tstats();tfilt();
 }
+// Übersicht: erst die Spiele mit Liste, dann die angefragten ohne Liste.
+const thumb=(g,name)=>`<span class="tth">${g?.img?`<img src="${esc(g.img)}" alt="">`:esc(g?.name||name)}</span>`;
+function tov(){
+  const own=games.filter(g=>g.owned),ls=LISTS.filter(l=>TRO[l.id]),p=ls.map(l=>prog(l.id)),d=p.reduce((a,x)=>a+x.d,0),t=p.reduce((a,x)=>a+x.t,0);
+  document.title="Trophäen";el("title").textContent="Trophäen";el("sub").textContent=`${ls.length} ${ls.length===1?"Spiel":"Spiele"} mit Trophäenliste`;
+  el("cnt").textContent=d+" / "+t;el("pct").textContent=(t?Math.round(d/t*100):0)+" %";el("fill").style.width=(t?d/t*100:0)+"%";el("grades").innerHTML="";
+  const cards=ls.map((l,i)=>{const g=own.find(x=>listFor(x)===l.id);return `<button type="button" class="tc" data-go="${l.id}">${thumb(g,l.name)}<span class="tci"><b>${esc(g?.name||l.name)}</b><small>${esc(TRO[l.id].title)}</small><span class="bar"><i style="width:${p[i].t?p[i].d/p[i].t*100:0}%"></i></span><span>${p[i].d} von ${p[i].t} geschafft</span></span></button>`}).join("");
+  const miss=sorted(own.filter(g=>wished(g)&&!listFor(g))).map(g=>`<div class="tc miss">${thumb(g)}<span class="tci"><b>${esc(g.name)}</b><small>${esc(g.plat)} · Liste fehlt noch</small><span class="hint">Claude sucht dir die Trophäen mit Anleitungen online raus. Kopier den Text und schick ihn im Chat.</span><button type="button" class="btn" data-ask="${esc(g.id)}">Text kopieren</button></span></div>`).join("");
+  el("tov").innerHTML=(cards?`<div class="tog">${cards}</div>`:"")+(miss?`<h2>Noch ohne Liste</h2><div class="tog">${miss}</div>`:"")+(loaded&&!miss?`<p class="tov0">Weitere Spiele kommen hierher, wenn du in der Bibliothek beim Spiel „Unter Trophäen anzeigen“ anhakst.</p>`:"");
+}
+el("tov").addEventListener("click",async e=>{
+  const b=e.target.closest("[data-ask]"),g=b&&games.find(x=>x.id===b.dataset.ask);if(!g)return;
+  try{await navigator.clipboard.writeText(`Such mir bitte die Trophäenliste für „${g.name}“ (${g.plat}) raus und trag sie in meine Trophäen-App ein.`);b.textContent="Kopiert – jetzt im Chat einfügen"}catch{b.textContent="Kopieren ging nicht"}
+});
 function tpatch(id){
   const a=el(id),s=S()[id]||{};if(!a)return;
   a.querySelector(".ck input").checked=!!s.d;a.classList.toggle("done",!!s.d);
@@ -798,13 +832,14 @@ el("tdd").addEventListener("click",()=>{setDone(tcur,!S()[tcur]?.d);tdd()});
 el("tdx").addEventListener("click",()=>TD.close());
 TD.addEventListener("click",e=>{if(e.target===TD)TD.close()});
 
-/* ============ Navigation: #bibliothek (Start), #trophaeen oder #<liste> ============ */
+/* ============ Navigation: #bibliothek (Start), #trophaeen (Übersicht) oder #<liste> ============ */
 function route(){
-  const h=location.hash.slice(1),tid=LISTS.some(l=>l.id===h)?h:h==="trophaeen"?LISTS[0].id:null;
-  mode=tid?"tro":"lib";
-  el("lib").hidden=mode!=="lib";el("tro").hidden=mode!=="tro";el("hlib").hidden=mode!=="lib";el("htro").hidden=mode!=="tro";
-  for(const b of document.querySelectorAll("[data-go]"))(b.dataset.go==="trophaeen")===(mode==="tro")?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");
-  if(mode==="tro")showList(tid);else{document.title="Bibliothek";lastDims="";render()}
+  const h=location.hash.slice(1),tid=LISTS.some(l=>l.id===h&&TRO[h])?h:null;
+  mode=tid?"tro":h==="trophaeen"?"tov":"lib";
+  el("lib").hidden=el("hlib").hidden=mode!=="lib";el("tro").hidden=el("htro").hidden=mode==="lib";
+  el("tlv").hidden=el("tback").hidden=mode!=="tro";el("tov").hidden=mode!=="tov";
+  for(const b of document.querySelectorAll("#appnav [data-go]"))(b.dataset.go==="trophaeen")===(mode!=="lib")?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");
+  if(mode==="tro")showList(tid);else if(mode==="tov")tov();else{document.title="Bibliothek";lastDims="";render()}
   scrollTo(0,0);
 }
 addEventListener("hashchange",route);
