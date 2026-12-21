@@ -297,7 +297,17 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .bk{position:absolute;inset:7% 9%;overflow:hidden;border-radius:2px;background:#fff5ec;box-shadow:0 2px 6px rgb(0 0 0/.5)}
 .bk img{width:100%;height:100%;object-fit:cover}
 .hmiss{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:0 0 14px;padding:12px 14px;border-radius:14px;background:#fff3e0;color:#5a3000}.hmiss p{margin:0;flex:1 1 240px;line-height:1.45}
-.bk.art b{display:none}.bk.art{cursor:zoom-in}.bk.lb img{transform:scale(1.36)}
+.bk.art .bkt{display:none}.bk{cursor:pointer}
+/* Heft antippen: Wertungen von Metacritic und GameStar */
+.bkr{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:9px;padding:12px 11px;background:#fff8ef;color:#1d1320;opacity:0;pointer-events:none;transform:perspective(600px) rotateY(-12deg) scale(.96);transform-origin:left center;transition:opacity .35s ease,transform .35s ease}
+.bk.rate .bkr{opacity:1;pointer-events:auto;transform:none}
+.bkr h4{margin:0 0 2px;font:900 15px/1 Archivo,sans-serif;font-stretch:78%;letter-spacing:.04em;text-transform:uppercase;color:#b3124f}
+.rt{display:flex;align-items:center;gap:9px;color:inherit;text-decoration:none}
+.rt>b{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:8px;font:900 21px/1 Archivo,sans-serif;color:#fff;background:#9a9a9a}
+.rt>b.g{background:#2fb14c}.rt>b.y{background:#f2b705;color:#2b2100}.rt>b.r{background:#e0392b}.rt>b.gs{background:#1a3d8f}
+.rt span{display:flex;flex-direction:column;font:800 13px/1.15 system-ui,sans-serif}.rt small{font:500 11px/1.25 system-ui,sans-serif;color:#6b5f6e}
+.bkr .bkz{align-self:flex-start;margin-top:2px;padding:6px 10px;border:0;border-radius:99px;background:#efe3d6;color:#1d1320;font:700 12px/1 system-ui,sans-serif;cursor:zoom-in}
+.bkr .bkh{margin:0;font:500 11px/1.3 system-ui,sans-serif;color:#6b5f6e}.bk.lb img{transform:scale(1.36)}
 .bk:not(.art){background:linear-gradient(160deg,#e5186b,#ff8a00 70%,#2a1640)}
 /* Rückseite wie bei einer echten Hülle: großes Artwork mit Textkasten, darunter drei Bilder */
 .cback{position:absolute;inset:0;transform:translateZ(-2px) rotateY(180deg);backface-visibility:hidden;border-radius:4px}
@@ -311,7 +321,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .cbs i{aspect-ratio:16/10;overflow:hidden;box-shadow:0 0 0 1.5px #fff}.cbs img{width:100%;height:100%;object-fit:cover;display:block}.cbs.lb img{transform:scale(1.36)}.cbh.lb img{transform:scale(1.36)}
 #artv{background:none;width:fit-content;height:fit-content;max-width:94vw;max-height:94vh;margin:auto;border-radius:10px;overflow:hidden;cursor:zoom-out}#artv img{display:block;max-width:94vw;max-height:90vh}
 .vdesc{display:flex;flex-direction:column;gap:6px}.vdesc h3{margin:0;font-size:17px;font-weight:800}.vdesc p{margin:0;line-height:1.55}
-.bk b{position:absolute;left:0;right:0;bottom:0;padding:22% 10% 9%;background:linear-gradient(transparent,rgb(0 0 0/.78));color:#fff;font:900 15px/1.1 Archivo,sans-serif;text-shadow:0 1px 3px rgb(0 0 0/.6)}
+.bk .bkt{position:absolute;left:0;right:0;bottom:0;padding:22% 10% 9%;background:linear-gradient(transparent,rgb(0 0 0/.78));color:#fff;font:900 15px/1.1 Archivo,sans-serif;text-shadow:0 1px 3px rgb(0 0 0/.6)}
 .disc{position:relative;width:88%;aspect-ratio:1;padding:0;border:0;border-radius:50%;overflow:hidden;cursor:pointer;background:#c9ccd2;box-shadow:0 2px 8px rgb(0 0 0/.7);-webkit-mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%);mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%)}
 .disc img,.dph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dph{display:grid;place-items:center;padding:22%;text-align:center;background:linear-gradient(150deg,#e5186b,#ff8a00);color:#fff;font:900 16px/1.05 Archivo,sans-serif}
@@ -363,7 +373,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .yt svg{width:20px;height:20px}
 #tdd{margin-top:22px;width:100%;min-height:48px;border-radius:24px;border:2px solid var(--teal);background:var(--teal);color:#fff;font-weight:800;font-size:16px;cursor:pointer}
 #tdd.on{background:none;color:var(--teal)}
-.vscore b,.bk b,.dph{font-stretch:78%}
+.vscore b,.bk .bkt,.dph{font-stretch:78%}
 </style>
 <dialog id="vw" aria-labelledby="vt"><div class="vw" id="vwc"></div></dialog>
 <dialog id="artv" aria-label="Artcover"><img alt="Artcover"></dialog>
@@ -589,8 +599,16 @@ function fitBack(root){
 function paintBk(g,m){
   const bk=el('vwc').querySelector('.bk'),src=m?.match&&m.art!==g.img?m.art:null;
   bk.className='bk'+(src?' art':'')+(src&&m.artlb?' lb':'');
-  bk.innerHTML=(src?`<img src="${esc(src)}" alt="" style="object-position:${esc(m.artpos||'50%')} 50%">`:'')+`<b>${esc(g.name)}</b>`;
+  bk.innerHTML=(src?`<img src="${esc(src)}" alt="" style="object-position:${esc(m.artpos||'50%')} 50%">`:'')+`<b class="bkt">${esc(g.name)}</b>`+rateHtml(m,!!src);
   bk.querySelector('img')?.addEventListener('error',()=>{bk.querySelector('img').remove();bk.className='bk'});
+}
+// Wertungen aus huellen.json; Metacritic-Farben wie auf der Seite (ab 75 grün, ab 50 gelb, darunter rot).
+function rateHtml(m,art){
+  const row=(r,lbl,sub,cls)=>r?.s!=null?`<a class="rt" href="${esc(r.u)}" target="_blank" rel="noopener"><b class="${cls}">${r.s}</b><span>${lbl}<small>${esc(sub)}</small></span></a>`
+    :`<div class="rt"><b>–</b><span>${lbl}<small>${m?.match?'keine Wertung':'noch nicht eingetragen'}</small></span></div>`;
+  const mc=m?.mc,c=mc?.s>=75?'g':mc?.s>=50?'y':'r';
+  return `<div class="bkr"><h4>Wertungen</h4>${row(mc,'Metascore',`Metacritic${mc?.p?' · '+mc.p:''}`,c)}${row(m?.gs,'GameStar','Test-Wertung','gs')}`
+    +(art?'<button type="button" class="bkz" data-artbig>Bild groß ansehen</button>':'')+'<p class="bkh">Nochmal tippen für das Bild</p></div>';
 }
 function applyMeta(g,m){
   const v=el('vwc');if(!vw.open||v.dataset.gid!==g.id)return;
@@ -656,7 +674,7 @@ vw.addEventListener('cancel',e=>{e.preventDefault();putBack()});
 function hmiss(show){
   const x=el('hmiss'),l=show&&HUES?sorted(games.filter(g=>g.owned&&!hueFor(g))):[];
   x.hidden=!l.length;if(!l.length)return;
-  x.dataset.t=`Mach mir bitte die Hüllen (Bild im Deckel und Rückseite) für: ${l.map(g=>`${g.name} (${g.plat})`).join(', ')}.`;
+  x.dataset.t=`Mach mir bitte die Hüllen (Bild im Deckel, Rückseite und Wertungen) für: ${l.map(g=>`${g.name} (${g.plat})`).join(', ')}.`;
   x.innerHTML=`<p><b>${l.length===1?'1 Spiel hat':l.length+' Spiele haben'} noch kein eigenes Bild im Deckel:</b> ${l.map(g=>esc(g.name)).join(', ')}</p><button type="button" class="btn" data-hm>Text für Claude kopieren</button>`;
 }
 el('hmiss').addEventListener('click',async e=>{const b=e.target.closest('[data-hm]');if(!b)return;
@@ -780,7 +798,10 @@ document.addEventListener('click',e=>{
   const re=e.target.closest('[data-redit],[data-rnew]');if(re)return openShelf(re.dataset.redit||null);
   if(e.target.closest('[data-rclose]'))return rd.close();
   if(e.target.closest('[data-flip]')&&!flying)return setSt(el('vwc').dataset.st==='back'?'closed':'back');
-  const bk=e.target.closest('.bk.art');if(bk&&['open','info'].includes(el('vwc').dataset.st)){const a=el('artv');a.querySelector('img').src=bk.querySelector('img').src;a.showModal();return}
+  const bk=e.target.closest('.bk');if(bk&&['open','info'].includes(el('vwc').dataset.st)){
+    if(e.target.closest('a'))return;
+    if(e.target.closest('[data-artbig]')){const a=el('artv');a.querySelector('img').src=bk.querySelector('img').src;a.showModal();return}
+    bk.classList.toggle('rate');return}
   if(e.target.closest('#artv'))return el('artv').close();
   if(e.target.closest('.disc')&&el('vwc').dataset.st==='open')return setSt('info');
   if(e.target.closest('.door')&&!flying)return setSt(el('vwc').dataset.st==='closed'?'open':'closed');

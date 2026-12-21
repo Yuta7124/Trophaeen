@@ -18,7 +18,16 @@
    "https://image.api.playstation.com/vulcan/ap/rnd/202505/0616/b3c84f0fb852eb9c6f42b2403f03682ae2e8aeb286445266.jpg?w=400&thumb=false",
    "https://image.api.playstation.com/vulcan/ap/rnd/202606/1821/6e2a7c7eb29de1f04c32820823f66858fbc3d9ab9adf88a9.jpg?w=400&thumb=false"
   ],
-  "artpos": "50%"
+  "artpos": "50%",
+  "mc": {
+   "s": 98,
+   "p": "PS5",
+   "u": "https://www.metacritic.com/game/grand-theft-auto-vi/"
+  },
+  "gs": {
+   "s": 97,
+   "u": "https://www.gamestar.de/spiele/gta-6-grand-theft-auto-6,14149.html"
+  }
  },
  {
   "match": [
@@ -36,7 +45,16 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_c494372930ca791bdc6221eca134f2270fb2cb9f.600x338.jpg?t=1790290043",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/ss_fa6b881ef7c30522012ab2b2b83001e79baee093.600x338.jpg?t=1790290043"
   ],
-  "artpos": "50%"
+  "artpos": "50%",
+  "mc": {
+   "s": 94,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/elden-ring/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 93,
+   "u": "https://www.gamestar.de/artikel/elden-ring-test,3378168.html"
+  }
  },
  {
   "match": [
@@ -57,7 +75,16 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/bd110a9cea11491856671de276441b37449734b6/ss_bd110a9cea11491856671de276441b37449734b6.600x338.jpg?t=1774022345",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3280350/9732214efafbe68e6618806556cd448578217a04/ss_9732214efafbe68e6618806556cd448578217a04.600x338.jpg?t=1774022345"
   ],
-  "artpos": "50%"
+  "artpos": "50%",
+  "mc": {
+   "s": 91,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/death-stranding-2-on-the-beach/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 88,
+   "u": "https://www.gamestar.de/spiele/death-stranding-2-on-the-beach,15795.html"
+  }
  },
  {
   "match": [
@@ -77,7 +104,16 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201810/ss_5a2e74c1d7290052d36a340fd22b350690e20069.600x338.jpg?t=1750784496",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201810/ss_7ca56142f1670fd1381d6fb66f22504fb376e671.600x338.jpg?t=1750784496",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/201810/ss_11710ec7eb5aa699806e725e0f59a88c4cc918c6.600x338.jpg?t=1750784496"
-  ]
+  ],
+  "mc": {
+   "s": 81,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/wolfenstein-the-new-order/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 86,
+   "u": "https://www.gamestar.de/spiele/wolfenstein-the-new-order,tests,2885.html"
+  }
  },
  {
   "match": [
@@ -97,7 +133,16 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/ss_9b11ca32b4d911518a1a8739b37821e4edd93568.600x338.jpg?t=1750784023",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/ss_dd8d0a9a8a012ec1324d9775e15651628fb5a502.600x338.jpg?t=1750784023",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/350080/ss_01ec432da051cd7af48cdfbb518f5fd992a5b9dd.600x338.jpg?t=1750784023"
-  ]
+  ],
+  "mc": {
+   "s": 76,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/wolfenstein-the-old-blood/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 85,
+   "u": "https://www.gamestar.de/artikel/wolfenstein-the-old-blood-altes-blut-frisch-vergossen,3085694.html"
+  }
  },
  {
   "match": [
@@ -118,7 +163,16 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_c195852422ed8e92ffa4d68ea4bfd34291823c3e.600x338.jpg?t=1750784115",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_3abc2dfc77f8bb39eb36bf37eef23b1ab021a554.600x338.jpg?t=1750784115",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/612880/ss_848b5bc068eddc72b4156aecd8d9346a6321bb70.600x338.jpg?t=1750784115"
-  ]
+  ],
+  "mc": {
+   "s": 86,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/wolfenstein-ii-the-new-colossus/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 89,
+   "u": "https://www.gamestar.de/artikel/wolfenstein-2-the-new-colossus-brutal-gut,3321502.html"
+  }
  },
  {
   "match": [
@@ -138,7 +192,16 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/ss_4b6d7d010d1701b2b57bf8ef1b4975a04b3d632f.600x338.jpg?t=1793287496",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/ss_0d8ccac035eb175f8f19571c45c89be6ff46c2c6.600x338.jpg?t=1793287496",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850570/ss_5b02880a924e3abccfad07b3cb28112e9926d65f.600x338.jpg?t=1793287496"
-  ]
+  ],
+  "mc": {
+   "s": 86,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/death-stranding/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 83,
+   "u": "https://www.gamestar.de/spiele/death-stranding,998.html"
+  }
  },
  {
   "match": [
@@ -156,7 +219,16 @@
    "https://image.api.playstation.com/vulcan/ap/rnd/202311/3018/aec6384fa65e1c8bdaea54be563e91b68d48dbb1f1a24c18.jpg?w=400&thumb=false",
    "https://image.api.playstation.com/vulcan/ap/rnd/202612/1707/5073c7ae85405f161d57a48ce147c58758ac5f7795cb4690.jpg?w=400&thumb=false",
    "https://image.api.playstation.com/vulcan/ap/rnd/202604/1521/4569041f9aaefde9b520dd19096045ecac9ce4845137a9d7.jpg?w=400&thumb=false"
-  ]
+  ],
+  "mc": {
+   "s": 81,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/fortnite/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 85,
+   "u": "https://www.gamestar.de/artikel/fortnite-der-neue-battle-royale-koenig,3329852.html"
+  }
  },
  {
   "match": [
@@ -174,6 +246,8 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/6985c316ef6f0988ea33b17954c097268134e3d1/ss_6985c316ef6f0988ea33b17954c097268134e3d1.600x338.jpg?t=1797545746",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076/ss_e6a6a9f0cbc3e69d7e29091bc7dae19ba4727076.600x338.jpg?t=1797545746",
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/97f7ee1528784482fe81959261e1763fccede379/ss_97f7ee1528784482fe81959261e1763fccede379.600x338.jpg?t=1797545746"
-  ]
+  ],
+  "mc": null,
+  "gs": null
  }
 ]
