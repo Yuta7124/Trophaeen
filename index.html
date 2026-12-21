@@ -295,7 +295,8 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .door-back{position:absolute;inset:0;transform:rotateY(180deg);border-radius:4px;background:#16181c;box-shadow:inset 0 0 0 2px #1f232a}
 .bk{position:absolute;inset:7% 9%;overflow:hidden;border-radius:2px;background:#fff5ec;box-shadow:0 2px 6px rgb(0 0 0/.5)}
 .bk img{width:100%;height:100%;object-fit:cover}
-.bk.art b{display:none}.bk.art{cursor:zoom-in}
+.bk.art b{display:none}.bk.art{cursor:zoom-in}.bk.lb img{transform:scale(1.36)}
+.bk:not(.art){background:linear-gradient(160deg,#e5186b,#ff8a00 70%,#2a1640)}
 /* Rückseite wie bei einer echten Hülle: großes Artwork mit Textkasten, darunter drei Bilder */
 .cback{position:absolute;inset:0;transform:translateZ(-2px) rotateY(180deg);backface-visibility:hidden;border-radius:4px}
 .bks{display:flex;flex-direction:column;overflow:hidden;background:#140f22;color:#f3eef8;box-shadow:inset 0 0 0 2px rgb(255 255 255/.06)}
@@ -521,11 +522,11 @@ function showView(g,flying){
   const tro=p?`<div class="vtro"><div class="h">${cup('var(--orng)')}Trophäen<b>${p.d} / ${p.t}</b></div><div class="bar"><i style="width:${p.t?p.d/p.t*100:0}%"></i></div><button class="btn" data-tro="${tl}">Trophäenliste öffnen</button></div>`:'';
   const art=g.img?`<img src="${esc(g.img)}" alt="">`:'';
   el('vwc').innerHTML=`<div class="vcase"><div class="case"><div class="tray"><button class="disc" aria-label="Disc antippen: Details anzeigen">${art||`<span class="dph">${esc(g.name)}</span>`}</button></div>`
-    +`<div class="door" role="button" tabindex="0" aria-label="Hülle auf- oder zuklappen"><div class="door-front">${boxHtml(g)}</div><div class="door-back"><div class="bk">${art}<b>${esc(g.name)}</b></div></div></div>`
+    +`<div class="door" role="button" tabindex="0" aria-label="Hülle auf- oder zuklappen"><div class="door-front">${boxHtml(g)}</div><div class="door-back"><div class="bk"></div></div></div>`
     +`<div class="cback bks">${backInner(g,META[mkey(g)])}</div></div></div>`
     +`<div class="vbar"><p class="vhint" id="vhint"></p><button class="btn" data-back>Zurückstellen</button><button class="btn" data-flip>Rückseite</button>${p?`<button class="btn pri" data-tro="${tl}">Trophäen</button>`:''}</div>`
     +`<div class="vinfo"><h2 id="vt">${esc(g.name)}</h2><p class="vmeta">${meta}</p>${tro}${test}${g.fazit?`<p class="vfz">„${esc(g.fazit)}“</p>`:''}${v?priceHtml(g,v):''}<div class="vdesc" hidden><h3>Über das Spiel</h3><p></p></div><div class="vacts"><button class="btn pri" data-edit="${esc(g.id)}">Bearbeiten</button></div></div>`;
-  el('vwc').dataset.gid=g.id;setSt('closed');vw.showModal();fitBack(el('vwc').querySelector('.cback'));
+  el('vwc').dataset.gid=g.id;paintBk(g,META[mkey(g)]);setSt('closed');vw.showModal();fitBack(el('vwc').querySelector('.cback'));
   gameMeta(g).then(m=>applyMeta(g,m));
 }
 // Drei Schritte: zu (Cover) → aufgeklappt (Disc) → Details.
@@ -541,7 +542,7 @@ function setSt(st){
 // Rückseite: Für Spiele in huellen.json (von Claude zusammengestellt) Text, Artwork und drei Bilder von dort.
 // Sonst automatisch: Text aus der deutschen Wikipedia, Bilder vom Steam-CDN über die Steam-ID aus Wikidata (P1733).
 // Automatische Ergebnisse bleiben 30 Tage im Browser, damit nicht bei jedem Öffnen neu gesucht wird.
-const META={},mkey=g=>'huelle:'+g.name.toLowerCase(),HUE=fetch('huellen.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
+const META={},mkey=g=>'huelle2:'+g.name.toLowerCase(),HUE=fetch('huellen.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
 const steam=(a,f)=>`https://cdn.cloudflare.steamstatic.com/steam/apps/${a}/${f}`,steam2=(a,f)=>`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${a}/${f}`;
 const firstOk=async l=>{for(const u of l)if(await new Promise(r=>{const i=new Image();i.onload=()=>r(1);i.onerror=()=>r(0);i.src=u}))return u;return null};
 async function gameMeta(g){
@@ -561,7 +562,7 @@ async function gameMeta(g){
   const m={t:Date.now(),text:String(pg?.extract||'').trim()};
   const q=pg?.pageprops?.wikibase_item;
   if(q){const w=await get(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${encodeURIComponent(q)}&property=P1733&format=json&origin=*`);const a=w?.claims?.P1733?.[0]?.mainsnak?.datavalue?.value;
-    if(/^\d+$/.test(a||'')){m.art=await firstOk([steam(a,'library_600x900.jpg'),steam2(a,'library_600x900.jpg')]);m.hero=await firstOk([steam(a,'library_hero.jpg'),steam2(a,'library_hero.jpg')])}}
+    if(/^\d+$/.test(a||''))m.hero=await firstOk([steam(a,'library_hero.jpg'),steam2(a,'library_hero.jpg')])}
   try{localStorage.setItem(k,JSON.stringify(m))}catch{}
   return META[k]=m;
 }
@@ -580,9 +581,16 @@ function fitBack(root){
     for(let f=10;f>=5.5;f-=.25){x.style.fontSize=f+'px';if(x.scrollHeight<=x.clientHeight+1)return}
     if(s.length<2)return;s.pop()}
 }
+// Heft im Deckel: nie das Cover von vorne, sondern eigenes Artwork, sonst das große Spielbild, sonst nur der Titel.
+function paintBk(g,m){
+  const bk=el('vwc').querySelector('.bk'),src=[m?.art,m?.hero].find(u=>u&&u!==g.img);
+  bk.className='bk'+(src?' art':'')+(src&&src===m.art&&m.artlb?' lb':'');
+  bk.innerHTML=(src?`<img src="${esc(src)}" alt="" style="object-position:${esc(src===m.art&&m.artpos||'50%')} 50%">`:'')+`<b>${esc(g.name)}</b>`;
+  bk.querySelector('img')?.addEventListener('error',()=>{bk.querySelector('img').remove();bk.className='bk'});
+}
 function applyMeta(g,m){
   const v=el('vwc');if(!vw.open||v.dataset.gid!==g.id)return;
-  if(m?.art){const bk=v.querySelector('.bk'),i=new Image();i.alt='';i.src=m.art;bk.querySelector('img')?.remove();bk.prepend(i);bk.classList.add('art')}
+  paintBk(g,m);
   document.querySelectorAll('#vwc .cback,#fly .cf.back').forEach(r=>{r.innerHTML=backInner(g,m);document.fonts.ready.then(()=>fitBack(r))});
   const d=v.querySelector('.vdesc');if(m?.text){d.hidden=false;d.querySelector('p').textContent=m.text}
 }
