@@ -257,5 +257,51 @@
   "mc": null,
   "gs": null,
   "app": 5335510
+ },
+ {
+  "match": [
+   "alpaca stacka"
+  ],
+  "head": "Ein Turm aus Küken",
+  "acc": "#f4a259",
+  "text": "Auf einer kleinen Herbstinsel hat Mama Henne ihre Küken verloren. Als freundliches Alpaka Paz hüpfst du über Felsen und riesige Pilze, sammelst die Kleinen ein und stapelst sie dir auf den Rücken – je höher der Turm, desto wackliger wird der Weg nach Hause. Immer dabei: Streusel, das freche Eichhörnchen.",
+  "art": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655140/library_hero.jpg?t=1638209077",
+  "artpos": "6%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655140/ss_5692f72b4c7a8dae8475d053e6cb3316e0b46c77.jpg?t=1638209077",
+  "pos": "50%",
+  "box": "right",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655140/ss_81d19f3a47440235cac3706c774296c1d3b2c8c0.600x338.jpg?t=1638209077",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655140/ss_042c9d0458d358384311c26fde850c098463c224.600x338.jpg?t=1638209077",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1655140/ss_c3f3e1989eed13861e8319fb4fb656b77c49b9a2.600x338.jpg?t=1638209077"
+  ],
+  "mc": null,
+  "gs": null,
+  "app": 1655140
+ },
+ {
+  "match": [
+   "detroit become human"
+  ],
+  "head": "Werde menschlich",
+  "acc": "#4fb3ff",
+  "text": "Detroit im Jahr 2038: Androiden putzen, pflegen und arbeiten für die Menschen – bis einige von ihnen zu fühlen beginnen. Du steuerst drei von ihnen: Kara, die mit einem kleinen Mädchen flieht, Markus, der sein Volk in die Freiheit führen will, und Connor, der Abweichler jagt. Jede Entscheidung verzweigt die Geschichte, und jeder der drei kann sterben – das Spiel geht trotzdem weiter.",
+  "art": "https://i.pinimg.com/736x/6a/69/cd/6a69cd35a9256e00a7a4c0976e16859e.jpg",
+  "artpos": "50%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b1e2a185bea13cccfc662e1286912bcd6f4ee798.jpg?t=1667468479",
+  "pos": "50%",
+  "box": "bottom",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_b6dc18d77c4be0d851d1c26f1c352988ef5b07a2.600x338.jpg?t=1667468479",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_fbc13a0d5b5b784c053042eb4ea09a30de069b3a.600x338.jpg?t=1667468479",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/ss_cca3d17b5479784379aaec006dcb36a5406aed34.600x338.jpg?t=1667468479"
+  ],
+  "mc": {
+   "s": 80,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/detroit-become-human/critic-reviews/?platform=pc"
+  },
+  "gs": null,
+  "app": 1222140
  }
 ]
