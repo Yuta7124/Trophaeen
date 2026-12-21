@@ -518,6 +518,8 @@ const okImg=v=>typeof v==='string'&&v.startsWith('data:image/')&&v.length<400000
 const norm=(id,d)=>({id,name:String(d.name||'Ohne Namen'),regal:typeof d.regal==='string'&&d.regal.length<=64?d.regal:null,img:okImg(d.img),plat:plat(d.plat),owned:d.owned!==false,goal:d.goal==='100'?'100':'play',next:!!d.next,got:num(d.got),total:num(d.total),rev:Object.fromEntries(CATS.map(([k])=>[k,Math.max(0,Math.min(10,Math.round(+d.rev?.[k]||0)))])),fazit:String(d.fazit||'').slice(0,1000),sales:keep3(Array.isArray(d.sales)?d.sales.map(s=>({d:String(s?.d||''),p:num(s?.p)})):[]),cur:num(d.cur)});
 // Alphabetisch wie im echten Regal; Zahlen natürlich sortiert (Teil 2 vor Teil 10).
 const sorted=a=>a.slice().sort((x,y)=>x.name.localeCompare(y.name,'de',{numeric:true,sensitivity:'base'}));
+// Im Regal stehen die Spiele nach Plattform zusammen (Reihenfolge wie PLAT), innerhalb der Plattform nach Name.
+const byPlat=a=>sorted(a).sort((x,y)=>PLAT.indexOf(x.plat)-PLAT.indexOf(y.plat));
 const dlg=el('dlg'),frm=el('frm'),F=frm.elements,del=el('del'),LF=el('lf').elements;
 let dbErr='',regale=[],rcol=null,runsub=null,col=null,unsub=null,games=[],loaded=false,filt='all',view='own',cur=null,pic={data:null,remove:false},armed=false;
 
@@ -731,11 +733,11 @@ function render(){
   const empty=t=>`<div class="regal"><p class="empty">${t}</p><div class="brett"></div></div>`;
   if(!loaded||!any){grid.innerHTML=empty(!loaded?'Lädt …':own?'Noch keine Spiele. Tippe auf „+ Spiel“, um dein erstes einzutragen.':'Deine Wunschliste ist leer. Tippe auf „+ Spiel“, um ein Spiel draufzusetzen.');return}
   hmiss(own);
-  if(!own){const l=sorted(base.filter(g=>!g.owned&&hit(g)));grid.innerHTML=l.length?shelf(l):empty('Hier ist nichts.');return}
+  if(!own){const l=byPlat(base.filter(g=>!g.owned&&hit(g)));grid.innerHTML=l.length?shelf(l):empty('Hier ist nichts.');return}
   // „Alle“ zeigt alle Regale untereinander (erst die drei festen, dann die eigenen), die anderen Filter nur ihr eigenes.
   const all=[['open','Noch zu spielen','nuss'],['done','100 % geschafft','eiche'],['play','Nur spielen','blau'],...regale.map(x=>['r:'+x.id,x.name,x.color,x.id])];
   const sh=filt==='all'?all:filt==='next'?[['next','Als Nächstes','nuss']]:all.filter(x=>x[0]===filt);
-  grid.innerHTML=sh.map(([k,t,c,rid])=>{const l=sorted(base.filter(inShelf(k)).filter(hit));return `<section class="sblk" style="${wood(c)}"><h2 class="rt"><i></i>${esc(t)} <span>${l.length}</span>${rid?`<button class="rtb" data-redit="${esc(rid)}" aria-label="Regal ${esc(t)} bearbeiten">Bearbeiten</button>`:''}</h2>${l.length?shelf(l):empty(q?'Nichts gefunden.':'Noch keine Spiele in diesem Regal.')}</section>`}).join('');
+  grid.innerHTML=sh.map(([k,t,c,rid])=>{const l=byPlat(base.filter(inShelf(k)).filter(hit));return `<section class="sblk" style="${wood(c)}"><h2 class="rt"><i></i>${esc(t)} <span>${l.length}</span>${rid?`<button class="rtb" data-redit="${esc(rid)}" aria-label="Regal ${esc(t)} bearbeiten">Bearbeiten</button>`:''}</h2>${l.length?shelf(l):empty(q?'Nichts gefunden.':'Noch keine Spiele in diesem Regal.')}</section>`}).join('');
 }
 const rd=el('rd'),RF=el('rf').elements;let rcur=null,rarmed=false;
 const RHINT='Ein Spiel stellst du hinein, indem du es bearbeitest und unter „Regal“ dieses Regal auswählst.';
