@@ -542,12 +542,15 @@ async function gameMeta(g){
   const get=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
   const r=await get(`https://de.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=6&gsrsearch=${encodeURIComponent(g.name+' Computerspiel')}&prop=extracts|pageprops&exintro=1&explaintext=1&exsentences=6&exlimit=6&ppprop=wikibase_item`);
   if(!r)return null;
-  const words=nrm(g.name).trim().split(' ').filter(w=>w.length>1);
-  const best=Object.values(r.query?.pages||{}).map(p=>({p,s:words.filter(w=>nrm(p.title).includes(' '+w+' ')).length*10+words.filter(w=>nrm(p.extract||'').includes(' '+w+' ')).length*4+(/(computer|video)spiel/i.test(p.extract||'')?6:0)-(p.index||0)/10})).sort((a,b)=>b.s-a.s)[0];
+  // Zahlen als römische Ziffern vergleichen, damit „GTA 6“ zu „Grand Theft Auto VI“ passt.
+  const R=['','i','ii','iii','iv','v','vi','vii','viii','ix','x'],w=s=>nrm(s).replace(/ (\d{1,2})(?= )/g,(m,n)=>' '+(R[n]||n)),
+    words=w(g.name).trim().split(' ').filter(x=>x.length>1||'ivx'.includes(x)),hit=(s,x)=>s.includes(' '+x+' ');
+  const best=Object.values(r.query?.pages||{}).map(p=>{const t=w(p.title),e=w(p.extract||'');
+    return{p,s:words.filter(x=>hit(t,x)).length*10+words.filter(x=>hit(e,x)).length*4-t.trim().split(' ').filter(x=>!words.includes(x)).length*2+(/(computer|video)spiel/i.test(p.extract||'')?6:0)-(p.index||0)/10}}).sort((a,b)=>b.s-a.s)[0];
   const pg=best&&best.s>=10?best.p:null;
   const m={t:Date.now(),title:pg?.title||'',desc:String(pg?.extract||'').trim(),app:null};
   const q=pg?.pageprops?.wikibase_item;
-  if(q){const w=await get(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${encodeURIComponent(q)}&props=claims&format=json&origin=*`);const v=w?.entities?.[q]?.claims?.P1733?.[0]?.mainsnak?.datavalue?.value;if(/^\d+$/.test(v||''))m.app=v}
+  if(q){const w=await get(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${encodeURIComponent(q)}&property=P1733&format=json&origin=*`);const v=w?.claims?.P1733?.[0]?.mainsnak?.datavalue?.value;if(/^\d+$/.test(v||''))m.app=v}
   try{localStorage.setItem(k,JSON.stringify(m))}catch{}
   return META[k]=m;
 }
