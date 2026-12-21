@@ -375,7 +375,8 @@
    "x": [
     "Die optionale Meditation in Kapitel 1 nicht auslassen (Jason, am Morgen nach „Down to Earth“) – sicher ist sicher."
    ],
-   "q": "Red Bull stuft die Trophäe wegen dieser Kapitel-1-Meditation als potenziell verpassbar ein, PowerPyx und GIGA sagen, sie wird nicht gebraucht. Mitnehmen kostet nichts."
+   "q": "Red Bull stuft die Trophäe wegen dieser Kapitel-1-Meditation als potenziell verpassbar ein, PowerPyx und GIGA sagen, sie wird nicht gebraucht. Mitnehmen kostet nichts.",
+   "miss": true
   },
   {
    "id": "t30",
@@ -936,5 +937,12 @@
     "Registrieren kostet Geld – billige Autos nehmen."
    ]
   }
+ ],
+ "road": [
+  "Story durchspielen (ca. 60–80 Std.). Fahrzeuge mit der WAiNK-App und Tiere mit dem Fernglas gleich scannen, wenn du sie siehst.",
+  "In Kapitel 1 die Meditation mitnehmen – das ist der einzige Wackelkandidat („Positive Einstellung“).",
+  "Vor jedem Kapitelende einen eigenen Spielstand anlegen. Missionen lassen sich nicht wiederholen.",
+  "Nach der Story: 100-%-Checkliste, Nebenquests, Fremde und Aktivitäten abarbeiten.",
+  "Zum Schluss Geld, Besitz und riskante Sachen (Juwelier, Panzer, Tresore) – vorher speichern. Cheats erst nach der Platin."
  ]
 }

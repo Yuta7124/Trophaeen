@@ -48,6 +48,7 @@ header .in>*:not(.sun){position:relative}
 .appnav{display:inline-flex;gap:4px;padding:4px;margin-bottom:14px;border-radius:26px;background:rgb(0 0 0/.18)}
 .appnav button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:none;color:#fff;font-weight:800;cursor:pointer;white-space:nowrap}
 .appnav [aria-current=page]{background:#fff;color:#c90f5b}
+@media(max-width:430px){.appnav button{padding:0 11px}}
 h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-bottom:4px}
 .sub{margin:0 0 6px;font-weight:600}
 .sub b{font-weight:900}
@@ -60,7 +61,7 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 </style>
 <header><div class="in">
 <svg class="sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#ff8a00"/><g fill="#e5186b"><rect y="110" width="200" height="5"/><rect y="126" width="200" height="7"/><rect y="144" width="200" height="9"/><rect y="164" width="200" height="11"/><rect y="186" width="200" height="14"/></g></svg>
-<nav class="appnav" aria-label="Bereiche" id="appnav" hidden><button type="button" data-go="bibliothek">Bibliothek</button><button type="button" data-go="trophaeen">Trophäen</button></nav>
+<nav class="appnav" aria-label="Bereiche" id="appnav" hidden><button type="button" data-go="bibliothek">Bibliothek</button><button type="button" data-go="trophaeen">Trophäen</button><button type="button" data-go="statistik">Statistik</button></nav>
 <div id="hlib"><h1>Bibliothek</h1><p class="sub" id="stats">Deine Spiele im Regal und ihre Trophäen</p></div>
 <div id="htro" hidden>
 <button type="button" class="back" data-go="trophaeen" id="tback">← Alle Spiele</button>
@@ -147,6 +148,11 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .tb{position:relative;z-index:1;flex:none;width:16px;height:16px;margin-bottom:6px;color:var(--orng);filter:drop-shadow(0 1px 1px rgb(0 0 0/.8))}
 .hi{background:#2fd1c6;color:#0b1520}.mid{background:#ffb547;color:#1b0f1a}.lo{background:#ff6aa5;color:#1b0f1a}
 .dn{position:absolute;z-index:1;left:0;right:0;bottom:0;height:5px;background:#2fd1c6}
+.sp.gold .dn{height:14px;background:linear-gradient(135deg,#ffe9a3,#f7c948 45%,#d79b00)}
+.sp.gold .spi{box-shadow:inset 0 0 0 2px #f7c948,0 0 12px rgb(255 196 40/.6)}
+.sp.gold .spi::after{background:linear-gradient(100deg,transparent 30%,rgb(255 236 160/.55) 45%,transparent 60%) 0 0/100% 300% no-repeat;animation:glanz 4s ease-in-out infinite}
+@keyframes glanz{from{background-position:0 120%}to{background-position:0 -120%}}
+@media (prefers-reduced-motion:reduce){.sp.gold .spi::after{animation:none}}
 .pd{position:relative;z-index:1;flex:none;width:10px;height:10px;margin-bottom:7px;border-radius:50%;box-shadow:0 0 0 2px rgb(0 0 0/.45)}.pd.buy{background:#2fd1c6}.pd.wait{background:#ff6aa5}
 .bm{position:absolute;z-index:2;top:-10px;left:50%;width:10px;height:16px;margin-left:-5px;background:var(--orng);clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
 .brett{height:24px;background:linear-gradient(rgb(255 255 255/.3),transparent 2px),linear-gradient(transparent 7px,rgb(0 0 0/.22) 7px 8px,rgb(255 255 255/.12) 8px 9px,transparent 9px),repeating-linear-gradient(90deg,rgb(0 0 0/.06) 0 1px,transparent 1px 6px,rgb(255 255 255/.05) 6px 7px,transparent 7px 13px),linear-gradient(var(--t1,#c8955f) 0 7px,var(--t2,#7d4f2c) 7px 100%);box-shadow:0 12px 16px -8px rgb(0 0 0/.65),inset 0 -2px 0 rgb(0 0 0/.25)}
@@ -162,6 +168,9 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .stk.score{right:5px;top:calc(12% + 5px);width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:15px}
 .stk.nx{left:0;bottom:11px;background:var(--orng);color:#1b0f1a;padding:3px 6px;border-radius:0 4px 4px 0}
 .stk.prc{left:5px;top:calc(12% + 5px);background:#fff;color:#111;padding:4px 6px;border-radius:3px}.stk.prc.buy{color:#006e6a}.stk.prc.wait{color:#c90f5b}
+.stk.gold{right:0;bottom:11px;padding:4px 8px 4px 6px;border-radius:4px 0 0 4px;display:flex;gap:3px;align-items:center;color:#3b2500;background:linear-gradient(135deg,#ffe9a3,#f7c948 45%,#d79b00);box-shadow:0 0 0 1px #fff3c4 inset,0 0 14px rgb(255 196 40/.75)}
+.stk.gold::before{content:"★"}
+.box.gold .face{box-shadow:0 0 0 2px #f7c948,0 0 18px rgb(255 196 40/.55)}
 .stk.done{right:0;bottom:11px;background:#2fd1c6;color:#0b1520;padding:3px 6px;border-radius:4px 0 0 4px}
 .stk.tro{left:5px;top:calc(12% + 5px);display:flex;gap:3px;align-items:center;background:#1b0f1a;color:#fff;padding:3px 6px 3px 4px;border-radius:3px}.stk.tro svg{width:13px;height:13px;color:var(--orng)}
 .empty{color:#d9c7bd;text-align:center;margin:8px 0 0;padding:0 16px}.empty.err{max-width:520px;margin:8px auto 0;line-height:1.5}.empty.err b{color:#ffa94d}
@@ -173,6 +182,22 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 <!-- ============ Trophäenliste ============ -->
 <div id="tro" hidden>
 <style>
+.road ol{margin:0 0 12px;padding-left:24px}.road li{margin:8px 0;padding-left:4px}.road li::marker{font-weight:900;color:var(--pinkt)}
+.vp{flex:none;align-self:center;font:800 11px/1 Archivo,sans-serif;text-transform:uppercase;letter-spacing:.04em;padding:4px 7px;border-radius:6px;background:#e5186b;color:#fff}
+.done .vp{background:var(--line);color:var(--mute)}
+#stat{max-width:860px;margin:14px auto 0;padding:0 12px;display:flex;flex-direction:column;gap:12px}
+#stat h2{font-size:20px;font-weight:800;margin:14px 4px 0}
+.stl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.stl div{padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;gap:4px}
+.stl b{font:900 clamp(28px,7vw,40px)/1 Archivo,sans-serif}.stl small{color:var(--mute);font-weight:700}
+.stl .gd b{color:#c58a00}@media(prefers-color-scheme:dark){.stl .gd b{color:#ffcf4a}}
+.sgl{display:flex;flex-direction:column;gap:8px}
+.sg{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 10px;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--card);text-align:left;cursor:pointer;width:100%;font:inherit;color:inherit}
+.sg b{font-weight:800;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sg span{color:var(--mute);font-weight:700;font-variant-numeric:tabular-nums}
+.sg .bar{grid-column:1/-1;height:10px;background:var(--line)}.sg.full .bar i{background:linear-gradient(90deg,#f7c948,#ffe9a3,#e0a100)}
+.sgr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:10px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.sgr small{grid-column:1;color:var(--mute)}.sgr em{grid-row:1/3;grid-column:2;align-self:center;font:900 18px/1 Archivo,sans-serif;font-style:normal;color:var(--pinkt);font-variant-numeric:tabular-nums}
+.st0{color:var(--mute);margin:2px 4px}
 .tips{max-width:860px;margin:14px auto 0;padding:0 12px}
 .tips details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 14px}
 .tips summary{min-height:44px;display:flex;align-items:center;font-weight:800;cursor:pointer}
@@ -221,7 +246,9 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .tov0{color:var(--mute);text-align:center;padding:20px 0}
 </style>
 <section id="tov" hidden></section>
+<section id="stat" hidden></section>
 <div id="tlv">
+<section class="tips road" id="roadsec"><details open><summary id="roadsum">Fahrplan</summary><ol id="road"></ol></details></section>
 <section class="tips" id="tipsec"><details><summary id="tipsum">Wichtig vor dem Start</summary><ul id="tips"></ul></details></section>
 <div class="tctl">
 <input id="tq" type="search" placeholder="Trophäe suchen …" aria-label="Trophäe suchen">
@@ -236,7 +263,7 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 footer{max-width:1240px;margin:0 auto;padding:6px 16px 44px;font-size:14px;color:var(--mute);display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center}
 @media(max-width:600px){footer{padding-bottom:110px}}
 </style>
-<footer><button class="btn" id="inst" hidden>App installieren</button><button class="btn" id="out">Abmelden</button><span id="me"></span></footer>
+<footer><button class="btn" id="inst" hidden>App installieren</button><button class="btn" id="ton" aria-pressed="true">Ton und Vibration: an</button><button class="btn" id="out">Abmelden</button><span id="me"></span></footer>
 </div>
 
 <!-- ============ Dialoge ============ -->
@@ -439,6 +466,8 @@ let auth=null,fs=null,user=null,mode="lib";
 let TRO={},P={};// Trophäenlisten (JSON) und Fortschritt je Liste: P[liste][trophäe]={d,n}
 const nrm=s=>" "+String(s).toLowerCase().replace(/[^a-z0-9äöüß]+/g," ").trim()+" ";
 const listFor=g=>LISTS.find(l=>l.match.some(a=>nrm(g.name).includes(" "+a+" ")))?.id||null;
+// 100 %: mit Trophäenliste zählt die Liste, sonst die Erfolge aus dem Spiel-Formular.
+const full=g=>{if(!g.owned)return false;const tl=listFor(g),p=tl&&prog(tl);return p&&p.t?p.d===p.t:ach(g)==='done'};
 const prog=id=>{const L=TRO[id],s=P[id]||{};return L?{d:L.trophies.filter(t=>s[t.id]?.d).length,t:L.trophies.length}:{d:0,t:0}};
 
 /* ============ Bibliothek: Logik aus der Spiele-App, gleiche Daten ============ */
@@ -489,22 +518,22 @@ const CASE={Steam:['pc','#171a21','#c7d5e0','Steam'],'Epic Games':['pc','#2a2a2a
 const tier=s=>s>=8?'hi':s>=5?'mid':'lo';
 function spineHtml(g){
   const[k,band,ink,short]=CASE[g.plat],s=score(g.rev),v=!g.owned&&verdict(g),tl=g.owned&&listFor(g);
-  return `<button class="sp ${k}${g.owned?'':' neu'}${g.id===outId?' out':''}" data-id="${esc(g.id)}" aria-label="${esc(g.name)} herausziehen" style="--band:${band};--bink:${ink}">`
+  return `<button class="sp ${k}${g.owned?'':' neu'}${g.id===outId?' out':''}${full(g)?' gold':''}" data-id="${esc(g.id)}" aria-label="${esc(g.name)} herausziehen" style="--band:${band};--bink:${ink}">`
     +(g.owned&&g.next?'<span class="bm" aria-hidden="true"></span>':'')
     +`<span class="spi"><span class="sb">${esc(short)}</span><span class="st">${esc(g.name)}</span>`
     +(tl?cup('var(--orng)').replace('class="cup"','class="tb"'):'')
     +(s!=null?`<span class="sc ${tier(s)}">${fmt1(s)}</span>`:'')
     +(v&&v.k!=='info'?`<span class="pd ${v.k}"></span>`:'')
-    +(g.owned&&ach(g)==='done'?'<span class="dn"></span>':'')+'</span></button>';
+    +(full(g)?'<span class="dn"></span>':'')+'</span></button>';
 }
 function boxHtml(g){
   const[k,band,ink]=CASE[g.plat],v=!g.owned&&verdict(g),s=score(g.rev),tl=g.owned&&listFor(g),p=tl&&prog(tl);
-  return `<div class="box ${k}${g.owned?'':' neu'}" style="--band:${band};--bink:${ink}"><span class="cband">${esc(g.plat)}</span><span class="face"><span class="ph" aria-hidden="true">${esc(g.name)}</span>${g.img?`<img src="${esc(g.img)}" alt="Cover von ${esc(g.name)}">`:''}</span>`
+  return `<div class="box ${k}${g.owned?'':' neu'}${full(g)?' gold':''}" style="--band:${band};--bink:${ink}"><span class="cband">${esc(g.plat)}</span><span class="face"><span class="ph" aria-hidden="true">${esc(g.name)}</span>${g.img?`<img src="${esc(g.img)}" alt="Cover von ${esc(g.name)}">`:''}</span>`
     +(s!=null?`<span class="stk score ${tier(s)}">${fmt1(s)}</span>`:'')
     +(p?`<span class="stk tro">${cup('var(--orng)')}${p.d}/${p.t}</span>`:'')
     +(g.owned&&g.next?'<span class="stk nx">Als Nächstes</span>':'')
     +(!g.owned&&g.cur!=null?`<span class="stk prc ${v?v.k:''}">${eur(g.cur)}</span>`:'')
-    +(g.owned&&ach(g)==='done'?'<span class="stk done">100 %</span>':'')+'</div>';
+    +(full(g)?'<span class="stk gold">100 %</span>':'')+'</div>';
 }
 function priceHtml(g,v){
   const max=Math.max(...g.sales.map(s=>s.p))||1;
@@ -546,7 +575,8 @@ function setSt(st){
   if(st==='open'||st==='info')c.style.setProperty('--os',Math.min(1,(v.clientWidth-8)/(2*c.offsetWidth)).toFixed(3));
   // Rückseite: Hülle umdrehen und größer zeigen, damit die Beschreibung lesbar ist.
   if(st==='back'){const bs=Math.max(1,Math.min(1.6,(v.clientWidth-16)/c.offsetWidth));c.style.setProperty('--bs',bs.toFixed(3));vc.style.margin=`${Math.round(c.offsetHeight*(bs-1)/2)+6}px 0`}else vc.style.margin='';
-  v.dataset.st=st;el('vhint').textContent=st==='closed'?'Tippe auf die Hülle, um sie aufzuklappen.':st==='open'?'Tippe auf die Disc.':'';
+  if((v.dataset.st==='closed')!==(st==='closed')&&st!=='back'&&v.dataset.st!=='back')klack(st==='closed');
+  v.dataset.st=st;el('vhint').textContent=st==='closed'?'Tippe auf die Hülle, um sie aufzuklappen.':st==='open'?(launchUrl()?'Tippe auf die Disc – das Spiel startet am PC.':'Tippe auf die Disc.'):'';
   v.querySelector('[data-flip]').textContent=st==='back'?'Vorderseite':'Rückseite';
   if(st==='info')setTimeout(()=>v.querySelector('.vinfo').scrollIntoView({behavior:'smooth',block:'nearest'}),450);
 }
@@ -802,7 +832,7 @@ document.addEventListener('click',e=>{
     if(e.target.closest('.bkr')&&!e.target.closest('[data-bkback]'))return;
     bk.classList.toggle('rate');return}
   if(e.target.closest('#artv'))return el('artv').close();
-  if(e.target.closest('.disc')&&el('vwc').dataset.st==='open')return setSt('info');
+  if(e.target.closest('.disc')&&el('vwc').dataset.st==='open'){const u=launchUrl();if(u)location.href=u;return setSt('info')}
   if(e.target.closest('.door')&&!flying)return setSt(el('vwc').dataset.st==='closed'?'open':'closed');
   const ed=e.target.closest('[data-edit]');if(ed){vw.close();return openGame(ed.dataset.edit)}
   if(e.target.closest('[data-back]'))return putBack();
@@ -853,6 +883,8 @@ function wish(id,on){if(!tcol||on===!!W()[id]?.d)return;const r=tcol.doc('_wunsc
 function trForm(){const id=listFor({name:F.n.value}),p=id&&prog(id);el('trst').textContent=id?`Trophäenliste vorhanden: ${p.d} von ${p.t} geschafft. Das Spiel steht automatisch unter „Trophäen“.`:'Noch keine Trophäenliste. Hak an, dann steht das Spiel unter „Trophäen“ und Claude sucht dir die Liste mit Anleitungen online raus.';el('trwl').hidden=!!id}
 
 /* ============ Trophäenliste ============ */
+// Verpassbare Erfolge stehen in einem eigenen Abschnitt ganz oben.
+const ck=t=>t.miss||t.c==="verp"?"verp":t.c;
 const GR={P:["Platin","#7fa8d6"],G:["Gold","#d9a21b"],S:["Silber","#9aa3ad"],B:["Bronze","#b8733a"]};
 const grade=t=>GR[t.g]||["","var(--mute)"];
 const pen=`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M3 17.3V21h3.7L17.8 9.9l-3.7-3.7L3 17.3zM20.7 7a1 1 0 0 0 0-1.4l-2.3-2.3a1 1 0 0 0-1.4 0l-1.8 1.8 3.7 3.7L20.7 7z"/></svg>`;
@@ -863,7 +895,7 @@ const tsync=(t,good)=>{const s=el('tsync');s.textContent=t;s.classList.toggle("g
 
 const trow=t=>`<article class="t" id="${t.id}">
 <label class="ck"><input type="checkbox" aria-label="${esc(t.de)} erledigt"><span></span></label>
-<div class="tx"><div class="nm">${cup(grade(t)[1])}<b>${t.de}</b></div>
+<div class="tx"><div class="nm">${cup(grade(t)[1])}<b>${t.de}</b>${ck(t)==="verp"?'<span class="vp">Verpassbar</span>':""}</div>
 <div class="en">${[grade(t)[0],t.n?"#"+t.n:"",t.de!==t.en?t.en:""].filter(Boolean).join(" · ")}</div>
 <p class="ds">${t.d}</p><p class="pv"></p></div>
 <button class="ib" type="button" aria-label="Infos zu ${esc(t.de)}"><b>i</b></button>
@@ -876,7 +908,10 @@ function showList(id){
     G=TRO[id];T=G.trophies;byId=Object.fromEntries(T.map(t=>[t.id,t]));
     el("tips").innerHTML=(G.tips||[]).map(x=>`<li>${x}</li>`).join("");el("tipsec").hidden=!G.tips?.length;
     el("tipsum").textContent=`Wichtig vor dem Start – ${G.tips?.length||0} Tipps`;
-    TL.innerHTML=G.cats.map(([k,l])=>`<section class="cat" id="c-${k}" data-k="${k}"><h2>${l} <small></small></h2>${T.filter(t=>t.c===k).map(trow).join("")}</section>`).join("")+`<section class="cat" id="erl"><h2>Erledigt <small></small></h2></section><p id="tnone" hidden>Keine Trophäe gefunden.</p>`;
+    el("road").innerHTML=(G.road||[]).map(x=>`<li>${x}</li>`).join("");el("roadsec").hidden=!G.road?.length;
+    el("roadsum").textContent=`Fahrplan – ${G.road?.length||0} Schritte`;
+    const cats=G.cats.filter(([k])=>k!=="verp");if(T.some(t=>ck(t)==="verp"))cats.unshift(["verp","Verpassbar – zuerst darauf achten"]);
+    TL.innerHTML=cats.map(([k,l])=>`<section class="cat" id="c-${k}" data-k="${k}"><h2>${l} <small></small></h2>${T.filter(t=>ck(t)===k).map(trow).join("")}</section>`).join("")+`<section class="cat" id="erl"><h2>Erledigt <small></small></h2></section><p id="tnone" hidden>Keine Trophäe gefunden.</p>`;
   }
   document.title=G.title;el("title").textContent=G.title;el("sub").textContent=G.sub||"";
   T.forEach(t=>tpatch(t.id));tstats();tfilt();
@@ -902,7 +937,7 @@ function tpatch(id){
 }
 // Erledigte wandern in den Abschnitt „Erledigt“ ganz unten, offene zurück in ihre Kategorie, jeweils in Spielreihenfolge.
 function tplace(){
-  T.forEach((t,i)=>{const a=el(t.id),to=S()[t.id]?.d?el("erl"):el("c-"+t.c);if(!a||a.parentNode===to)return;
+  T.forEach((t,i)=>{const a=el(t.id),to=S()[t.id]?.d?el("erl"):el("c-"+ck(t));if(!a||a.parentNode===to)return;
     to.insertBefore(a,T.slice(i+1).map(x=>el(x.id)).find(x=>x?.parentNode===to)||null)});
 }
 function tstats(){
@@ -910,7 +945,7 @@ function tstats(){
   const s=S(),dn=t=>!!s[t.id]?.d,d=T.filter(dn).length,p=T.length?d/T.length*100:0;
   el("cnt").textContent=d+" / "+T.length;el("pct").textContent=Math.round(p)+" %";el("fill").style.width=p+"%";
   el("grades").innerHTML=Object.entries(GR).map(([g,[l]])=>{const a=T.filter(t=>t.g===g);return a.length?`<span>${l} ${a.filter(dn).length}/${a.length}</span>`:""}).join("");
-  document.querySelectorAll(".cat").forEach(c=>{const a=T.filter(t=>t.c===c.dataset.k);c.querySelector("h2 small").textContent=c.id==="erl"?d+" / "+T.length:a.filter(dn).length+" / "+a.length});
+  document.querySelectorAll(".cat").forEach(c=>{const a=T.filter(t=>ck(t)===c.dataset.k);c.querySelector("h2 small").textContent=c.id==="erl"?d+" / "+T.length:a.filter(dn).length+" / "+a.length});
 }
 function tfilt(){
   const q=el("tq").value.trim().toLowerCase(),s=S();let all=0;
@@ -924,7 +959,62 @@ function put(id){
 }
 function later(id,ms){const k=G.id+"_"+id;clearTimeout(tm[k]);tm[k]=setTimeout(()=>{tm[k]=0;put(id)},ms)}
 function flush(id){const k=G.id+"_"+id;if(tm[k]){clearTimeout(tm[k]);tm[k]=0;put(id)}}
-function setDone(id,v){S()[id]={...S()[id],d:v};tpatch(id);tstats();tfilt();put(id)}
+/* ---- Ton und Vibration (abschaltbar, Einstellung je Gerät) ---- */
+let ton=localStorage.getItem("tro-ton")!=="0",AC=null;
+function tone(f,d,v,at=0){if(!ton)return;try{AC??=new AudioContext();const t=AC.currentTime+at,o=AC.createOscillator(),g=AC.createGain();
+  o.type="triangle";o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*.7,t+d);g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.0005,t+d);
+  o.connect(g).connect(AC.destination);o.start(t);o.stop(t+d+.02)}catch{}}
+const klack=zu=>{tone(zu?260:340,.06,.12);tone(zu?180:520,.05,.07,.05)};
+const ding=()=>{tone(880,.12,.08);tone(1320,.2,.07,.08);if(ton)navigator.vibrate?.(18)};
+const tonBtn=()=>{el("ton").textContent="Ton und Vibration: "+(ton?"an":"aus");el("ton").setAttribute("aria-pressed",String(ton))};
+el("ton").addEventListener("click",()=>{ton=!ton;localStorage.setItem("tro-ton",ton?"1":"0");tonBtn();ding()});tonBtn();
+
+/* ---- Disc startet das Spiel (nur am PC mit Maus) ---- */
+const PC=matchMedia("(hover:hover) and (pointer:fine)");
+function launchUrl(){const g=games.find(x=>x.id===outId);return PC.matches&&g?.owned&&hueFor(g)?.launch||null}
+
+/* ---- Wann wurde was geholt: auf diesem Gerät abgehakt oder von Steam ---- */
+let WANN={};try{WANN=JSON.parse(localStorage.getItem("tro-wann")||"{}")}catch{}
+function when(k,ts){if(ts)WANN[k]??=ts;else delete WANN[k];try{localStorage.setItem("tro-wann",JSON.stringify(WANN))}catch{}}
+
+/* ---- Steam: Erfolge automatisch abhaken ----
+   Eine GitHub-Action holt alle 30 Minuten die freigeschalteten Erfolge (Steam Web API) und legt sie
+   im Zweig "steam" als steam-progress.json ab: {t, games:{appid:{api_name:unlocktime}}}. */
+let STEAM=null,pLoaded=false;
+fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{STEAM=j;steamSync()}).catch(()=>{});
+function steamSync(){
+  if(!STEAM?.games||!pLoaded||!tcol)return;let n=0;
+  for(const l of LISTS){const L=TRO[l.id],u=L?.app&&STEAM.games[L.app];if(!u)continue;
+    for(const t of L.trophies){const ts=t.api&&u[t.api];if(!ts)continue;
+      WANN[l.id+"_"+t.id]=ts*1000;
+      const s=(P[l.id]??={})[t.id]??={};if(s.d)continue;
+      s.d=true;n++;// n mitschicken: die Firebase-Regel verlangt g, d und n, und die Notiz bleibt so erhalten.
+      tcol.doc(l.id+"_"+t.id).set({g:l.id,d:true,n:s.n||""}).catch(()=>{});
+    }}
+  try{localStorage.setItem("tro-wann",JSON.stringify(WANN))}catch{}
+  if(n){if(mode==="tro"&&G){T.forEach(t=>tpatch(t.id));tstats();tfilt();tsync(`${n} Erfolg${n===1?"":"e"} von Steam abgehakt.`,true)}else route()}
+}
+
+/* ---- Statistik ---- */
+function stat(){
+  document.title="Statistik";el("title").textContent="Statistik";
+  const ls=LISTS.filter(l=>TRO[l.id]),own=games.filter(g=>g.owned),fulls=own.filter(full);
+  const pr=ls.map(l=>({l,g:own.find(x=>listFor(x)===l.id),...prog(l.id)})).sort((a,b)=>b.d/b.t-a.d/a.t||b.d-a.d);
+  const D=pr.reduce((a,x)=>a+x.d,0),N=pr.reduce((a,x)=>a+x.t,0);
+  const got=[];for(const l of ls)for(const t of TRO[l.id].trophies)if(P[l.id]?.[t.id]?.d)got.push({l,t,w:WANN[l.id+"_"+t.id]});
+  const rare=got.filter(x=>x.t.p!=null).sort((a,b)=>a.t.p-b.t.p).slice(0,5);
+  const last=got.filter(x=>x.w).sort((a,b)=>b.w-a.w).slice(0,6);
+  const nm=x=>esc(x.g?.name||x.l.name),pc=v=>String(v).replace(".",",");
+  el("sub").textContent=STEAM?.t?"Steam zuletzt abgeglichen: "+new Date(STEAM.t*1000).toLocaleString("de-DE",{dateStyle:"short",timeStyle:"short"}):"Dein Fortschritt über alle Spiele";
+  const row=x=>`<div class="sgr"><b>${esc(x.t.de)}</b><small>${esc(TRO[x.l.id].title)}</small>`;
+  el("stat").innerHTML=`<div class="stl"><div class="gd"><b>${fulls.length}</b><small>Spiele auf 100 %</small></div><div><b>${D}</b><small>Erfolge geholt</small></div><div><b>${N-D}</b><small>noch offen</small></div></div>`
+    +`<h2>Fortschritt je Spiel</h2><div class="sgl">${pr.map(x=>`<button type="button" class="sg${x.t&&x.d===x.t?" full":""}" data-go="${x.l.id}"><b>${nm(x)}</b><span>${x.d} / ${x.t} · ${Math.round(x.t?x.d/x.t*100:0)} %</span><span class="bar"><i style="width:${x.t?x.d/x.t*100:0}%"></i></span></button>`).join("")}</div>`
+    +`<h2>Deine seltensten Erfolge</h2>`+(rare.length?`<div class="sgl">${rare.map(x=>row(x)+`<em>${pc(x.t.p)} %</em></div>`).join("")}</div><p class="st0">So viele Steam-Spieler haben ihn auch.</p>`:`<p class="st0">Sobald du Steam-Erfolge abhakst, stehen hier die seltensten.</p>`)
+    +`<h2>Zuletzt geholt</h2>`+(last.length?`<div class="sgl">${last.map(x=>row(x)+`<em>${new Date(x.w).toLocaleDateString("de-DE",{day:"numeric",month:"short"})}</em></div>`).join("")}</div>`:`<p class="st0">Hier landen die Erfolge, die du ab jetzt abhakst oder die Steam meldet.</p>`)
+    +`<h2>100 % geschafft</h2>`+(fulls.length?`<div class="sgl">${fulls.map(g=>`<div class="sgr"><b>${esc(g.name)}</b><small>${esc(g.plat)}</small><em>★</em></div>`).join("")}</div>`:`<p class="st0">Noch kein Spiel auf 100 %.</p>`);
+}
+
+function setDone(id,v){S()[id]={...S()[id],d:v};when(G.id+"_"+id,v&&Date.now());if(v)ding();tpatch(id);tstats();tfilt();put(id)}
 
 TL.addEventListener("change",e=>{if(e.target.matches(".ck input"))setDone(e.target.closest(".t").id,e.target.checked)});
 TL.addEventListener("click",e=>{
@@ -958,11 +1048,11 @@ TD.addEventListener("click",e=>{if(e.target===TD)TD.close()});
 /* ============ Navigation: #bibliothek (Start), #trophaeen (Übersicht) oder #<liste> ============ */
 function route(){
   const h=location.hash.slice(1),tid=LISTS.some(l=>l.id===h&&TRO[h])?h:null;
-  mode=tid?"tro":h==="trophaeen"?"tov":"lib";
+  mode=tid?"tro":h==="trophaeen"?"tov":h==="statistik"?"stat":"lib";
   el("lib").hidden=el("hlib").hidden=mode!=="lib";el("tro").hidden=el("htro").hidden=mode==="lib";
-  el("tlv").hidden=el("tback").hidden=el("hprog").hidden=mode!=="tro";el("tov").hidden=mode!=="tov";
-  for(const b of document.querySelectorAll("#appnav [data-go]"))(b.dataset.go==="trophaeen")===(mode!=="lib")?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");
-  if(mode==="tro")showList(tid);else if(mode==="tov")tov();else{document.title="Bibliothek";lastDims="";render()}
+  el("tlv").hidden=el("tback").hidden=el("hprog").hidden=mode!=="tro";el("tov").hidden=mode!=="tov";el("stat").hidden=mode!=="stat";
+  for(const b of document.querySelectorAll("#appnav [data-go]"))b.dataset.go===(mode==="lib"?"bibliothek":mode==="stat"?"statistik":"trophaeen")?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current");
+  if(mode==="tro")showList(tid);else if(mode==="tov")tov();else if(mode==="stat")stat();else{document.title="Bibliothek";lastDims="";render()}
   scrollTo(0,0);
 }
 addEventListener("hashchange",route);
@@ -1007,7 +1097,8 @@ else{
       for(const x of sn.docs){const v=x.data()||{},g=typeof v.g==="string"?v.g:"",id=x.id.slice(g.length+1);if(!g||!id)continue;
         (np[g]??={})[id]=tm[x.id]?P[g]?.[id]||{}:{d:!!v.d,n:typeof v.n==="string"?v.n:""}}
       for(const k in tm)if(tm[k]){const[g,...r]=k.split("_"),id=r.join("_");(np[g]??={})[id]=P[g]?.[id]||{}}
-      P=np;
+      P=np;if(!sn.metadata.fromCache){pLoaded=true;steamSync()}
+      if(mode==="stat")stat();
       if(mode==="tro"&&G){T.forEach(t=>tpatch(t.id));tstats();tfilt();tsync(sn.metadata.fromCache?"Offline – wird gespeichert, sobald du wieder online bist.":"Gespeichert – auf PC und Handy gleich.",!sn.metadata.fromCache)}
       else render();
     },e=>tsync(e.code==="permission-denied"?"Kein Zugriff: Die Firebase-Regeln für die Trophäen fehlen.":"Laden hat nicht geklappt ("+e.code+")."));

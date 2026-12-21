@@ -52,7 +52,9 @@
    "d": "Die Flugzeuge der Alliierten retten.",
    "how": [
     "Kommt ganz am Anfang beim Abschnitt am Bordgeschütz von selbst."
-   ]
+   ],
+   "api": "ach_1",
+   "p": 94.1
   },
   {
    "id": "n2",
@@ -67,7 +69,9 @@
    ],
    "x": [
     "Die Wahl bestimmt die Zeitlinie: mit Fergus knackst du später Schaltkreise, mit Wyatt Schlösser. Laut PowerPyx sind die Sammelsachen in beiden Zeitlinien gleich."
-   ]
+   ],
+   "api": "ach_2",
+   "p": 59.3
   },
   {
    "id": "n3",
@@ -79,7 +83,9 @@
    "how": [
     "Am Ende von Kapitel 1 Wyatt wählen.",
     "Hast du zuerst Fergus gewählt: Kapitel 1 über die Kapitelauswahl wiederholen und diesmal Wyatt nehmen."
-   ]
+   ],
+   "api": "ach_3",
+   "p": 44.6
   },
   {
    "id": "n4",
@@ -90,7 +96,9 @@
    "d": "Den Widerstand finden.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_4",
+   "p": 74.6
   },
   {
    "id": "n5",
@@ -101,7 +109,9 @@
    "d": "Das Laserkraftwerk finden.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_5",
+   "p": 69.6
   },
   {
    "id": "n6",
@@ -112,7 +122,9 @@
    "d": "Das Unterwasserversteck finden.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_6",
+   "p": 60.8
   },
   {
    "id": "n7",
@@ -123,7 +135,9 @@
    "d": "Das Auge von London besiegen.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_7",
+   "p": 56.0
   },
   {
    "id": "n8",
@@ -134,7 +148,9 @@
    "d": "Einen Freund befreien.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_8",
+   "p": 53.9
   },
   {
    "id": "n9",
@@ -145,7 +161,9 @@
    "d": "Das Spiel auf beliebigem Schwierigkeitsgrad beenden.",
    "how": [
     "Einmal durchspielen – die Stufe ist egal."
-   ]
+   ],
+   "api": "ach_9",
+   "p": 46.9
   },
   {
    "id": "n10",
@@ -156,7 +174,9 @@
    "d": "Das Spiel auf „Der leibhaftige Tod“ oder „Extrem“ beenden.",
    "how": [
     "Kommt zusammen mit „Legendärer Superheld“, wenn du das letzte Kapitel auf „Extrem“ spielst – siehe dort."
-   ]
+   ],
+   "api": "ach_10",
+   "p": 13.6
   },
   {
    "id": "n11",
@@ -173,7 +193,9 @@
    "x": [
     "Über die Kapitelauswahl spielen, nicht über „Neues Spiel“ – ein neues Spiel setzt deine Vorteile zurück."
    ],
-   "w": "Letztes Kapitel"
+   "w": "Letztes Kapitel",
+   "api": "ach_11",
+   "p": 6.7
   },
   {
    "id": "n12",
@@ -184,7 +206,9 @@
    "d": "25 goldene Gegenstände sammeln.",
    "how": [
     "Kommt auf dem Weg zu „Herz aus Gold“."
-   ]
+   ],
+   "api": "ach_12",
+   "p": 18.7
   },
   {
    "id": "n13",
@@ -197,7 +221,9 @@
     "Laut PowerPyx gibt es 50 Goldgegenstände, nichts davon ist verpassbar.",
     "Lautlos getötete Kommandanten markieren einige Fundorte mit einem Fragezeichen auf der Karte.",
     "In der Kapitelauswahl siehst du, wie viele dir pro Kapitel noch fehlen. Der Video-Button zeigt alle Fundorte."
-   ]
+   ],
+   "api": "ach_13",
+   "p": 4.9
   },
   {
    "id": "n14",
@@ -208,7 +234,9 @@
    "d": "Alle 10 Briefe sammeln.",
    "how": [
     "Laut PowerPyx gibt es 10 Briefe. Fehlende über die Kapitelauswahl nachholen."
-   ]
+   ],
+   "api": "ach_14",
+   "p": 5.4
   },
   {
    "id": "n15",
@@ -221,7 +249,9 @@
     "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 1 und 8 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
     "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 01,02,03,04,05,06,07,08,09 / 08,07,06,05,04,03,02,01,09.",
     "Schaltet zusätzlich den Spielmodus „999“ frei – den brauchst du für keinen Erfolg."
-   ]
+   ],
+   "api": "ach_15",
+   "p": 6.4
   },
   {
    "id": "n16",
@@ -234,7 +264,9 @@
     "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 2 und 7 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
     "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 02,04,06,08,01,03,05,07,09 / 07,05,03,01,08,06,04,02,09.",
     "Schaltet zusätzlich den Spielmodus „Walk in the Park“ frei – den brauchst du für keinen Erfolg."
-   ]
+   ],
+   "api": "ach_16",
+   "p": 5.2
   },
   {
    "id": "n17",
@@ -247,7 +279,9 @@
     "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 3 und 6 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
     "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 03,06,09,03,06,09,03,06,09 / 06,03,09,06,03,09,06,03,09.",
     "Schaltet zusätzlich den Spielmodus „Hardcore“ frei – den brauchst du für keinen Erfolg."
-   ]
+   ],
+   "api": "ach_17",
+   "p": 5.0
   },
   {
    "id": "n18",
@@ -260,7 +294,9 @@
     "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 4 und 5 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
     "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 04,08,03,07,02,06,01,05,09 / 05,01,06,02,07,03,08,04,09.",
     "Schaltet zusätzlich den Spielmodus „Ironman“ frei – den brauchst du für keinen Erfolg."
-   ]
+   ],
+   "api": "ach_18",
+   "p": 4.9
   },
   {
    "id": "n19",
@@ -272,7 +308,9 @@
    "how": [
     "Einen Kommandanten lautlos ausschalten.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_19",
+   "p": 87.2
   },
   {
    "id": "n20",
@@ -284,7 +322,9 @@
    "how": [
     "5 lautlose Kills (Stealth-Kills) machen.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_20",
+   "p": 80.0
   },
   {
    "id": "n21",
@@ -296,7 +336,9 @@
    "how": [
     "5 lautlose Kills mit Wurfmessern. Vorher brauchst du „Messerwerfer“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_22",
+   "p": 15.9
   },
   {
    "id": "n22",
@@ -308,7 +350,9 @@
    "how": [
     "20 lautlose Kills mit Wurfmessern. Vorher brauchst du „Messerscheide +“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_22",
+   "p": 15.9
   },
   {
    "id": "n23",
@@ -320,7 +364,9 @@
    "how": [
     "5 lautlose Kills mit der schallgedämpften Pistole.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_23",
+   "p": 52.5
   },
   {
    "id": "n24",
@@ -333,7 +379,9 @@
     "5 lautlose Takedowns, während deine Gesundheit überladen ist (über 100). Vorher brauchst du „Leiser Schuss“.",
     "Gesundheit überlädst du mit Medipacks, wenn sie schon voll ist.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_24",
+   "p": 13.8
   },
   {
    "id": "n25",
@@ -345,7 +393,9 @@
    "how": [
     "5 Kommandanten lautlos ausschalten.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_25",
+   "p": 67.0
   },
   {
    "id": "n26",
@@ -357,7 +407,9 @@
    "how": [
     "Laut Wolfenstein-Wiki: 50 lautlose Kills an Soldaten und 5 lautlose Kills an Kampfhunden.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_26",
+   "p": 38.5
   },
   {
    "id": "n27",
@@ -369,7 +421,9 @@
    "how": [
     "Je 3 Kopfschuss-Kills mit Sturmgewehr und Pistole, während du über Kimme und Korn zielst.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_27",
+   "p": 72.7
   },
   {
    "id": "n28",
@@ -381,7 +435,9 @@
    "how": [
     "40 Kopfschuss-Kills.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_28",
+   "p": 64.9
   },
   {
    "id": "n29",
@@ -394,7 +450,9 @@
     "Gesundheit auf 200 überladen.",
     "Mit voller Gesundheit weitere Medipacks aufheben.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_29",
+   "p": 61.2
   },
   {
    "id": "n30",
@@ -406,7 +464,9 @@
    "how": [
     "15 Pistolen-Kills aus der Deckung.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_30",
+   "p": 16.4
   },
   {
    "id": "n31",
@@ -418,7 +478,9 @@
    "how": [
     "10 Abpraller-Kills mit dem Schrapnell-Modus der Schrotflinte. Vorher brauchst du „Pistolenmagazin +“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_31",
+   "p": 10.3
   },
   {
    "id": "n32",
@@ -430,7 +492,9 @@
    "how": [
     "80 Sturmgewehr-Kills aus der Deckung.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_32",
+   "p": 9.4
   },
   {
    "id": "n33",
@@ -442,7 +506,9 @@
    "how": [
     "3 Kills nacheinander mit dem Marksman-Gewehr, ohne das Zielfernrohr zu verlassen. Vorher brauchst du „SG-Magazin +“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_33",
+   "p": 8.4
   },
   {
    "id": "n34",
@@ -454,7 +520,9 @@
    "how": [
     "100 Sturmgewehr-, 50 Pistolen- und 25 Marksman-Kills.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_34",
+   "p": 37.0
   },
   {
    "id": "n35",
@@ -466,7 +534,9 @@
    "how": [
     "10 Kills mit zwei Waffen gleichzeitig (Akimbo).",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_35",
+   "p": 78.5
   },
   {
    "id": "n36",
@@ -478,7 +548,9 @@
    "how": [
     "3 Kills während du rutschst (aus dem Sprint ducken).",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_36",
+   "p": 20.4
   },
   {
    "id": "n37",
@@ -490,7 +562,9 @@
    "how": [
     "3 Kills nacheinander mit zwei Sturmgewehren, ohne den Abzug loszulassen. Vorher brauchst du „Ausdauer (I)“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_37",
+   "p": 14.2
   },
   {
    "id": "n38",
@@ -502,7 +576,9 @@
    "how": [
     "20 Kills an einem fest montierten Geschütz.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_38",
+   "p": 46.0
   },
   {
    "id": "n39",
@@ -514,7 +590,9 @@
    "how": [
     "5 Kills innerhalb von 10 Sekunden mit einem abmontierten schweren MG. Vorher brauchst du „Nachlader“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_39",
+   "p": 12.0
   },
   {
    "id": "n40",
@@ -527,7 +605,9 @@
     "Ein voll geladenes Laserkraftwerk leer schießen, ohne einmal danebenzutreffen.",
     "Am besten auf einen großen, langsamen Gegner oder Roboter aus der Nähe.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_40",
+   "p": 49.3
   },
   {
    "id": "n41",
@@ -539,7 +619,9 @@
    "how": [
     "5 Abpraller-Kills mit dem aufgerüsteten Laserkraftwerk. Vorher brauchst du „Automatische Panzerung“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_41",
+   "p": 9.8
   },
   {
    "id": "n42",
@@ -551,7 +633,9 @@
    "how": [
     "100 Akimbo-Kills und 25 Kills mit dem Laserkraftwerk.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_42",
+   "p": 28.4
   },
   {
    "id": "n43",
@@ -563,7 +647,9 @@
    "how": [
     "2 Gegner mit einer einzigen Granate töten.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_43",
+   "p": 73.0
   },
   {
    "id": "n44",
@@ -575,7 +661,9 @@
    "how": [
     "10 Granaten-Kills.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_45",
+   "p": 13.0
   },
   {
    "id": "n45",
@@ -587,7 +675,9 @@
    "how": [
     "Einen Kommandanten mit einer Granate töten. Vorher brauchst du „Granatentasche +“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_45",
+   "p": 13.0
   },
   {
    "id": "n46",
@@ -599,7 +689,9 @@
    "how": [
     "5 mechanische Gegner mit Granaten zerstören. Vorher brauchst du „Granatentasche ++“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_46",
+   "p": 5.1
   },
   {
    "id": "n47",
@@ -611,7 +703,9 @@
    "how": [
     "5 Kills mit zwei Unterlauf-Raketenwerfern (Akimbo) innerhalb von 10 Sekunden. Vorher brauchst du „Volltreffer“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_47",
+   "p": 4.6
   },
   {
    "id": "n48",
@@ -623,7 +717,9 @@
    "how": [
     "5 Explosions-Kills, indem du Gegner anschießt, sodass sie ihre Granate fallen lassen.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_48",
+   "p": 10.4
   },
   {
    "id": "n49",
@@ -635,7 +731,9 @@
    "how": [
     "5 Gegner mit zurückgeworfenen Granaten töten. Vorher brauchst du „Verdampfen“.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_49",
+   "p": 4.5
   },
   {
    "id": "n50",
@@ -647,7 +745,17 @@
    "how": [
     "50 Kills mit Granaten oder dem Unterlauf-Raketenwerfer.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_50",
+   "p": 17.0
   }
- ]
+ ],
+ "road": [
+  "Story auf beliebiger Stufe. Gold, Briefe, Enigma-Notizen und Vorteile nebenbei mitnehmen.",
+  "Kapitel 1 über die Kapitelauswahl wiederholen und die andere Person retten (Fergus oder Wyatt).",
+  "Fehlendes über die Kapitelauswahl nachholen – nie „Neues Spiel“, das setzt die Vorteile zurück.",
+  "Die vier Enigma-Codes im Titelmenü unter Extras lösen.",
+  "Zum Schluss das letzte Kapitel auf „Extrem“ – gibt beide Schwierigkeits-Erfolge."
+ ],
+ "app": 201810
 }

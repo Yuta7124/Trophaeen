@@ -53,7 +53,9 @@
    ],
    "x": [
     "Zwei Erfolge brauchen das Online-Netzwerk: „Vielversprechende Zeichen“ und „Ein erstklassiger Bote“."
-   ]
+   ],
+   "api": "trophy_000",
+   "p": 5.9
   },
   {
    "id": "d2",
@@ -65,7 +67,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 7 abschließen und zurück zu Sams Unterkunft."
+   "w": "Main Order 7 abschließen und zurück zu Sams Unterkunft.",
+   "api": "trophy_001",
+   "p": 80.2
   },
   {
    "id": "d3",
@@ -77,7 +81,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Kommt mit der Zwischensequenz nach Episode 1."
+   "w": "Kommt mit der Zwischensequenz nach Episode 1.",
+   "api": "trophy_002",
+   "p": 79.8
   },
   {
    "id": "d4",
@@ -89,7 +95,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 14 in Rainbow Valley abschließen."
+   "w": "Main Order 14 in Rainbow Valley abschließen.",
+   "api": "trophy_003",
+   "p": 69.3
   },
   {
    "id": "d5",
@@ -101,7 +109,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 16 am Northern Environmental Observatory abschließen."
+   "w": "Main Order 16 am Northern Environmental Observatory abschließen.",
+   "api": "trophy_004",
+   "p": 66.4
   },
   {
    "id": "d6",
@@ -113,7 +123,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 17 abschließen und den Ergebnisbildschirm wegklicken."
+   "w": "Main Order 17 abschließen und den Ergebnisbildschirm wegklicken.",
+   "api": "trophy_005",
+   "p": 65.8
   },
   {
    "id": "d7",
@@ -125,7 +137,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 23 in Heartmans Labor abschließen."
+   "w": "Main Order 23 in Heartmans Labor abschließen.",
+   "api": "trophy_006",
+   "p": 59.9
   },
   {
    "id": "d8",
@@ -137,7 +151,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 30 in East Fort Knot (F4) abschließen."
+   "w": "Main Order 30 in East Fort Knot (F4) abschließen.",
+   "api": "trophy_007",
+   "p": 53.0
   },
   {
    "id": "d9",
@@ -149,7 +165,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Nach Main Order 37 bei The Adventurer zurück zur Magellan."
+   "w": "Nach Main Order 37 bei The Adventurer zurück zur Magellan.",
+   "api": "trophy_008",
+   "p": 47.7
   },
   {
    "id": "d10",
@@ -161,7 +179,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 43 am Southern Environmental Observatory abschließen."
+   "w": "Main Order 43 am Southern Environmental Observatory abschließen.",
+   "api": "trophy_009",
+   "p": 43.8
   },
   {
    "id": "d11",
@@ -173,7 +193,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 44 im F7 North Distribution Center abschließen."
+   "w": "Main Order 44 im F7 North Distribution Center abschließen.",
+   "api": "trophy_010",
+   "p": 42.4
   },
   {
    "id": "d12",
@@ -185,7 +207,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 45 abschließen."
+   "w": "Main Order 45 abschließen.",
+   "api": "trophy_011",
+   "p": 42.3
   },
   {
    "id": "d13",
@@ -197,7 +221,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 46 in F8 Terminal Fort Knot abschließen."
+   "w": "Main Order 46 in F8 Terminal Fort Knot abschließen.",
+   "api": "trophy_012",
+   "p": 41.9
   },
   {
    "id": "d14",
@@ -209,7 +235,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Kommt mit den Zwischensequenzen nach Main Order 46."
+   "w": "Kommt mit den Zwischensequenzen nach Main Order 46.",
+   "api": "trophy_013",
+   "p": 41.8
   },
   {
    "id": "d15",
@@ -221,7 +249,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Nach Main Order 47 zurück zur Magellan und zu Sams Unterkunft."
+   "w": "Nach Main Order 47 zurück zur Magellan und zu Sams Unterkunft.",
+   "api": "trophy_014",
+   "p": 40.8
   },
   {
    "id": "d16",
@@ -233,7 +263,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Den Bosskampf „On the Beach“ gewinnen."
+   "w": "Den Bosskampf „On the Beach“ gewinnen.",
+   "api": "trophy_015",
+   "p": 40.7
   },
   {
    "id": "d17",
@@ -245,7 +277,9 @@
    "how": [
     "Story-Erfolg, kommt automatisch. Nicht verpassbar."
    ],
-   "w": "Main Order 48 abschließen und die Story beenden."
+   "w": "Main Order 48 abschließen und die Story beenden.",
+   "api": "trophy_016",
+   "p": 40.4
   },
   {
    "id": "d18",
@@ -256,7 +290,9 @@
    "d": "Zum ersten Mal einen Standardauftrag abschließen.",
    "how": [
     "Kommt ganz am Anfang von selbst."
-   ]
+   ],
+   "api": "trophy_017",
+   "p": 70.9
   },
   {
    "id": "d19",
@@ -272,7 +308,9 @@
    ],
    "x": [
     "Nicht auf „Story“ stellen, während ein Auftrag läuft."
-   ]
+   ],
+   "api": "trophy_018",
+   "p": 7.2
   },
   {
    "id": "d20",
@@ -283,7 +321,9 @@
    "d": "Zum ersten Mal eine Hilfsanfrage abschließen.",
    "how": [
     "Irgendeine Hilfsanfrage eines anderen Spielers erledigen – kommt beim normalen Spielen."
-   ]
+   ],
+   "api": "trophy_019",
+   "p": 80.1
   },
   {
    "id": "d28",
@@ -294,7 +334,9 @@
    "d": "Zum ersten Mal ein Like vergeben.",
    "how": [
     "Neben einer Konstruktion eines anderen Spielers die Like-Taste drücken."
-   ]
+   ],
+   "api": "trophy_027",
+   "p": 88.9
   },
   {
    "id": "d27",
@@ -305,7 +347,9 @@
    "d": "Zum ersten Mal eine APAS-Verbesserung aktivieren.",
    "how": [
     "Im APAS-Menü eine beliebige Verbesserung einschalten."
-   ]
+   ],
+   "api": "trophy_026",
+   "p": 77.4
   },
   {
    "id": "d31",
@@ -316,7 +360,9 @@
    "d": "Zum ersten Mal ein VR-Training abschließen.",
    "how": [
     "Irgendein VR-Trainingsprogramm abschließen."
-   ]
+   ],
+   "api": "trophy_030",
+   "p": 41.5
   },
   {
    "id": "d32",
@@ -327,7 +373,9 @@
    "d": "Zum ersten Mal einen SNW-Beitrag lesen.",
    "how": [
     "Einfach das Menü des Sozialen Netzwerks (SNW/SSS) öffnen."
-   ]
+   ],
+   "api": "trophy_031",
+   "p": 87.8
   },
   {
    "id": "d42",
@@ -338,7 +386,9 @@
    "d": "Zum ersten Mal mit einem anderen Boten tauschen.",
    "how": [
     "Mit einem NPC-Boten unterwegs Gegenstände tauschen."
-   ]
+   ],
+   "api": "trophy_041",
+   "p": 16.0
   },
   {
    "id": "d29",
@@ -349,7 +399,9 @@
    "d": "2.400 Likes für abgeschlossene Aufträge erhalten.",
    "how": [
     "Kommt beim normalen Spielen von selbst."
-   ]
+   ],
+   "api": "trophy_028",
+   "p": 82.9
   },
   {
    "id": "d30",
@@ -360,7 +412,9 @@
    "d": "50.000 Likes für abgeschlossene Aufträge erhalten.",
    "how": [
     "Kommt beim normalen Spielen, spätestens beim Hochleveln aller Einrichtungen."
-   ]
+   ],
+   "api": "trophy_029",
+   "p": 62.0
   },
   {
    "id": "d53",
@@ -371,7 +425,9 @@
    "d": "Insgesamt 500 Frachtstücke ausliefern.",
    "how": [
     "Kommt beim normalen Spielen von selbst."
-   ]
+   ],
+   "api": "trophy_052",
+   "p": 39.5
   },
   {
    "id": "d54",
@@ -382,7 +438,9 @@
    "d": "Insgesamt 2 Tonnen Fracht ausliefern.",
    "how": [
     "Kommt beim normalen Spielen von selbst."
-   ]
+   ],
+   "api": "trophy_053",
+   "p": 66.6
   },
   {
    "id": "d55",
@@ -393,7 +451,9 @@
    "d": "Insgesamt 80 km zurücklegen.",
    "how": [
     "Gezählt wird die Strecke auf den Ergebnisbildschirmen der Aufträge – kommt von selbst."
-   ]
+   ],
+   "api": "trophy_054",
+   "p": 67.3
   },
   {
    "id": "d52",
@@ -408,7 +468,9 @@
    ],
    "x": [
     "Offline steigt „Bridge Link“ kaum – online spielen."
-   ]
+   ],
+   "api": "trophy_051",
+   "p": 24.8
   },
   {
    "id": "d21",
@@ -419,7 +481,9 @@
    "d": "Zum ersten Mal ein Online-Hilfsanfrage-Schild bauen.",
    "how": [
     "Online sein und ein Hilfsanfrage-Schild aufstellen."
-   ]
+   ],
+   "api": "trophy_020",
+   "p": 50.3
   },
   {
    "id": "d22",
@@ -430,7 +494,9 @@
    "d": "Irgendeine Konstruktion bauen.",
    "how": [
     "Kommt in der Story von selbst."
-   ]
+   ],
+   "api": "trophy_021",
+   "p": 94.7
   },
   {
    "id": "d23",
@@ -445,7 +511,9 @@
    ],
    "x": [
     "Beim Bauen keine Spielstände neu laden – laut PowerPyx kann der Erfolg sonst nicht kommen."
-   ]
+   ],
+   "api": "trophy_022",
+   "p": 7.2
   },
   {
    "id": "d24",
@@ -456,7 +524,9 @@
    "d": "Zum ersten Mal mit dem Q-pid verbinden.",
    "how": [
     "Kommt in der Story von selbst."
-   ]
+   ],
+   "api": "trophy_023",
+   "p": 92.3
   },
   {
    "id": "d25",
@@ -467,7 +537,9 @@
    "d": "Alle Einrichtungen mit dem Q-pid verbinden.",
    "how": [
     "Alle 42 Einrichtungen ans Netzwerk anschließen."
-   ]
+   ],
+   "api": "trophy_024",
+   "p": 18.2
   },
   {
    "id": "d26",
@@ -480,7 +552,9 @@
     "Alle 42 Einrichtungen auf Stufe 5 bringen – der größte Zeitfresser.",
     "Manche Einrichtungen schalten erst auf höheren Stufen weitere Aufträge frei.",
     "Schnell geht's mit schweren Standardaufträgen, die viele Likes bringen."
-   ]
+   ],
+   "api": "trophy_025",
+   "p": 6.4
   },
   {
    "id": "d36",
@@ -491,7 +565,9 @@
    "d": "Einen Straßenabschnitt instandsetzen.",
    "how": [
     "Material in einen Straßenfertiger (Auto-Paver) geben, bis ein Abschnitt fertig ist."
-   ]
+   ],
+   "api": "trophy_035",
+   "p": 64.2
   },
   {
    "id": "d37",
@@ -502,7 +578,9 @@
    "d": "Drei Minen instandsetzen.",
    "how": [
     "Drei beliebige Minen wiederherstellen."
-   ]
+   ],
+   "api": "trophy_036",
+   "p": 43.0
   },
   {
    "id": "d38",
@@ -513,7 +591,9 @@
    "d": "Eine Monorail-Strecke instandsetzen und komplett wieder in Betrieb nehmen.",
    "how": [
     "Eine Strecke (West, Ost oder Mitte) komplett wiederherstellen – inklusive der Mine, an die sie angeschlossen ist."
-   ]
+   ],
+   "api": "trophy_037",
+   "p": 34.8
   },
   {
    "id": "d39",
@@ -524,7 +604,9 @@
    "d": "Zum ersten Mal Notfallhilfe leisten.",
    "how": [
     "Eine beschädigte Konstruktion mit einer Notfall-Reparaturanfrage (gelbes Hammer-Symbol) reparieren."
-   ]
+   ],
+   "api": "trophy_038",
+   "p": 28.6
   },
   {
    "id": "d33",
@@ -535,7 +617,9 @@
    "d": "Das Privatzimmer mit einem Foto aus dem Fotomodus schmücken.",
    "how": [
     "Im Privatzimmer einen Fotomodus-Screenshot als Wandbild setzen."
-   ]
+   ],
+   "api": "trophy_032",
+   "p": 15.0
   },
   {
    "id": "d43",
@@ -546,7 +630,9 @@
    "d": "Eine Live-Vorstellung im Privatzimmer ansehen.",
    "how": [
     "Im Zimmer auf der Magellan das Lied „Horizon Dreamer“ abspielen und dann Dollmans Einladung zur Vorstellung annehmen."
-   ]
+   ],
+   "api": "trophy_042",
+   "p": 22.5
   },
   {
    "id": "d34",
@@ -557,7 +643,9 @@
    "d": "Zum ersten Mal ein wildes Tier im Tierheim abliefern.",
    "how": [
     "Ein wildes Tier ins Tierheim (Animal Shelter) bringen – Tiere, die für Aufträge gebraucht werden, zählen nicht."
-   ]
+   ],
+   "api": "trophy_033",
+   "p": 50.9
   },
   {
    "id": "d35",
@@ -569,7 +657,9 @@
    "how": [
     "Am einfachsten ist das Albino-Känguru nördlich von The Data Scientist.",
     "Albino-Tiere tauchen wieder auf – nicht verpassbar."
-   ]
+   ],
+   "api": "trophy_034",
+   "p": 19.2
   },
   {
    "id": "d40",
@@ -580,7 +670,9 @@
    "d": "Zum ersten Mal eine heiße Quelle graben.",
    "how": [
     "Den Quellengräber (Hot Spring Digger) bekommst du vom Hydrologen (The Hydrologist) in Heartmans Labor. Damit an einer passenden Stelle graben."
-   ]
+   ],
+   "api": "trophy_039",
+   "p": 21.3
   },
   {
    "id": "d41",
@@ -592,7 +684,9 @@
    "how": [
     "Nachts bei klarem Himmel in eine heiße Quelle setzen und „Sterne ansehen“ wählen.",
     "Laut PowerPyx klappt es am einfachsten an der Miracle Spring oder Healing Spring."
-   ]
+   ],
+   "api": "trophy_040",
+   "p": 20.8
   },
   {
    "id": "d50",
@@ -604,7 +698,9 @@
    "how": [
     "Eine Bestia schwächen und dann eine EX-Fanggranate in ihr Maul werfen.",
     "Die Granaten gibt es nach Main Order 33."
-   ]
+   ],
+   "api": "trophy_049",
+   "p": 38.6
   },
   {
    "id": "d51",
@@ -615,7 +711,9 @@
    "d": "Die goldene Chiralkreatur besiegen.",
    "how": [
     "Laut PowerPyx zu finden nahe der Mine nördlich von F1 oder beim Tierheim. Aus der Distanz beschießen."
-   ]
+   ],
+   "api": "trophy_050",
+   "p": 28.4
   },
   {
    "id": "d44",
@@ -626,7 +724,9 @@
    "d": "Die Wahrheit über den Pizzabäcker aufdecken.",
    "how": [
     "Passiert in Episode 7 rund um den Pizzabäcker. Die genauen Schritte zeigt der Video-Button – PowerPyx hat dafür auch eine eigene Seite."
-   ]
+   ],
+   "api": "trophy_043",
+   "p": 40.9
   },
   {
    "id": "d45",
@@ -637,7 +737,9 @@
    "d": "Den Herrn des Teer-Sees besiegen.",
    "how": [
     "Hängt laut PowerPyx mit dem Fischer (The Fisherman) zusammen: Mach seine Aufträge, im Verlauf kommt es zum Kampf gegen den GD am Teer-See."
-   ]
+   ],
+   "api": "trophy_044",
+   "p": 17.5
   },
   {
    "id": "d46",
@@ -648,7 +750,9 @@
    "d": "Das Rätsel der kopflosen Reiter lösen.",
    "how": [
     "Gehört zu den Aufträgen des Geisterjägers (The Ghost Hunter)."
-   ]
+   ],
+   "api": "trophy_045",
+   "p": 44.9
   },
   {
    "id": "d47",
@@ -659,7 +763,9 @@
    "d": "Verhindern, dass Terminal Fort Knot ausgelöscht wird.",
    "how": [
     "Letzter Nebenauftrag des Geisterjägers (The Ghost Hunter)."
-   ]
+   ],
+   "api": "trophy_046",
+   "p": 9.0
   },
   {
    "id": "d48",
@@ -670,7 +776,9 @@
    "d": "Den GD-Knotenpunkt im F3-Krater erreichen.",
    "how": [
     "Der Krater liegt nördlich von Heartmans Labor. Du kannst früh mit dem Coffin Board hinfahren oder wirst nach Sub Order 121 bei The Adventurer hingeschickt."
-   ]
+   ],
+   "api": "trophy_047",
+   "p": 17.3
   },
   {
    "id": "d49",
@@ -685,7 +793,16 @@
    "x": [
     "Danach den Drawbridge-Q-pid wieder ausschalten, sonst klappen normale Lieferungen nicht richtig."
    ],
-   "w": "Nach der Story."
+   "w": "Nach der Story.",
+   "api": "trophy_048",
+   "p": 15.0
   }
- ]
+ ],
+ "road": [
+  "Story durchspielen, mindestens auf „Casual“ – im Story-Modus zählen S-Ränge nicht.",
+  "Online spielen: Likes und Verbindungen steigen viel schneller.",
+  "Nach der Story (Episode 17) alle 42 Einrichtungen auf Verbindungsstufe 5 bringen.",
+  "Restliche Welt-, Bau- und Neben-Erfolge im freien Spiel. Nichts ist verpassbar."
+ ],
+ "app": 3280350
 }

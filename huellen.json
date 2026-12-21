@@ -54,7 +54,8 @@
   "gs": {
    "s": 93,
    "u": "https://www.gamestar.de/artikel/elden-ring-test,3378168.html"
-  }
+  },
+  "launch": "steam://rungameid/1245620"
  },
  {
   "match": [
@@ -84,7 +85,8 @@
   "gs": {
    "s": 88,
    "u": "https://www.gamestar.de/spiele/death-stranding-2-on-the-beach,15795.html"
-  }
+  },
+  "launch": "steam://rungameid/3280350"
  },
  {
   "match": [
@@ -113,7 +115,8 @@
   "gs": {
    "s": 86,
    "u": "https://www.gamestar.de/spiele/wolfenstein-the-new-order,tests,2885.html"
-  }
+  },
+  "launch": "steam://rungameid/201810"
  },
  {
   "match": [
@@ -142,7 +145,8 @@
   "gs": {
    "s": 85,
    "u": "https://www.gamestar.de/artikel/wolfenstein-the-old-blood-altes-blut-frisch-vergossen,3085694.html"
-  }
+  },
+  "launch": "steam://rungameid/350080"
  },
  {
   "match": [
@@ -172,7 +176,8 @@
   "gs": {
    "s": 89,
    "u": "https://www.gamestar.de/artikel/wolfenstein-2-the-new-colossus-brutal-gut,3321502.html"
-  }
+  },
+  "launch": "steam://rungameid/612880"
  },
  {
   "match": [
@@ -201,7 +206,8 @@
   "gs": {
    "s": 83,
    "u": "https://www.gamestar.de/spiele/death-stranding,998.html"
-  }
+  },
+  "launch": "steam://rungameid/1850570"
  },
  {
   "match": [
@@ -228,7 +234,8 @@
   "gs": {
    "s": 85,
    "u": "https://www.gamestar.de/artikel/fortnite-der-neue-battle-royale-koenig,3329852.html"
-  }
+  },
+  "launch": "com.epicgames.launcher://apps/Fortnite?action=launch&silent=true"
  },
  {
   "match": [
@@ -248,6 +255,7 @@
    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/97f7ee1528784482fe81959261e1763fccede379/ss_97f7ee1528784482fe81959261e1763fccede379.600x338.jpg?t=1797545746"
   ],
   "mc": null,
-  "gs": null
+  "gs": null,
+  "launch": "steam://rungameid/5335510"
  }
 ]

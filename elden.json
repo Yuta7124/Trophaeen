@@ -53,7 +53,9 @@
    ],
    "x": [
     "Die drei Enden, Bolt of Gransax (für „Legendäre Waffen“) und Lichdrache Fortissax kannst du verpassen – siehe deren Info-Fenster."
-   ]
+   ],
+   "api": "ACH00",
+   "p": 10.5
   },
   {
    "id": "e2",
@@ -70,7 +72,10 @@
     "Vor diesem Schritt unbedingt den Spielstand sichern – danach sind die anderen Enden in diesem Durchgang zu.",
     "Am PC Spielstand sichern: Spiel beenden, den Ordner %APPDATA%\\EldenRing\\<deine Steam-ID> kopieren (Datei ER0000.sl2). Zum Zurückholen wieder hineinkopieren und dabei die Steam-Cloud für Elden Ring kurz ausschalten, sonst überschreibt sie den Stand."
    ],
-   "w": "Ganz am Ende des Spiels."
+   "w": "Ganz am Ende des Spiels.",
+   "miss": true,
+   "api": "ACH01",
+   "p": 23.9
   },
   {
    "id": "e3",
@@ -89,7 +94,10 @@
     "Vor dem Ende Spielstand sichern (siehe „Eldenfürst“).",
     "Die Questreihe hat viele Schritte – nimm am besten eine Video-Anleitung dazu (Button oben)."
    ],
-   "w": "Questreihe ab Liurnia, Ende ganz am Schluss."
+   "w": "Questreihe ab Liurnia, Ende ganz am Schluss.",
+   "miss": true,
+   "api": "ACH02",
+   "p": 28.2
   },
   {
    "id": "e4",
@@ -108,7 +116,10 @@
     "Das Annehmen der Flamme sperrt in diesem Durchgang das Eldenfürst-Ende. Deshalb erst auf einem gesicherten Spielstand machen (siehe „Eldenfürst“).",
     "Melina verlässt dich, sobald du die Flamme annimmst."
    ],
-   "w": "Sobald du in Leyndell bist; Ende ganz am Schluss."
+   "w": "Sobald du in Leyndell bist; Ende ganz am Schluss.",
+   "miss": true,
+   "api": "ACH03",
+   "p": 16.5
   },
   {
    "id": "e40",
@@ -119,7 +130,9 @@
    "d": "Die Tafelrundfeste erreichen.",
    "how": [
     "Kommt von selbst früh im Spiel: Nachdem Melina dir ihr Angebot gemacht hat, wirst du beim Rasten an einem Gnadenort zur Tafelrundfeste gebracht."
-   ]
+   ],
+   "api": "ACH39",
+   "p": 74.8
   },
   {
    "id": "e26",
@@ -132,7 +145,9 @@
     "Steht vor Schloss Sturmschleier in Limgrave.",
     "Tipp: Hol dir vorher Geisteraschen – nachts an der Kirche von Elleh gibt dir Renna die Glocke und die Wolfsasche (sobald du dein Pferd hast).",
     "Margit lässt nach dem Sieg den Talisman-Beutel fallen – damit kannst du einen Talisman mehr tragen."
-   ]
+   ],
+   "api": "ACH25",
+   "p": 70.8
   },
   {
    "id": "e5",
@@ -143,7 +158,9 @@
    "d": "Godrick besiegen.",
    "how": [
     "Endboss von Schloss Sturmschleier in Limgrave."
-   ]
+   ],
+   "api": "ACH04",
+   "p": 65.0
   },
   {
    "id": "e41",
@@ -155,7 +172,9 @@
    "how": [
     "Nach Godrick hinten aus Schloss Sturmschleier raus zum Göttlichen Turm von Limgrave und dort oben die Große Rune wiederherstellen."
    ],
-   "w": "Direkt nach Godrick."
+   "w": "Direkt nach Godrick.",
+   "api": "ACH40",
+   "p": 60.6
   },
   {
    "id": "e30",
@@ -167,7 +186,9 @@
    "how": [
     "Goldener Schatten in Leyndell, Königliche Hauptstadt – liegt auf dem Weg zu Morgott, ist also Pflicht."
    ],
-   "w": "Leyndell (dafür brauchst du zwei Große Runen)."
+   "w": "Leyndell (dafür brauchst du zwei Große Runen).",
+   "api": "ACH29",
+   "p": 50.0
   },
   {
    "id": "e7",
@@ -181,7 +202,9 @@
    ],
    "x": [
     "Hol dir in Leyndell vorher die Bolt of Gransax (siehe „Legendäre Waffen“)."
-   ]
+   ],
+   "api": "ACH06",
+   "p": 49.5
   },
   {
    "id": "e22",
@@ -192,7 +215,9 @@
    "d": "Den Feuerriesen besiegen.",
    "how": [
     "Auf den Gipfeln der Riesen auf dem Weg zur Schmiede der Riesen. Pflicht für die Story."
-   ]
+   ],
+   "api": "ACH21",
+   "p": 45.0
   },
   {
    "id": "e42",
@@ -206,7 +231,9 @@
    ],
    "x": [
     "Danach wird Leyndell später zur Aschenen Hauptstadt – Bolt of Gransax vorher holen."
-   ]
+   ],
+   "api": "ACH41",
+   "p": 44.2
   },
   {
    "id": "e21",
@@ -217,7 +244,9 @@
    "d": "Das Duo der Götterskalpe besiegen.",
    "how": [
     "In Bröckelndes Farum Azula, Pflicht für die Story."
-   ]
+   ],
+   "api": "ACH20",
+   "p": 43.2
   },
   {
    "id": "e11",
@@ -231,7 +260,9 @@
    ],
    "x": [
     "Nach Maliketh wird Leyndell zur Aschenen Hauptstadt – vorher Bolt of Gransax holen und Bernahl (Devourer's Scepter) erledigen."
-   ]
+   ],
+   "api": "ACH10",
+   "p": 41.6
   },
   {
    "id": "e12",
@@ -242,7 +273,9 @@
    "d": "Hoarah Loux besiegen.",
    "how": [
     "Am Eldenthron in Leyndell, Aschene Hauptstadt – zweite Phase des Kampfes gegen Godfrey. Pflicht für die Story."
-   ]
+   ],
+   "api": "ACH11",
+   "p": 40.5
   },
   {
    "id": "e19",
@@ -254,7 +287,9 @@
    "how": [
     "Endboss der Akademie von Raya Lucaria (Liurnia).",
     "Für die Akademie brauchst du den Academy Glintstone Key – er liegt beim Glanzsteindrachen Smarag im Westen von Liurnia."
-   ]
+   ],
+   "api": "ACH18",
+   "p": 57.9
   },
   {
    "id": "e6",
@@ -268,7 +303,9 @@
     "Rufe alle NPC-Helfer, deren Zeichen am Kampfort liegen – das macht den Kampf viel leichter.",
     "Ist auf der Burg noch kein Fest, später wiederkommen – es startet mit dem Story-Fortschritt."
    ],
-   "w": "Caelid."
+   "w": "Caelid.",
+   "api": "ACH05",
+   "p": 53.1
   },
   {
    "id": "e8",
@@ -280,7 +317,9 @@
    "how": [
     "Endboss im Vulkanherrenhaus am Gelmirberg.",
     "Nimm den Speer „Serpent-Hunter“ mit, der in der Bossarena liegt – damit ist der Kampf viel leichter."
-   ]
+   ],
+   "api": "ACH07",
+   "p": 43.5
   },
   {
    "id": "e9",
@@ -293,7 +332,9 @@
     "Ganz unten in Elphael, Stütze des Haligbaums.",
     "Zum Haligbaum brauchst du beide Hälften des Haligtree Secret Medallion: eine von Kommandant Niall (Burg Sol), die andere im Dorf der Albinauriker in Liurnia. Damit am Großen Aufzug von Rold ins Geweihte Schneefeld.",
     "Gilt als schwerster Boss des Spiels – ruhig hoch leveln und Geisterasche nutzen."
-   ]
+   ],
+   "api": "ACH08",
+   "p": 36.4
   },
   {
    "id": "e10",
@@ -305,7 +346,9 @@
    "how": [
     "Im Mohgwyn-Palast. Hin kommst du über Varrés Questreihe (Pureblood Knight's Medal) oder über einen Teleporter im Geweihten Schneefeld.",
     "Nicht verwechseln mit „Mohg, das Mal“ in Leyndell."
-   ]
+   ],
+   "api": "ACH09",
+   "p": 40.7
   },
   {
    "id": "e13",
@@ -316,7 +359,9 @@
    "d": "Placidusax besiegen.",
    "how": [
     "Versteckter Boss in Bröckelndes Farum Azula. Der Zugang führt über die Dächer nahe der Gnade „Beside the Great Bridge“ und ist schwer zu beschreiben – nimm den Video-Button oben."
-   ]
+   ],
+   "api": "ACH12",
+   "p": 30.2
   },
   {
    "id": "e20",
@@ -333,7 +378,10 @@
    "x": [
     "Verpassbar: Wählst du am Ende von Fias Questreihe die falsche Antwort, kommt der Kampf nicht. Vorher Spielstand sichern und die Questreihe mit einem Guide machen."
    ],
-   "w": "Nachdem der Erdenbaum brennt, zieht Fia in die Tiefwurzeltiefen."
+   "w": "Nachdem der Erdenbaum brennt, zieht Fia in die Tiefwurzeltiefen.",
+   "miss": true,
+   "api": "ACH19",
+   "p": 29.1
   },
   {
    "id": "e35",
@@ -345,7 +393,9 @@
    "how": [
     "Endboss von Burg Morne auf der Weinenden Halbinsel (südlich von Limgrave).",
     "Gibt dir außerdem das Grafted Blade Greatsword für „Legendäre Waffen“."
-   ]
+   ],
+   "api": "ACH34",
+   "p": 57.6
   },
   {
    "id": "e27",
@@ -356,7 +406,9 @@
    "d": "Den Roten Wolf von Radagon besiegen.",
    "how": [
     "Mitten in der Akademie von Raya Lucaria (Liurnia), auf dem Weg zu Rennala."
-   ]
+   ],
+   "api": "ACH26",
+   "p": 59.2
   },
   {
    "id": "e36",
@@ -367,7 +419,9 @@
    "d": "Die Königliche Ritterin Loretta besiegen.",
    "how": [
     "Am Ende des Herrenhauses Caria im Norden von Liurnia. Dahinter liegt Rannis Turm."
-   ]
+   ],
+   "api": "ACH35",
+   "p": 55.4
   },
   {
    "id": "e32",
@@ -378,7 +432,9 @@
    "d": "Die Imitator-Träne besiegen.",
    "how": [
     "In Nokron, Ewige Stadt. Nokron öffnet sich erst, wenn Radahn besiegt ist (Meteoritenkrater in Limgrave)."
-   ]
+   ],
+   "api": "ACH31",
+   "p": 50.8
   },
   {
    "id": "e25",
@@ -389,7 +445,9 @@
    "d": "Die Tapferen Gargoyles besiegen.",
    "how": [
     "Am Ende des Siofra-Aquädukts in Nokron."
-   ]
+   ],
+   "api": "ACH24",
+   "p": 39.8
   },
   {
    "id": "e24",
@@ -400,7 +458,9 @@
    "d": "Den Königlichen Ahnengeist besiegen.",
    "how": [
     "In Nokron, Ewige Stadt: Entzünde die Ahnen-Feuerschalen im Gebiet, dann öffnet sich der Kampf."
-   ]
+   ],
+   "api": "ACH23",
+   "p": 38.1
   },
   {
    "id": "e38",
@@ -411,7 +471,9 @@
    "d": "Den Ahnengeist besiegen.",
    "how": [
     "Am Siofra-Fluss (unterirdisch, Zugang u. a. über den Aufzug in Limgrave): Entzünde die Ahnen-Feuerschalen entlang des Wegs, dann öffnet sich der Kampf."
-   ]
+   ],
+   "api": "ACH37",
+   "p": 41.8
   },
   {
    "id": "e23",
@@ -422,7 +484,9 @@
    "d": "Den Drachenblutsoldaten besiegen.",
    "how": [
     "Am Ainsel-Fluss auf dem Weg nach Nokstella, Ewige Stadt."
-   ]
+   ],
+   "api": "ACH22",
+   "p": 39.1
   },
   {
    "id": "e34",
@@ -433,7 +497,9 @@
    "d": "Astel besiegen.",
    "how": [
     "Im Großen Kloster hinter dem See der Fäulnis (Lake of Rot) – liegt auf Rannis Questweg."
-   ]
+   ],
+   "api": "ACH33",
+   "p": 43.3
   },
   {
    "id": "e29",
@@ -444,7 +510,9 @@
    "d": "Makar besiegen.",
    "how": [
     "Am Ende des Ruin-Strewn Precipice im Norden von Liurnia – der alternative Weg hinauf zum Altus-Plateau."
-   ]
+   ],
+   "api": "ACH28",
+   "p": 47.8
   },
   {
    "id": "e37",
@@ -456,7 +524,9 @@
    "how": [
     "Endboss der Schattenburg (Shaded Castle) zwischen Altus-Plateau und Gelmirberg.",
     "Gibt dir außerdem das Marais Executioner's Sword für „Legendäre Waffen“."
-   ]
+   ],
+   "api": "ACH36",
+   "p": 39.6
   },
   {
    "id": "e28",
@@ -467,7 +537,9 @@
    "d": "Den Adligen der Götterskalpe besiegen.",
    "how": [
     "Im Vulkanherrenhaus (Tempel von Eiglay) auf dem Weg zu Rykard."
-   ]
+   ],
+   "api": "ACH27",
+   "p": 43.0
   },
   {
    "id": "e31",
@@ -478,7 +550,9 @@
    "d": "Mohg, das Mal, besiegen.",
    "how": [
     "Ganz unten in der Kanalisation unter Leyndell (Subterranean Shunning-Grounds). Hinter ihm liegt der Weg zu den Drei Fingern (Ende „Herr der Rasenden Flamme“)."
-   ]
+   ],
+   "api": "ACH30",
+   "p": 34.9
   },
   {
    "id": "e39",
@@ -489,7 +563,9 @@
    "d": "Kommandant Niall besiegen.",
    "how": [
     "Endboss von Burg Sol auf den Gipfeln der Riesen. Gibt dir eine Hälfte des Medaillons für den Haligbaum."
-   ]
+   ],
+   "api": "ACH38",
+   "p": 44.0
   },
   {
    "id": "e33",
@@ -500,7 +576,9 @@
    "d": "Loretta besiegen.",
    "how": [
     "In Miquellas Haligbaum, kurz vor Elphael."
-   ]
+   ],
+   "api": "ACH32",
+   "p": 39.8
   },
   {
    "id": "e14",
@@ -513,7 +591,9 @@
     "Eine normale Waffe auf +25 oder eine besondere Waffe (Somber) auf +10 bringen.",
     "Meist geht +10 schneller: Dafür brauchst du am Ende einen Ancient Dragon Smithing Stone, den du erst spät im Spiel findest.",
     "Aufwerten kannst du am Schmied in der Tafelrundfeste."
-   ]
+   ],
+   "api": "ACH13",
+   "p": 45.5
   },
   {
    "id": "e15",
@@ -536,7 +616,10 @@
    "x": [
     "Bolt of Gransax ist verpassbar: Nach Maliketh wird Leyndell zur Aschenen Hauptstadt und der Speer ist weg. Hol ihn direkt in Leyndell.",
     "Laut Fextralife kann der Erfolg nach einem Patch hängen: alle 9 Waffen in die Truhe am Gnadenort legen und wieder herausnehmen."
-   ]
+   ],
+   "miss": true,
+   "api": "ACH14",
+   "p": 18.3
   },
   {
    "id": "e16",
@@ -555,7 +638,9 @@
    ],
    "x": [
     "Aschen können dir andere Spieler nicht geben – du musst sie selbst holen."
-   ]
+   ],
+   "api": "ACH15",
+   "p": 17.7
   },
   {
    "id": "e17",
@@ -575,7 +660,9 @@
    ],
    "x": [
     "Auch Zauber können dir andere Spieler nicht geben."
-   ]
+   ],
+   "api": "ACH16",
+   "p": 17.2
   },
   {
    "id": "e18",
@@ -593,7 +680,17 @@
     "Marika's Soreseal – Altar in einem Raum mit Stonesword-Key-Sperre in Elphael.",
     "Old Lord's Talisman – Truhe in Bröckelndes Farum Azula.",
     "Erdtree's Favor +2 – an einem toten Baum in Leyndell, Aschene Hauptstadt (erst ganz am Ende)."
-   ]
+   ],
+   "api": "ACH17",
+   "p": 17.7
   }
- ]
+ ],
+ "road": [
+  "Erkunden und Bosse im eigenen Tempo. Legendäre Waffen, Zauber, Talismane und Aschen unterwegs einsammeln – die Fundorte stehen im jeweiligen Erfolg.",
+  "Vor Maliketh in Leyndell den Bolt of Gransax holen, danach ist er weg.",
+  "Fias Questreihe sauber abschließen, sonst fehlt Lichdrache Fortissax.",
+  "Vor dem Elden-Biest den Spielstand sichern und damit alle drei Enden holen.",
+  "Was dann noch fehlt (Großbosse, Ausrüstung), in NG+ nachholen."
+ ],
+ "app": 1245620
 }

@@ -49,7 +49,9 @@
    "d": "In Burg Wolfenstein eindringen.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_1",
+   "p": 94.1
   },
   {
    "id": "o2",
@@ -60,7 +62,9 @@
    "d": "Aus Burg Wolfenstein entkommen.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_2",
+   "p": 69.6
   },
   {
    "id": "o3",
@@ -71,7 +75,9 @@
    "d": "Teil 1 abschließen.",
    "how": [
     "Story-Erfolg, kommt automatisch beim Durchspielen."
-   ]
+   ],
+   "api": "ach_3",
+   "p": 68.0
   },
   {
    "id": "o4",
@@ -88,7 +94,9 @@
    "x": [
     "Beide in einem Durchgang geht nicht. Dieser Weg schaltet die Herausforderungskarte „Werkstatt“ frei."
    ],
-   "w": "Kapitel 6"
+   "w": "Kapitel 6",
+   "api": "ach_4",
+   "p": 34.6
   },
   {
    "id": "o5",
@@ -105,7 +113,9 @@
    "x": [
     "Beide in einem Durchgang geht nicht. Dieser Weg schaltet die Herausforderungskarte „Badehaus“ frei."
    ],
-   "w": "Kapitel 6"
+   "w": "Kapitel 6",
+   "api": "ach_5",
+   "p": 42.7
   },
   {
    "id": "o6",
@@ -116,7 +126,9 @@
    "d": "Das Spiel auf beliebigem Schwierigkeitsgrad beenden.",
    "how": [
     "Einmal durchspielen – die Stufe ist egal."
-   ]
+   ],
+   "api": "ach_6",
+   "p": 58.7
   },
   {
    "id": "o7",
@@ -127,7 +139,9 @@
    "d": "Das Spiel auf „Der leibhaftige Tod“ oder „Extrem“ beenden.",
    "how": [
     "Kommt zusammen mit „Legendärer Superheld“, wenn du das letzte Kapitel auf „Extrem“ spielst – siehe dort."
-   ]
+   ],
+   "api": "ach_7",
+   "p": 17.4
   },
   {
    "id": "o8",
@@ -143,7 +157,9 @@
    "x": [
     "Nicht mitten im ersten Durchgang auf „Extrem“ umstellen – das zählt laut Spielern nicht. Erst durchspielen, dann über die Kapitelauswahl."
    ],
-   "w": "Kapitel 8"
+   "w": "Kapitel 8",
+   "api": "ach_8",
+   "p": 9.5
   },
   {
    "id": "o9",
@@ -154,7 +170,9 @@
    "d": "Alle Albtraum-Level abschließen.",
    "how": [
     "Kommt, wenn du alle 9 Albträume geschafft hast – einer im Prolog und je einer in den Kapiteln 1 bis 8."
-   ]
+   ],
+   "api": "ach_9",
+   "p": 6.1
   },
   {
    "id": "o10",
@@ -168,7 +186,9 @@
     "Im Prolog-Albtraum gibt es laut PowerPyx keinen Schlüssel – du musst nur das Tor am Ende erreichen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Prolog"
+   "w": "Prolog",
+   "api": "ach_10",
+   "p": 9.2
   },
   {
    "id": "o11",
@@ -182,7 +202,9 @@
     "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 1"
+   "w": "Kapitel 1",
+   "api": "ach_11",
+   "p": 24.2
   },
   {
    "id": "o12",
@@ -196,7 +218,9 @@
     "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 2"
+   "w": "Kapitel 2",
+   "api": "ach_12",
+   "p": 13.4
   },
   {
    "id": "o13",
@@ -210,7 +234,9 @@
     "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 3"
+   "w": "Kapitel 3",
+   "api": "ach_13",
+   "p": 26.9
   },
   {
    "id": "o14",
@@ -224,7 +250,9 @@
     "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 4"
+   "w": "Kapitel 4",
+   "api": "ach_14",
+   "p": 20.4
   },
   {
    "id": "o15",
@@ -238,7 +266,9 @@
     "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 5"
+   "w": "Kapitel 5",
+   "api": "ach_15",
+   "p": 21.0
   },
   {
    "id": "o16",
@@ -252,7 +282,9 @@
     "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 6"
+   "w": "Kapitel 6",
+   "api": "ach_16",
+   "p": 20.7
   },
   {
    "id": "o17",
@@ -266,7 +298,9 @@
     "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 7"
+   "w": "Kapitel 7",
+   "api": "ach_17",
+   "p": 10.7
   },
   {
    "id": "o18",
@@ -280,7 +314,9 @@
     "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
     "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
    ],
-   "w": "Kapitel 8"
+   "w": "Kapitel 8",
+   "api": "ach_18",
+   "p": 22.5
   },
   {
    "id": "o19",
@@ -292,7 +328,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_19",
+   "p": 5.6
   },
   {
    "id": "o20",
@@ -304,7 +342,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_20",
+   "p": 4.6
   },
   {
    "id": "o21",
@@ -316,7 +356,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_21",
+   "p": 4.5
   },
   {
    "id": "o22",
@@ -328,7 +370,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_22",
+   "p": 4.2
   },
   {
    "id": "o23",
@@ -340,7 +384,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_23",
+   "p": 4.0
   },
   {
    "id": "o24",
@@ -352,7 +398,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_24",
+   "p": 4.1
   },
   {
    "id": "o25",
@@ -364,7 +412,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_25",
+   "p": 3.9
   },
   {
    "id": "o26",
@@ -377,7 +427,9 @@
     "Die Werkstatt-Karte bekommst du nur, wenn du in Kapitel 6 Kessler rettest (rechter Weg).",
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_26",
+   "p": 3.9
   },
   {
    "id": "o27",
@@ -390,7 +442,9 @@
     "Die Badehaus-Karte bekommst du nur, wenn du in Kapitel 6 Annette rettest (linker Weg).",
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_27",
+   "p": 4.0
   },
   {
    "id": "o28",
@@ -402,7 +456,9 @@
    "how": [
     "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
     "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
-   ]
+   ],
+   "api": "ach_28",
+   "p": 3.9
   },
   {
    "id": "o29",
@@ -413,7 +469,9 @@
    "d": "5 Briefe sammeln.",
    "how": [
     "Kommt auf dem Weg zu „Postbote“."
-   ]
+   ],
+   "api": "ach_29",
+   "p": 54.9
   },
   {
    "id": "o30",
@@ -425,7 +483,9 @@
    "how": [
     "Laut PowerPyx gibt es 10 Briefe, nichts ist verpassbar.",
     "Sammelsachen zählen sofort beim Aufheben. Fehlende über die Kapitelauswahl nachholen – dort steht, was pro Kapitel fehlt."
-   ]
+   ],
+   "api": "ach_30",
+   "p": 7.9
   },
   {
    "id": "o31",
@@ -436,7 +496,9 @@
    "d": "8 goldene Gegenstände sammeln.",
    "how": [
     "Kommt auf dem Weg zu „Goldmeister“."
-   ]
+   ],
+   "api": "ach_31",
+   "p": 73.6
   },
   {
    "id": "o32",
@@ -447,7 +509,9 @@
    "d": "16 goldene Gegenstände sammeln.",
    "how": [
     "Kommt auf dem Weg zu „Goldmeister“."
-   ]
+   ],
+   "api": "ach_32",
+   "p": 61.4
   },
   {
    "id": "o33",
@@ -458,7 +522,9 @@
    "d": "32 goldene Gegenstände sammeln.",
    "how": [
     "Kommt auf dem Weg zu „Goldmeister“."
-   ]
+   ],
+   "api": "ach_33",
+   "p": 25.9
   },
   {
    "id": "o34",
@@ -471,7 +537,9 @@
     "Laut PowerPyx gibt es genau 64 Goldgegenstände.",
     "Hol dir früh den Vorteil „Adlerauge“ – dann sind alle Sammelsachen auf der Karte markiert.",
     "In der Kapitelauswahl siehst du, wie viele pro Kapitel fehlen. Der Video-Button zeigt alle Fundorte."
-   ]
+   ],
+   "api": "ach_34",
+   "p": 6.2
   },
   {
    "id": "o35",
@@ -484,7 +552,9 @@
     "20 Kommandanten lautlos ausschalten.",
     "Lohnt sich früh: Danach siehst du alle Sammelsachen und Albtraum-Betten auf der Karte.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_35",
+   "p": 25.7
   },
   {
    "id": "o36",
@@ -497,7 +567,9 @@
     "Gesundheit auf 200 überladen.",
     "Mit voller Gesundheit weitere Medipacks aufheben.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_36",
+   "p": 74.9
   },
   {
    "id": "o37",
@@ -509,7 +581,9 @@
    "how": [
     "Gesundheit auf 250 überladen.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_37",
+   "p": 49.3
   },
   {
    "id": "o38",
@@ -521,7 +595,9 @@
    "how": [
     "5 Gegner nacheinander töten, während deine Gesundheit überladen ist.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_38",
+   "p": 46.5
   },
   {
    "id": "o39",
@@ -533,7 +609,9 @@
    "how": [
     "100 Helme von getöteten Gegnern aufsammeln.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_39",
+   "p": 64.5
   },
   {
    "id": "o40",
@@ -545,7 +623,9 @@
    "how": [
     "Rüstung auf 200 überladen.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_40",
+   "p": 14.2
   },
   {
    "id": "o41",
@@ -557,7 +637,9 @@
    "how": [
     "100 Kills mit zwei Waffen gleichzeitig (Akimbo).",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_41",
+   "p": 40.4
   },
   {
    "id": "o42",
@@ -569,7 +651,9 @@
    "how": [
     "3 Gegner mit einer einzigen Granate töten.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_42",
+   "p": 54.8
   },
   {
    "id": "o43",
@@ -581,7 +665,9 @@
    "how": [
     "25 lautlose Takedowns.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_43",
+   "p": 38.4
   },
   {
    "id": "o44",
@@ -593,7 +679,9 @@
    "how": [
     "50 Kills mit der Kampfpistole.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_44",
+   "p": 13.7
   },
   {
    "id": "o45",
@@ -605,7 +693,9 @@
    "how": [
     "50 Kills mit dem Schockhammer.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_45",
+   "p": 63.3
   },
   {
    "id": "o46",
@@ -617,7 +707,9 @@
    "how": [
     "50 Kills mit dem Bombenschuss.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_46",
+   "p": 58.6
   },
   {
    "id": "o47",
@@ -629,7 +721,9 @@
    "how": [
     "200 Kills mit dem schweren MG (MG 46).",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_47",
+   "p": 10.4
   },
   {
    "id": "o48",
@@ -641,7 +735,9 @@
    "how": [
     "20-mal einen Gegner mit der letzten Kugel im Magazin töten.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_48",
+   "p": 59.7
   },
   {
    "id": "o49",
@@ -653,7 +749,9 @@
    "how": [
     "50 Gegner aus der Deckung heraus töten.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_49",
+   "p": 17.8
   },
   {
    "id": "o50",
@@ -666,7 +764,17 @@
     "10 Untoten (Shambler) mit den Rohren den Kopf einschlagen.",
     "Die Untoten tauchen in der zweiten Spielhälfte auf.",
     "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
-   ]
+   ],
+   "api": "ach_50",
+   "p": 25.6
   }
- ]
+ ],
+ "road": [
+  "Story durchspielen und früh „Adlerauge“ holen (20 Kommandanten lautlos) – dann sind alle Sammelsachen auf der Karte.",
+  "In jedem Kapitel das Albtraum-Bett mitnehmen.",
+  "Kapitel 6 zweimal: einmal rechts (Kessler), einmal links (Annette).",
+  "Alle Herausforderungskarten auf Gold – Werkstatt und Badehaus brauchen den passenden Weg aus Kapitel 6.",
+  "Zum Schluss Kapitel 8 über die Kapitelauswahl auf „Extrem“."
+ ],
+ "app": 350080
 }

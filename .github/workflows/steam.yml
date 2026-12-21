@@ -1,0 +1,26 @@
+name: Steam-Erfolge abgleichen
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: steam
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Erfolge holen
+        env:
+          STEAM_ID: "76561199018169466"
+        run: |
+          curl -sfL "https://raw.githubusercontent.com/${{ github.repository }}/steam/steam-progress.json" -o /tmp/alt.json || echo '{}' > /tmp/alt.json
+          python3 .github/steam_sync.py /tmp/alt.json /tmp/steam-progress.json
+      - name: Im Zweig "steam" speichern
+        run: |
+          mkdir /tmp/out && cp /tmp/steam-progress.json /tmp/out/ && cd /tmp/out
+          git init -q -b steam
+          git add steam-progress.json
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Steam-Abgleich"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" steam
