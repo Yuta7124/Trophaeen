@@ -296,16 +296,18 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .bk{position:absolute;inset:7% 9%;overflow:hidden;border-radius:2px;background:#fff5ec;box-shadow:0 2px 6px rgb(0 0 0/.5)}
 .bk img{width:100%;height:100%;object-fit:cover}
 .bk.art b{display:none}.bk.art{cursor:zoom-in}
-/* Rückseite der Hülle: Artwork oben, Beschreibung, Plattform-Band unten */
-.cback{position:absolute;inset:0;transform:translateZ(-2px) rotateY(180deg);backface-visibility:hidden;display:flex;flex-direction:column;overflow:hidden;border-radius:4px;background:#101216;color:#ece8e1;box-shadow:inset 0 0 0 2px #1f232a}
-.cbh{flex:none;height:36%;position:relative;background:linear-gradient(150deg,#e5186b,#ff8a00)}.cbh img{width:100%;height:100%;object-fit:cover;display:block}
-.cbt{flex:1;min-height:0;display:flex;flex-direction:column;gap:5px;padding:8px 10px 6px}
-.cbt b{font:900 14px/1.1 Archivo,sans-serif;font-stretch:78%}
-.cbd{margin:0;font-size:10.5px;line-height:1.38;display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden}
-.cbs{margin-top:auto;font-size:9px;opacity:.7}.cbs a{color:inherit}
-.cback .cband{height:9%;min-height:0}
+/* Rückseite wie bei einer echten Hülle: großes Artwork mit Textkasten, darunter drei Bilder */
+.cback{position:absolute;inset:0;transform:translateZ(-2px) rotateY(180deg);backface-visibility:hidden;border-radius:4px}
+.bks{display:flex;flex-direction:column;overflow:hidden;background:#140f22;color:#f3eef8;box-shadow:inset 0 0 0 2px rgb(255 255 255/.06)}
+.cbh{flex:1;min-height:0;position:relative;background:linear-gradient(160deg,#e5186b,#ff8a00 70%,#2a1640)}.cbh img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.cbx{position:absolute;top:6%;right:5%;width:56%;max-height:88%;overflow:hidden;box-sizing:border-box;padding:.8em .85em;background:rgb(22 12 40/.74);border-radius:2px;font-size:8px;line-height:1.32}
+.cbx.l{right:auto;left:5%}.cbx.b{top:auto;bottom:4%;left:5%;width:auto;max-height:46%}
+.cbk{display:block;margin-bottom:.35em;color:var(--acc,#ff9ec4);font:900 1.45em/1.02 Archivo,sans-serif;font-stretch:78%;letter-spacing:.06em;text-transform:uppercase}
+.cbd{margin:0;hyphens:auto}
+.cbs{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:4.5% 5% 6%}
+.cbs i{aspect-ratio:16/10;overflow:hidden;box-shadow:0 0 0 1.5px #fff}.cbs img{width:100%;height:100%;object-fit:cover;display:block}.cbs.lb img{transform:scale(1.36)}
 #artv{background:none;width:fit-content;height:fit-content;max-width:94vw;max-height:94vh;margin:auto;border-radius:10px;overflow:hidden;cursor:zoom-out}#artv img{display:block;max-width:94vw;max-height:90vh}
-.vdesc{display:flex;flex-direction:column;gap:6px}.vdesc h3{margin:0;font-size:17px;font-weight:800}.vdesc p{margin:0;line-height:1.55}.vdesc small{color:var(--mute)}.vdesc a{color:inherit}
+.vdesc{display:flex;flex-direction:column;gap:6px}.vdesc h3{margin:0;font-size:17px;font-weight:800}.vdesc p{margin:0;line-height:1.55}
 .bk b{position:absolute;left:0;right:0;bottom:0;padding:22% 10% 9%;background:linear-gradient(transparent,rgb(0 0 0/.78));color:#fff;font:900 15px/1.1 Archivo,sans-serif;text-shadow:0 1px 3px rgb(0 0 0/.6)}
 .disc{position:relative;width:88%;aspect-ratio:1;padding:0;border:0;border-radius:50%;overflow:hidden;cursor:pointer;background:#c9ccd2;box-shadow:0 2px 8px rgb(0 0 0/.7);-webkit-mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%);mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%)}
 .disc img,.dph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -324,7 +326,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 #fly{position:fixed;inset:0;width:100%;height:100%;margin:0;padding:0;border:0;background:transparent;overflow:visible;pointer-events:none;perspective:1400px}
 .cube{position:absolute;transform-style:preserve-3d;will-change:transform}
 .cf{position:absolute;top:0;left:0;width:100%;height:100%;backface-visibility:hidden}.cf .box{height:100%;aspect-ratio:auto}
-.cf.back{border-radius:4px;background:#0d0d0f;box-shadow:inset 0 0 0 1px rgb(255 255 255/.08)}.cf.edge{background:linear-gradient(90deg,#1b1b1e,#0a0a0b)}
+.cf.back{border-radius:4px}.cf.edge{background:linear-gradient(90deg,#1b1b1e,#0a0a0b)}
 @keyframes pull{from{transform:translateY(40px) rotateY(-80deg) scale(.5);opacity:.2}to{transform:none;opacity:1}}
 .vinfo{width:100%;max-width:600px;display:flex;flex-direction:column;gap:14px;padding-top:16px;border-top:1px solid var(--line)}
 .vinfo h2{font-size:clamp(28px,5vw,36px);font-weight:900}
@@ -517,10 +519,10 @@ function showView(g,flying){
   const art=g.img?`<img src="${esc(g.img)}" alt="">`:'';
   el('vwc').innerHTML=`<div class="vcase"><div class="case"><div class="tray"><button class="disc" aria-label="Disc antippen: Details anzeigen">${art||`<span class="dph">${esc(g.name)}</span>`}</button></div>`
     +`<div class="door" role="button" tabindex="0" aria-label="Hülle auf- oder zuklappen"><div class="door-front">${boxHtml(g)}</div><div class="door-back"><div class="bk">${art}<b>${esc(g.name)}</b></div></div></div>`
-    +`<div class="cback" style="--band:${CASE[g.plat][1]};--bink:${CASE[g.plat][2]}"><div class="cbh">${art}</div><div class="cbt"><b>${esc(g.name)}</b><p class="cbd">Beschreibung wird geladen …</p><small class="cbs"></small></div><span class="cband">${esc(g.plat)}</span></div></div></div>`
+    +`<div class="cback bks">${backInner(g,META[mkey(g)])}</div></div></div>`
     +`<div class="vbar"><p class="vhint" id="vhint"></p><button class="btn" data-back>Zurückstellen</button><button class="btn" data-flip>Rückseite</button>${p?`<button class="btn pri" data-tro="${tl}">Trophäen</button>`:''}</div>`
-    +`<div class="vinfo"><h2 id="vt">${esc(g.name)}</h2><p class="vmeta">${meta}</p>${tro}${test}${g.fazit?`<p class="vfz">„${esc(g.fazit)}“</p>`:''}${v?priceHtml(g,v):''}<div class="vdesc" hidden><h3>Über das Spiel</h3><p></p><small></small></div><div class="vacts"><button class="btn pri" data-edit="${esc(g.id)}">Bearbeiten</button></div></div>`;
-  el('vwc').dataset.gid=g.id;setSt('closed');vw.showModal();
+    +`<div class="vinfo"><h2 id="vt">${esc(g.name)}</h2><p class="vmeta">${meta}</p>${tro}${test}${g.fazit?`<p class="vfz">„${esc(g.fazit)}“</p>`:''}${v?priceHtml(g,v):''}<div class="vdesc" hidden><h3>Über das Spiel</h3><p></p></div><div class="vacts"><button class="btn pri" data-edit="${esc(g.id)}">Bearbeiten</button></div></div>`;
+  el('vwc').dataset.gid=g.id;setSt('closed');vw.showModal();fitBack(el('vwc').querySelector('.cback'));
   gameMeta(g).then(m=>applyMeta(g,m));
 }
 // Drei Schritte: zu (Cover) → aufgeklappt (Disc) → Details.
@@ -533,11 +535,16 @@ function setSt(st){
   v.querySelector('[data-flip]').textContent=st==='back'?'Vorderseite':'Rückseite';
   if(st==='info')setTimeout(()=>v.querySelector('.vinfo').scrollIntoView({behavior:'smooth',block:'nearest'}),450);
 }
-// Beschreibung und Artwork: Text aus der deutschen Wikipedia, Steam-App-ID über Wikidata (P1733), Bilder vom Steam-CDN.
-// Ergebnis bleibt 30 Tage im Browser, damit nicht bei jedem Öffnen neu gesucht wird.
-const META={},steam=(a,f)=>`https://cdn.cloudflare.steamstatic.com/steam/apps/${a}/${f}`,steam2=(a,f)=>`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${a}/${f}`;
+// Rückseite: Für Spiele in huellen.json (von Claude zusammengestellt) Text, Artwork und drei Bilder von dort.
+// Sonst automatisch: Text aus der deutschen Wikipedia, Bilder vom Steam-CDN über die Steam-ID aus Wikidata (P1733).
+// Automatische Ergebnisse bleiben 30 Tage im Browser, damit nicht bei jedem Öffnen neu gesucht wird.
+const META={},mkey=g=>'huelle:'+g.name.toLowerCase(),HUE=fetch('huellen.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
+const steam=(a,f)=>`https://cdn.cloudflare.steamstatic.com/steam/apps/${a}/${f}`,steam2=(a,f)=>`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${a}/${f}`;
+const firstOk=async l=>{for(const u of l)if(await new Promise(r=>{const i=new Image();i.onload=()=>r(1);i.onerror=()=>r(0);i.src=u}))return u;return null};
 async function gameMeta(g){
-  const k='meta:'+g.name.toLowerCase();if(META[k])return META[k];
+  const k=mkey(g),h=(await HUE).find(e=>e.match.some(a=>nrm(g.name).includes(' '+a+' ')));
+  if(h)return META[k]=h;
+  if(META[k])return META[k];
   try{const c=JSON.parse(localStorage.getItem(k)||'null');if(c&&Date.now()-c.t<2592e6)return META[k]=c}catch{}
   const get=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
   const r=await get(`https://de.wikipedia.org/w/api.php?action=query&format=json&origin=*&redirects=1&generator=search&gsrlimit=6&gsrsearch=${encodeURIComponent(g.name+' Computerspiel')}&prop=extracts|pageprops&exintro=1&explaintext=1&exsentences=6&exlimit=6&ppprop=wikibase_item`);
@@ -548,21 +555,33 @@ async function gameMeta(g){
   const best=Object.values(r.query?.pages||{}).map(p=>{const t=w(p.title),e=w(p.extract||'');
     return{p,s:words.filter(x=>hit(t,x)).length*10+words.filter(x=>hit(e,x)).length*4-t.trim().split(' ').filter(x=>!words.includes(x)).length*2+(/(computer|video)spiel/i.test(p.extract||'')?6:0)-(p.index||0)/10}}).sort((a,b)=>b.s-a.s)[0];
   const pg=best&&best.s>=10?best.p:null;
-  const m={t:Date.now(),title:pg?.title||'',desc:String(pg?.extract||'').trim(),app:null};
+  const m={t:Date.now(),text:String(pg?.extract||'').trim()};
   const q=pg?.pageprops?.wikibase_item;
-  if(q){const w=await get(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${encodeURIComponent(q)}&property=P1733&format=json&origin=*`);const v=w?.claims?.P1733?.[0]?.mainsnak?.datavalue?.value;if(/^\d+$/.test(v||''))m.app=v}
+  if(q){const w=await get(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${encodeURIComponent(q)}&property=P1733&format=json&origin=*`);const a=w?.claims?.P1733?.[0]?.mainsnak?.datavalue?.value;
+    if(/^\d+$/.test(a||'')){m.art=await firstOk([steam(a,'library_600x900.jpg'),steam2(a,'library_600x900.jpg')]);m.hero=await firstOk([steam(a,'library_hero.jpg'),steam2(a,'library_hero.jpg')])}}
   try{localStorage.setItem(k,JSON.stringify(m))}catch{}
   return META[k]=m;
 }
+// m undefined = lädt noch, null = keine Verbindung.
+function backInner(g,m){
+  const hero=m?.hero||g.img,sh=m?.shots||[];
+  return `<div class="cbh">${hero?`<img src="${esc(hero)}" alt="" style="object-position:${esc(m?.pos||'50%')} 50%">`:''}`
+    +`<div class="cbx ${{left:'l',bottom:'b'}[m?.box]||''}" style="--acc:${esc(m?.acc||'#ff9ec4')}"><b class="cbk">${esc(m?.head||g.name)}</b><p class="cbd">${esc(m===undefined?'Beschreibung wird geladen …':m?.text||'')}</p></div></div>`
+    +(sh.length?`<div class="cbs${m.lb?' lb':''}">${sh.slice(0,3).map(u=>`<i><img src="${esc(u)}" alt=""></i>`).join('')}</div>`:'');
+}
+// Schrift so groß wie möglich, ohne dass etwas abgeschnitten wird; reicht der Platz nie, fallen ganze Sätze am Ende weg.
+function fitBack(root){
+  const x=root?.querySelector('.cbx');if(!x)return;
+  const p=x.querySelector('.cbd'),s=(p.dataset.t??=p.textContent).split(/(?<=[.!?…])\s+/);
+  for(;;){p.textContent=s.join(' ');
+    for(let f=10;f>=5.5;f-=.25){x.style.fontSize=f+'px';if(x.scrollHeight<=x.clientHeight+1)return}
+    if(s.length<2)return;s.pop()}
+}
 function applyMeta(g,m){
   const v=el('vwc');if(!vw.open||v.dataset.gid!==g.id)return;
-  // Mehrere Adressen nacheinander probieren (Steam hat zwei Bild-Server), zuletzt das eigene Cover.
-  const img=(...l)=>{l=l.filter(Boolean);const i=new Image();i.alt='';i.src=l.shift();i.onerror=()=>l.length?i.src=l.shift():i.remove();return i};
-  if(m?.app){const bk=v.querySelector('.bk');bk.querySelector('img')?.remove();bk.prepend(img(steam(m.app,'library_600x900.jpg'),steam2(m.app,'library_600x900.jpg'),g.img));bk.classList.add('art');
-    const h=v.querySelector('.cbh');h.replaceChildren(img(steam(m.app,'library_hero.jpg'),steam2(m.app,'library_hero.jpg'),g.img))}
-  v.querySelector('.cbd').textContent=m?.desc||(m?'Zu diesem Spiel habe ich keine Beschreibung gefunden.':'Beschreibung konnte nicht geladen werden. Prüf dein Internet.');
-  const src=m?.title?`Quelle: Wikipedia – ${m.title}`:'';v.querySelector('.cbs').textContent=src;
-  const d=v.querySelector('.vdesc');if(m?.desc){d.hidden=false;d.querySelector('p').textContent=m.desc;const a=document.createElement('a');a.href='https://de.wikipedia.org/wiki/'+encodeURIComponent(m.title.replace(/ /g,'_'));a.target='_blank';a.rel='noopener';a.textContent=src;d.querySelector('small').replaceChildren(a)}
+  if(m?.art){const bk=v.querySelector('.bk'),i=new Image();i.alt='';i.src=m.art;bk.querySelector('img')?.remove();bk.prepend(i);bk.classList.add('art')}
+  document.querySelectorAll('#vwc .cback,#fly .cf.back').forEach(r=>{r.innerHTML=backInner(g,m);document.fonts.ready.then(()=>fitBack(r))});
+  const d=v.querySelector('.vdesc');if(m?.text){d.hidden=false;d.querySelector('p').textContent=m.text}
 }
 // Antippen: Die Hülle wird aus dem Regal gezogen, dreht sich einmal um sich selbst und landet im Menü.
 const fly=el('fly');
@@ -570,7 +589,7 @@ function cubeHtml(g,to,D,s0){
   const[,band,ink,short]=CASE[g.plat],W=to.width,H=to.height;
   return `<div class="cube" style="left:${to.left}px;top:${to.top}px;width:${W}px;height:${H}px;--band:${band};--bink:${ink};--sh:${H}px">`
     +`<div class="cf" style="transform:translateZ(${D/2}px)">${boxHtml(g)}</div>`
-    +`<div class="cf back" style="transform:rotateY(180deg) translateZ(${D/2}px)"></div>`
+    +`<div class="cf back bks" style="transform:rotateY(180deg) translateZ(${D/2}px)">${backInner(g,META[mkey(g)])}</div>`
     +`<div class="cf side" style="width:${D}px;left:${(W-D)/2}px;transform:rotateY(-90deg) translateZ(${W/2}px)"><span class="spi"><span class="sb" style="font-size:${13/s0}px">${esc(short)}</span><span class="st" style="font-size:${15/s0}px">${esc(g.name)}</span></span></div>`
     +`<div class="cf edge" style="width:${D}px;left:${(W-D)/2}px;transform:rotateY(90deg) translateZ(${W/2}px)"></div></div>`;
 }
@@ -580,6 +599,7 @@ async function flight(g,from,to,back){
   const s0=from.height/to.height,D=from.width/s0;
   const fx=from.left+from.width/2-(to.left+to.width/2),fy=from.top+from.height/2-(to.top+to.height/2);
   fly.innerHTML=cubeHtml(g,to,D,s0);try{fly.showPopover()}catch{}
+  fitBack(fly.querySelector('.cf.back'));
   flying=true;
   // Eine durchgehende Bewegung ohne Zwischenstopp: erst ein Stück nach vorne aus dem Regal, dabei schon drehen, dann ins Menü.
   const ss=(a,b,t)=>{t=Math.min(1,Math.max(0,(t-a)/(b-a)));return t*t*(3-2*t)},K=[];
