@@ -317,14 +317,14 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .case{pointer-events:none}.case>:not(.cs){pointer-events:auto}
 .spw{transform-origin:0 0}.spw .sp{cursor:default}
 .case{position:relative;transform-style:preserve-3d;transform:perspective(1400px) scale3d(var(--sc,1),var(--sc,1),var(--sc,1)) translateX(var(--tx,0%)) rotateY(var(--ry,0deg));transition:transform 1s cubic-bezier(.65,.05,.25,1)}
-.vw[data-st=open] .case,.vw[data-st=info] .case{--sc:var(--os,1);--tx:50%}
+.vw[data-st=open] .case{--sc:var(--os,1);--tx:50%}
 .vw[data-st=back] .case{--sc:var(--bs,1);--ry:180deg}
 /* Schatten des aufgeklappten Deckels auf der Innenseite */
 .tray::after{content:"";position:absolute;inset:0;border-radius:4px;background:linear-gradient(90deg,rgb(0 0 0/.5),transparent 35%);opacity:0;transition:opacity 1s;pointer-events:none}
-.vw[data-st=open] .tray::after,.vw[data-st=info] .tray::after{opacity:1}
+.vw[data-st=open] .tray::after{opacity:1}
 .tray{position:absolute;inset:0;transform:translateZ(calc(var(--d)*-.5 + 1px));backface-visibility:hidden;display:grid;place-items:center;border-radius:4px;background:radial-gradient(circle,#3a3e46 0 3.5%,#24272d 4% 6.5%,transparent 7%),#101216;box-shadow:inset 0 0 0 2px #1f232a,inset 0 0 22px rgb(0 0 0/.85)}
 .door{position:relative;transform-origin:left center;transform-style:preserve-3d;transform:translateZ(calc(var(--d)*.5));transition:transform 1s cubic-bezier(.65,.05,.25,1);cursor:pointer}
-.vw[data-st=open] .door,.vw[data-st=info] .door{transform:translateZ(calc(var(--d)*.5)) rotateY(-180deg)}
+.vw[data-st=open] .door{transform:translateZ(calc(var(--d)*.5)) rotateY(-180deg)}
 .door>div{backface-visibility:hidden}
 .door-back{position:absolute;inset:0;transform:rotateY(180deg);border-radius:4px;background:#16181c;box-shadow:inset 0 0 0 2px #1f232a}
 .bk{position:absolute;inset:7% 9%;overflow:hidden;border-radius:2px;background:#fff5ec;box-shadow:0 2px 6px rgb(0 0 0/.5)}
@@ -352,7 +352,6 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .cbs{flex:none;display:grid;grid-template-columns:repeat(3,1fr);gap:4%;padding:4.5% 5% 6%}
 .cbs i{aspect-ratio:16/10;overflow:hidden;box-shadow:0 0 0 1.5px #fff}.cbs img{width:100%;height:100%;object-fit:cover;display:block}.cbs.lb img{transform:scale(1.36)}.cbh.lb img{transform:scale(1.36)}
 #artv{background:none;width:fit-content;height:fit-content;max-width:94vw;max-height:94vh;margin:auto;border-radius:10px;overflow:hidden;cursor:zoom-out}#artv img{display:block;max-width:94vw;max-height:90vh}
-.vdesc{display:flex;flex-direction:column;gap:6px}.vdesc h3{margin:0;font-size:17px;font-weight:800}.vdesc p{margin:0;line-height:1.55}
 .bk .bkt{position:absolute;left:0;right:0;bottom:0;padding:22% 10% 9%;background:linear-gradient(transparent,rgb(0 0 0/.78));color:#fff;font:900 15px/1.1 Archivo,sans-serif;text-shadow:0 1px 3px rgb(0 0 0/.6)}
 .dw{width:88%;display:grid;transition:filter .4s}.dw.on{filter:drop-shadow(0 0 10px rgb(255 170 40/.85))}
 .dw.off .disc img,.dw.off .dph{filter:grayscale(1) brightness(.38)}.dw.off .disc::after{opacity:.35}
@@ -363,30 +362,13 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .dph{display:grid;place-items:center;padding:22%;text-align:center;background:linear-gradient(150deg,#e5186b,#ff8a00);color:#fff;font:900 16px/1.05 Archivo,sans-serif}
 .disc::before{content:"";position:absolute;inset:0;z-index:1;border-radius:50%;background:radial-gradient(circle,transparent 0 8.2%,rgb(214 218 226/.96) 8.7% 15%,rgb(255 255 255/.55) 15.4%,transparent 16% 96.5%,rgb(255 255 255/.4) 97.5%)}
 .disc::after{content:"";position:absolute;inset:0;z-index:2;border-radius:50%;background:conic-gradient(from 30deg,transparent,rgb(255 255 255/.3) 8%,transparent 18% 48%,rgb(255 255 255/.24) 56%,transparent 66%);mix-blend-mode:screen;pointer-events:none}
-.vw[data-st=info] .disc{animation:spin 1.1s cubic-bezier(.2,.7,.2,1)}@keyframes spin{to{transform:rotate(360deg)}}
 .vw:not([data-st=closed]) .vcase{margin-bottom:4px}
 .vbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 16px}
-.vhint{margin:0;color:var(--mute)}.vhint:empty{display:none}
 #vw.flown .vbar{animation:fadeup .35s .75s both}
-.vw:not([data-st=info]) .vinfo{display:none}.vw[data-st=info] .vinfo{animation:fadeup .45s .35s both}
 #vw.flown .vw::before{animation:fadein .35s .45s both}#vw.flown::backdrop{animation:fadein .35s both}@keyframes fadein{from{opacity:0}}
-#vw.leaving .vw::before,#vw.leaving .vbar,#vw.leaving .vinfo{animation:fadeout .3s both}#vw.leaving::backdrop{animation:fadeout .45s .15s both}@keyframes fadeout{to{opacity:0}}
+#vw.leaving .vw::before,#vw.leaving .vbar{animation:fadeout .3s both}#vw.leaving::backdrop{animation:fadeout .45s .15s both}@keyframes fadeout{to{opacity:0}}
 @keyframes fadeup{from{opacity:0;transform:translateY(10px)}}
-.vinfo{width:100%;max-width:600px;display:flex;flex-direction:column;gap:14px;padding-top:16px;border-top:1px solid var(--line)}
-.vinfo h2{font-size:clamp(28px,5vw,36px);font-weight:900}
-.vmeta{margin:-6px 0 0;color:var(--mute)}
-.vtro{display:flex;flex-direction:column;gap:10px;padding:14px;border-radius:14px;background:var(--pink);color:#fff}
-.vtro .h{display:flex;align-items:center;gap:8px;font-weight:800}.vtro .h svg{width:22px;height:22px;color:var(--orng)}.vtro .h b{margin-left:auto;font-size:22px;font-weight:900}
-.vtro .bar i{background:var(--orng)}.vtro .btn{align-self:flex-start;background:#fff;border-color:#fff;color:#c90f5b}
-.vscore{display:flex;align-items:center;gap:10px}.vscore b{padding:6px 10px;border-radius:10px;font:900 30px/1 Archivo,sans-serif}
-.vrow{display:grid;grid-template-columns:6.5em minmax(0,1fr) 1.6em;gap:10px;align-items:center;font-size:15px}
-.vrow .b{height:8px;border-radius:4px;background:var(--line);overflow:hidden}.vrow .b i{display:block;height:100%;background:var(--pink)}.vrow b{text-align:right}
-.vtest{display:grid;gap:7px}.vfz{margin:0;font-style:italic;line-height:1.5}
-.price{display:flex;flex-direction:column;gap:6px;border-radius:12px;padding:10px 12px;background:var(--bg)}.price.buy{background:light-dark(#dff6f4,#0f2a28)}.price.wait{background:light-dark(#fde7ef,#2e1020)}
-.verdict{font-weight:800;line-height:1.3}.buy .verdict{color:var(--teal)}.wait .verdict{color:var(--pinkt)}
-.sale{display:grid;grid-template-columns:4.6em minmax(0,1fr) auto;gap:8px;align-items:center;font-size:15px}
-.sale .b{height:6px;border-radius:3px;background:var(--line);overflow:hidden}.sale .b i{display:block;height:100%;background:var(--mute)}.sale.low .b i{background:var(--pink)}.sale b{white-space:nowrap}
-.vacts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+
 /* Info-Fenster einer Trophäe */
 #tdlg{max-width:640px}
 .tdw{padding:18px 18px 26px}
@@ -404,7 +386,7 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .yt svg{width:20px;height:20px}
 #tdd{margin-top:22px;width:100%;min-height:48px;border-radius:24px;border:2px solid var(--teal);background:var(--teal);color:#fff;font-weight:800;font-size:16px;cursor:pointer}
 #tdd.on{background:none;color:var(--teal)}
-.vscore b,.bk .bkt,.dph{font-stretch:78%}
+.bk .bkt,.dph{font-stretch:78%}
 </style>
 <dialog id="vw" aria-labelledby="vt"><div class="vw" id="vwc"></div></dialog>
 <dialog id="artv" aria-label="Artcover"><img alt="Artcover"></dialog>
@@ -547,12 +529,6 @@ function boxHtml(g){
     +(!g.owned&&g.cur!=null?`<span class="stk prc ${v?v.k:''}">${eur(g.cur)}</span>`:'')
     +(full(g)?'<span class="stk gold">100 %</span>':'')+'</div>';
 }
-function priceHtml(g,v){
-  const max=Math.max(...g.sales.map(s=>s.p))||1;
-  const msg=v.k==='buy'?`Kaufen: ${eur(g.cur)} ist ${g.cur<v.low.p?'günstiger als':'so günstig wie'} das beste der letzten Angebote`
-    :v.k==='wait'?`Lieber warten: ${eur(g.cur)} jetzt, war aber schon ${eur(v.low.p)} (${mon(v.low.d)})`:`Bestes Angebot: ${eur(v.low.p)} (${mon(v.low.d)})`;
-  return `<div class="price ${v.k}"><span class="verdict">${msg}</span>${g.sales.map(s=>`<span class="sale${s===v.low?' low':''}"><span>${mon(s.d)}</span><span class="b"><i style="width:${Math.round(s.p/max*100)}%"></i></span><b>${eur(s.p)}</b></span>`).join('')}</div>`;
-}
 // Rückenhöhe je Bildschirm, Breite wie eine echte Hülle; höchstens 15 Spiele pro Brett.
 // Passen am Handy keine 10 nebeneinander, werden die Rücken etwas schmaler (mindestens 22 px).
 const dims=()=>{
@@ -568,16 +544,12 @@ function shelf(list){
 const vw=el('vw');
 function showView(g,flying){
   vw.classList.toggle('flown',flying);
-  const s=score(g.rev),a=ach(g),v=!g.owned&&verdict(g),tl=g.owned&&listFor(g),p=tl&&prog(tl);
-  const meta=[g.plat,g.owned&&regale.find(r=>r.id===g.regal)?.name,g.owned?'Gekauft':'Wunschliste',g.owned?(g.goal==='100'?'Ziel 100 %':'Nur spielen'):'',a==='done'?'Alle Erfolge':a==='open'?'Sammle noch Erfolge':'',g.owned&&g.next?'Als Nächstes':'',g.owned&&!tl&&wished(g)?'Trophäenliste angefragt':''].filter(Boolean).map(esc).join(' · ');
-  const test=s==null?'':`<div class="vtest"><div class="vscore"><b class="${tier(s)}">${fmt1(s)}</b><span>von 10</span></div>${CATS.filter(([k])=>g.rev[k]).map(([k,l])=>`<div class="vrow"><span>${l}</span><span class="b"><i style="width:${g.rev[k]*10}%"></i></span><b>${g.rev[k]}</b></div>`).join('')}</div>`;
-  const tro=p?`<div class="vtro"><div class="h">${cup('var(--orng)')}Trophäen<b>${p.d} / ${p.t}</b></div><div class="bar"><i style="width:${p.t?p.d/p.t*100:0}%"></i></div><button class="btn" data-tro="${tl}">Trophäenliste öffnen</button></div>`:'';
+  const tl=g.owned&&listFor(g),p=tl&&prog(tl);
   const art=g.img?`<img src="${esc(g.img)}" alt="">`:'';
-  el('vwc').innerHTML=`<div class="vcase"><div class="case"><div class="tray"><span class="dw off"><button class="disc" aria-label="Disc antippen: Details anzeigen">${art||`<span class="dph">${esc(g.name)}</span>`}</button></span><p class="dwhy" id="dwhy"></p></div>`
+  el('vwc').innerHTML=`<div class="vcase"><div class="case"><div class="tray"><span class="dw off"><button class="disc" aria-label="Disc antippen: Spiel am PC starten">${art||`<span class="dph">${esc(g.name)}</span>`}</button></span><p class="dwhy" id="dwhy"></p></div>`
     +`<div class="door" role="button" tabindex="0" aria-label="Hülle auf- oder zuklappen"><div class="door-front">${boxHtml(g)}</div><div class="door-back"><div class="bk"></div></div></div>`
     +`<div class="cback bks">${backInner(g,META[mkey(g)])}</div><i class="cs l"><span class="spw">${spineHtml(g)}</span></i><i class="cs r"></i><i class="cs t"></i><i class="cs b"></i></div></div>`
-    +`<div class="vbar"><p class="vhint" id="vhint"></p><button class="btn" data-back>Zurückstellen</button><button class="btn" data-flip>Rückseite</button>${p?`<button class="btn pri" data-tro="${tl}">Trophäen</button>`:''}</div>`
-    +`<div class="vinfo"><h2 id="vt">${esc(g.name)}</h2><p class="vmeta">${meta}</p>${tro}${test}${g.fazit?`<p class="vfz">„${esc(g.fazit)}“</p>`:''}${v?priceHtml(g,v):''}<div class="vdesc" hidden><h3>Über das Spiel</h3><p></p></div><div class="vacts"><button class="btn pri" data-edit="${esc(g.id)}">Bearbeiten</button></div></div>`;
+    +`<div class="vbar"><button class="btn" data-back>Zurückstellen</button><button class="btn" data-flip>Rückseite</button><button class="btn" data-edit="${esc(g.id)}">Bearbeiten</button>${p?`<button class="btn pri" data-tro="${tl}">Trophäen</button>`:''}</div>`;
   el('vwc').dataset.gid=g.id;paintBk(g,META[mkey(g)]);paintDisc();if(PC.matches&&g.plat==='Steam')instLoad();setSt('closed');vw.showModal();
   // Dicke und Rücken exakt wie im Regal, damit der Rücken beim Herausziehen genau auf dem Regalrücken liegt.
   {const c=el('vwc').querySelector('.case'),{sw,sh}=dims(),H=c.offsetHeight,w=c.querySelector('.spw'),b=w.firstElementChild;
@@ -589,13 +561,12 @@ function showView(g,flying){
 // Drei Schritte: zu (Cover) → aufgeklappt (Disc) → Details.
 function setSt(st){
   const v=el('vwc'),c=v.querySelector('.case'),vc=v.querySelector('.vcase');
-  if(st==='open'||st==='info')c.style.setProperty('--os',Math.min(1,(v.clientWidth-8)/(2*c.offsetWidth)).toFixed(3));
+  if(st==='open')c.style.setProperty('--os',Math.min(1,(v.clientWidth-8)/(2*c.offsetWidth)).toFixed(3));
   // Rückseite: Hülle umdrehen und größer zeigen, damit die Beschreibung lesbar ist.
   if(st==='back'){const bs=Math.max(1,Math.min(1.6,(v.clientWidth-16)/c.offsetWidth));c.style.setProperty('--bs',bs.toFixed(3));vc.style.margin=`${Math.round(c.offsetHeight*(bs-1)/2)+6}px 0`}else vc.style.margin='';
   if((v.dataset.st==='closed')!==(st==='closed')&&st!=='back'&&v.dataset.st!=='back')klack(st==='closed');
-  v.dataset.st=st;el('vhint').textContent=st==='closed'?'Tippe auf die Hülle, um sie aufzuklappen.':st==='open'?hintOpen():'';
+  v.dataset.st=st;
   v.querySelector('[data-flip]').textContent=st==='back'?'Vorderseite':'Rückseite';
-  if(st==='info')setTimeout(()=>v.querySelector('.vinfo').scrollIntoView({behavior:'smooth',block:'nearest'}),450);
 }
 // Rückseite: Für Spiele in huellen.json (von Claude zusammengestellt) Text, Artwork und drei Bilder von dort.
 // Sonst automatisch: Text aus der deutschen Wikipedia, Bilder vom Steam-CDN über die Steam-ID aus Wikidata (P1733).
@@ -660,7 +631,6 @@ function applyMeta(g,m){
   const v=el('vwc');if(!vw.open||v.dataset.gid!==g.id)return;
   paintBk(g,m);paintDisc();
   document.querySelectorAll('#vwc .cback').forEach(r=>{r.innerHTML=backInner(g,m);document.fonts.ready.then(()=>fitBack(r))});
-  const d=v.querySelector('.vdesc');if(m?.text){d.hidden=false;d.querySelector('p').textContent=m.text}
 }
 // Antippen: Die echte 3D-Hülle startet genau auf dem Regalrücken, dreht sich einmal und landet im Menü – ohne Wechsel des Objekts.
 let flying=false,outId=null;
@@ -834,12 +804,12 @@ document.addEventListener('click',e=>{
   if(e.target.closest('[data-hclose]'))return el('hdlg').close();
   if(e.target.closest('[data-rclose]'))return rd.close();
   if(e.target.closest('[data-flip]')&&!flying)return setSt(el('vwc').dataset.st==='back'?'closed':'back');
-  const bk=e.target.closest('.bk');if(bk&&['open','info'].includes(el('vwc').dataset.st)){
+  const bk=e.target.closest('.bk');if(bk&&el('vwc').dataset.st==='open'){
     if(e.target.closest('a'))return;
     if(e.target.closest('.bkr')&&!e.target.closest('[data-bkback]'))return;
     bk.classList.toggle('rate');return}
   if(e.target.closest('#artv'))return el('artv').close();
-  if(e.target.closest('.disc')&&el('vwc').dataset.st==='open'){const u=launchUrl();if(u)location.href=u;return setSt('info')}
+  const dc=e.target.closest('.disc');if(dc&&el('vwc').dataset.st==='open'){const u=launchUrl();if(u){location.href=u;dc.animate([{transform:'rotate(0)'},{transform:'rotate(360deg)'}],{duration:1100,easing:'cubic-bezier(.2,.7,.2,1)'})}return}
   if(e.target.closest('.door')&&!flying)return setSt(el('vwc').dataset.st==='closed'?'open':'closed');
   const ed=e.target.closest('[data-edit]');if(ed){vw.close();return openGame(ed.dataset.edit)}
   if(e.target.closest('[data-back]'))return putBack();
@@ -979,7 +949,6 @@ el("ton").addEventListener("click",()=>{ton=!ton;localStorage.setItem("tro-ton",
 /* ---- Disc startet das Spiel (nur am PC mit Maus) ---- */
 const PC=matchMedia("(hover:hover) and (pointer:fine)");
 function launchUrl(){const g=games.find(x=>x.id===el("vwc").dataset.gid);return g&&!why(g)?"steam://rungameid/"+(hueFor(g)||META[mkey(g)]).app:null}
-const hintOpen=()=>launchUrl()?"Tippe auf die Disc – das Spiel startet am PC.":"Tippe auf die Disc.";
 /* ---- Disc farbig nur, wenn das Spiel über Steam startbar ist ----
    Der Steam-Helfer (steam-helfer.txt) läuft auf dem PC und meldet über 127.0.0.1, welche Steam-Spiele installiert sind. */
 let INST;// undefined = wird gefragt, null = Helfer nicht erreichbar, sonst Liste der installierten App-Nummern
@@ -1001,7 +970,6 @@ function paintDisc(){
   const v=el("vwc"),g=games.find(x=>x.id===v?.dataset.gid),w=v?.querySelector(".dw");if(!g||!w)return;
   const y=why(g);w.className="dw "+(y?"off":"on");
   el("dwhy").innerHTML=y?esc(y)+(INST===null&&y.startsWith("Steam-Helfer")?'<button type="button" data-helfer>Was ist das?</button>':""):"";
-  if(v.dataset.st==="open")el("vhint").textContent=hintOpen();
 }
 
 /* ---- Wann wurde was geholt: auf diesem Gerät abgehakt oder von Steam ---- */
