@@ -293,8 +293,8 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 .door>div{backface-visibility:hidden}
 .door-back{position:absolute;inset:0;transform:rotateY(180deg);border-radius:4px;background:#16181c;box-shadow:inset 0 0 0 2px #1f232a}
 .bk{position:absolute;inset:7% 9%;overflow:hidden;border-radius:2px;background:#fff5ec;box-shadow:0 2px 6px rgb(0 0 0/.5)}
-.bk img{width:100%;height:100%;object-fit:cover;opacity:.28;filter:grayscale(1)}
-.bk b{position:absolute;left:10%;right:10%;bottom:9%;color:#1b0f1a;font:900 15px/1.1 Archivo,sans-serif}
+.bk img{width:100%;height:100%;object-fit:cover}
+.bk b{position:absolute;left:0;right:0;bottom:0;padding:22% 10% 9%;background:linear-gradient(transparent,rgb(0 0 0/.78));color:#fff;font:900 15px/1.1 Archivo,sans-serif;text-shadow:0 1px 3px rgb(0 0 0/.6)}
 .disc{position:relative;width:88%;aspect-ratio:1;padding:0;border:0;border-radius:50%;overflow:hidden;cursor:pointer;background:#c9ccd2;box-shadow:0 2px 8px rgb(0 0 0/.7);-webkit-mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%);mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%)}
 .disc img,.dph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dph{display:grid;place-items:center;padding:22%;text-align:center;background:linear-gradient(150deg,#e5186b,#ff8a00);color:#fff;font:900 16px/1.05 Archivo,sans-serif}
@@ -532,12 +532,11 @@ async function flight(g,from,to,back){
   const fx=from.left+from.width/2-(to.left+to.width/2),fy=from.top+from.height/2-(to.top+to.height/2);
   fly.innerHTML=cubeHtml(g,to,D,s0);try{fly.showPopover()}catch{}
   flying=true;
-  await fly.firstElementChild.animate([
-    {transform:`translate3d(${fx}px,${fy}px,0) scale(${s0}) rotateY(90deg)`,easing:'cubic-bezier(.3,0,.25,1)'},
-    {transform:`translate3d(${fx}px,${fy-from.height*.06}px,140px) scale(${s0}) rotateY(90deg)`,offset:.22,easing:'cubic-bezier(.45,0,.3,1)'},
-    {transform:`translate3d(${fx*.45}px,${fy*.45-from.height*.25}px,200px) scale(${(s0+1)/2*1.05}) rotateY(230deg)`,offset:.62,easing:'cubic-bezier(.3,0,.2,1)'},
-    {transform:'translate3d(0,0,0) scale(1) rotateY(360deg)'}
-  ],{duration:1500,fill:'forwards',direction:back?'reverse':'normal'}).finished.catch(()=>{});
+  // Eine durchgehende Bewegung ohne Zwischenstopp: erst ein Stück nach vorne aus dem Regal, dabei schon drehen, dann ins Menü.
+  const ss=(a,b,t)=>{t=Math.min(1,Math.max(0,(t-a)/(b-a)));return t*t*(3-2*t)},K=[];
+  for(let i=0;i<=24;i++){const t=i/24,m=ss(.08,1,t),r=90+270*ss(.04,1,t),z=170*Math.sin(Math.PI*t),s=s0+(1-s0)*m;
+    K.push({transform:`translate3d(${fx*(1-m)}px,${fy*(1-m)-from.height*.22*Math.sin(Math.PI*t)}px,${z}px) scale(${s}) rotateY(${r}deg)`})}
+  await fly.firstElementChild.animate(K,{duration:1400,easing:'linear',fill:'forwards',direction:back?'reverse':'normal'}).finished.catch(()=>{});
   flying=false;
 }
 async function pullOut(sp){
