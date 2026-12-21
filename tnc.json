@@ -1,0 +1,1060 @@
+{
+ "title": "Wolfenstein II: The New Colossus Erfolge",
+ "sub": "Alle 80 Steam-Erfolge inklusive Erweiterungen",
+ "yt": [
+  "Wolfenstein 2 The New Colossus",
+  "achievement"
+ ],
+ "tips": [
+  "<b>Verpassbar (laut PowerPyx):</b> „Körperlich eingeschränkt, aber fähig“ (Spielbeginn), „Wie eine Maschine“ (New Orleans), „Der Vorhang fällt“ (Venus) und „Mit gleicher Münze“ (Endkampf). Dazu „Geist“, das nur beim ersten Besuch eines Bezirks zählt.",
+  "<b>Reihenfolge:</b> 1. Durchgang auf beliebiger Stufe mit den verpassbaren Erfolgen und allen Nebenmissionen. 2. Nach der Story Enigma-Codes entschlüsseln, Maschinenkommandanten jagen, alles sammeln, Vorteile maximieren. 3. Ganz zum Schluss „Mein Leben!“.",
+  "<b>Kein Kapitel-Trick:</b> Anders als in The New Order und The Old Blood zählen Schwierigkeits-Erfolge nur für einen ganzen Durchgang. Ein Durchgang auf „Der leibhaftige Tod!“ gibt alle darunter mit.",
+  "<b>Neues Spiel löscht Fortschritt:</b> Sammelsachen, Vorteile und Statistiken (z. B. Helme) gehen bei einem neuen Spiel verloren. Erst alles fertig machen, dann neu starten.",
+  "<b>Erweiterungen:</b> Die Erfolge 51–80 gehören zum Season Pass „The Freedom Chronicles“. Ohne ihn bleiben höchstens 50 von 80 erreichbar.",
+  "<b>Namen:</b> Die Hammerfaust heißt im Englischen „Eva's Hammer“, Gebiete stehen teils englisch dabei – so findest du sie leichter in Guides."
+ ],
+ "cats": [
+  [
+   "story",
+   "Story"
+  ],
+  [
+   "verp",
+   "Verpassbar"
+  ],
+  [
+   "schwer",
+   "Schwierigkeitsgrade"
+  ],
+  [
+   "samm",
+   "Sammeln und Waffen"
+  ],
+  [
+   "kampf",
+   "Kampf und Vorteile"
+  ],
+  [
+   "extra",
+   "Enigma, Nebenmissionen und Extras"
+  ],
+  [
+   "joe",
+   "Erweiterung: Revolverheld Joe"
+  ],
+  [
+   "stod",
+   "Erweiterung: Agentin Stiller Tod"
+  ],
+  [
+   "wilk",
+   "Erweiterung: Captain Wilkins"
+  ]
+ ],
+ "trophies": [
+  {
+   "id": "w1",
+   "n": 1,
+   "c": "story",
+   "de": "Déjà-vu",
+   "en": "Déjà Vu",
+   "d": "Die Wahl treffen.",
+   "how": [
+    "Gleich zu Beginn wiederholst du die Entscheidung aus The New Order (Fergus oder Wyatt). Egal wie du wählst – der Erfolg kommt."
+   ]
+  },
+  {
+   "id": "w2",
+   "n": 2,
+   "c": "story",
+   "de": "Das Erbe antreten",
+   "en": "Carrying the Torch",
+   "d": "Die Motorrüstung benutzen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w3",
+   "n": 3,
+   "c": "story",
+   "de": "Der Feind lauert unter uns",
+   "en": "Enemy Within",
+   "d": "Das Regime-Signal aus Sektion F unterbinden.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w4",
+   "n": 4,
+   "c": "story",
+   "de": "Amazing Grace",
+   "en": "Amazing Grace",
+   "d": "Grace' Gruppe rekrutieren.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w5",
+   "n": 5,
+   "c": "story",
+   "de": "Verdammt noch mal ohne Zweifel Außerirdische",
+   "en": "It's Fricking Space Aliens!",
+   "d": "Area 52 finden.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w6",
+   "n": 6,
+   "c": "story",
+   "de": "R.I.P.",
+   "en": "R.I.P.",
+   "d": "Deinen Vater töten.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w7",
+   "n": 7,
+   "c": "story",
+   "de": "Mit gestähltem Körper",
+   "en": "All the Gains!",
+   "d": "Einen neuen Körper bekommen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w8",
+   "n": 8,
+   "c": "story",
+   "de": "Predigt und Prost",
+   "en": "Sermons and Moonshine",
+   "d": "Hortons Gruppe rekrutieren.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w9",
+   "n": 9,
+   "c": "story",
+   "de": "Venus",
+   "en": "Venus",
+   "d": "Ins All reisen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w10",
+   "n": 10,
+   "c": "story",
+   "de": "Der Ausmerzer",
+   "en": "The Ausmerzer",
+   "d": "Den Ausmerzer übernehmen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w21",
+   "n": 21,
+   "c": "story",
+   "de": "Revolution",
+   "en": "Revolution",
+   "d": "Das Spiel beenden.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "w49",
+   "n": 49,
+   "c": "story",
+   "de": "Spiel weiter",
+   "en": "Keep Playing",
+   "d": "Nach dem Abspann warten, bis das Spiel weitergeht.",
+   "how": [
+    "Nach dem Ende den Abspann komplett laufen lassen – danach geht es im freien Spiel weiter und der Erfolg kommt."
+   ]
+  },
+  {
+   "id": "w32",
+   "n": 32,
+   "c": "verp",
+   "de": "Der Vorhang fällt",
+   "en": "Kick It",
+   "d": "Den Kanzler beim Vorsprechen im Wohnballon töten.",
+   "how": [
+    "Mission „Venus“, beim Vorsprechen: Wenn der Kanzler am Boden liegt, aufstehen, an ihm vorbeigehen und ihn mit der Nahkampf-Taste treten (am Controller R3)."
+   ],
+   "x": [
+    "Verpassbar – nur in dieser Szene möglich."
+   ],
+   "w": "Venus"
+  },
+  {
+   "id": "w35",
+   "n": 35,
+   "c": "verp",
+   "de": "Wie eine Maschine",
+   "en": "I'm Machine Enough",
+   "d": "Den Panzerhund-Ritt auf „Lass sie nur kommen!“ oder höher schaffen, ohne jemanden zu töten.",
+   "how": [
+    "Mission „New Orleans“: Vor dem Ziel „Climb the Ladder“ im Pausenmenü mindestens „Lass sie nur kommen!“ einstellen.",
+    "Beim Ritt auf dem Panzerhund alle Gegner ignorieren und nicht in sie hineinlaufen – der Panzerhund zerquetscht sie sonst.",
+    "Im ersten Gebäude kannst du absteigen und zu Fuß weiter. Sobald du in die Kanalisation springst, kommt der Erfolg."
+   ],
+   "x": [
+    "Verpassbar – laut PowerPyx geht es nur in dieser Story-Mission."
+   ],
+   "w": "New Orleans"
+  },
+  {
+   "id": "w42",
+   "n": 42,
+   "c": "verp",
+   "de": "Körperlich eingeschränkt, aber fähig",
+   "en": "Crippled but Able",
+   "d": "Im Rollstuhl einen Gegner überwältigen.",
+   "how": [
+    "Geht nur ganz am Anfang, wenn du im Rollstuhl sitzt: zu einem Gegner fahren und die Nahkampf-Taste drücken (am Controller R3)."
+   ],
+   "x": [
+    "Verpassbar. Falls verpasst: neues Spiel starten und es gleich am Anfang machen."
+   ],
+   "w": "Spielbeginn"
+  },
+  {
+   "id": "w47",
+   "n": 47,
+   "c": "verp",
+   "de": "Mit gleicher Münze",
+   "en": "Taste of Your own Medicine",
+   "d": "Einen Zerstörer mit einem Kommandogewehr (Übergewehr) vernichten.",
+   "how": [
+    "Letzte Mission „Ausmerzer“: Kurz vor dem Aufzug nach oben liegt ein Übergewehr – mitnehmen.",
+    "Oben kommen erst Gegnerwellen, dann zwei Zerstörer (große Roboter). Einen davon mit dem Übergewehr zerstören."
+   ],
+   "x": [
+    "Verpassbar – nur im Endkampf möglich. Vorher manuell speichern."
+   ],
+   "w": "Ausmerzer"
+  },
+  {
+   "id": "w22",
+   "n": 22,
+   "c": "schwer",
+   "de": "Lass sie nur kommen!",
+   "en": "Bring 'em on!",
+   "d": "Das Spiel auf „Lass sie nur kommen!“ oder höher beenden.",
+   "how": [
+    "Wähle beim Start eines neuen Spiels „Der leibhaftige Tod!“ und spiel ohne Wechsel durch – das gibt alle Schwierigkeits-Erfolge darunter mit. Anders als in den Vorgängern reicht das letzte Kapitel nicht."
+   ]
+  },
+  {
+   "id": "w23",
+   "n": 23,
+   "c": "schwer",
+   "de": "Alles oder nichts!",
+   "en": "Do or die!",
+   "d": "Das Spiel auf „Alles oder nichts!“ oder höher beenden.",
+   "how": [
+    "Wähle beim Start eines neuen Spiels „Der leibhaftige Tod!“ und spiel ohne Wechsel durch – das gibt alle Schwierigkeits-Erfolge darunter mit. Anders als in den Vorgängern reicht das letzte Kapitel nicht."
+   ]
+  },
+  {
+   "id": "w24",
+   "n": 24,
+   "c": "schwer",
+   "de": "Nennt mich Terror-Billy!",
+   "en": "Call me Terror-Billy!",
+   "d": "Das Spiel auf „Nennt mich Terror-Billy!“ oder höher beenden.",
+   "how": [
+    "Wähle beim Start eines neuen Spiels „Der leibhaftige Tod!“ und spiel ohne Wechsel durch – das gibt alle Schwierigkeits-Erfolge darunter mit. Anders als in den Vorgängern reicht das letzte Kapitel nicht."
+   ]
+  },
+  {
+   "id": "w25",
+   "n": 25,
+   "c": "schwer",
+   "de": "Der leibhaftige Tod!",
+   "en": "I am death incarnate!",
+   "d": "Das Spiel auf „Der leibhaftige Tod!“ oder höher beenden.",
+   "how": [
+    "Wähle beim Start eines neuen Spiels „Der leibhaftige Tod!“ und spiel ohne Wechsel durch – das gibt alle Schwierigkeits-Erfolge darunter mit. Anders als in den Vorgängern reicht das letzte Kapitel nicht."
+   ]
+  },
+  {
+   "id": "w26",
+   "n": 26,
+   "c": "schwer",
+   "de": "Mein Leben!",
+   "en": "Mein leben",
+   "d": "Das Spiel auf „Mein Leben!“ beenden.",
+   "how": [
+    "Der schwerste Erfolg: ein Leben, keine Checkpoints, kein Speichern. Stirbst du, beginnt alles von vorn.",
+    "Die Stufe wird freigeschaltet, sobald du das Spiel einmal beendet hast (jede Stufe reicht), und lässt sich nur beim Start eines neuen Spiels wählen.",
+    "Laut PowerPyx in einem Rutsch spielen, ohne das Spiel zu beenden (rund 10 Stunden). Vorher 1–2 Übungsdurchgänge auf „Der leibhaftige Tod!“, damit du Gegner, Munition und Medipacks kennst."
+   ],
+   "x": [
+    "Ein neues Spiel löscht den Sammel- und Vorteilsfortschritt – mach Sammelsachen und Vorteile vorher fertig."
+   ]
+  },
+  {
+   "id": "w11",
+   "n": 11,
+   "c": "samm",
+   "de": "Beginn einer Sammlung",
+   "en": "Starting a Collection",
+   "d": "Von jeder Sammelsache mindestens eine finden.",
+   "how": [
+    "Je eins von: Max' Spielzeug, Schallplatte, Gold, Todeskarte, Starkarte, Concept Art und Lesbares.",
+    "Todeskarten gibt es erst, wenn du nach der Story Maschinenkommandanten jagst (siehe „Killermaschine“)."
+   ]
+  },
+  {
+   "id": "w12",
+   "n": 12,
+   "c": "samm",
+   "de": "Spielzeugsammler",
+   "en": "Toy Collector",
+   "d": "Alle Spielzeuge von Max finden.",
+   "how": [
+    "Laut PowerPyx: 15 Spielzeuge von Max.",
+    "Sammelsachen werden gelb auf der Karte markiert, nachdem du den Kommandanten im Gebiet getötet hast.",
+    "Nach der Story kannst du alle Gebiete über die Konsole in der Evas Hammer (deutsch: Hammerfaust) erneut besuchen – nichts ist verpassbar."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w13",
+   "n": 13,
+   "c": "samm",
+   "de": "Audiophil",
+   "en": "Audiophile",
+   "d": "Alle Schallplatten finden.",
+   "how": [
+    "Laut PowerPyx: 10 Schallplatten.",
+    "Sammelsachen werden gelb auf der Karte markiert, nachdem du den Kommandanten im Gebiet getötet hast.",
+    "Nach der Story kannst du alle Gebiete über die Konsole in der Evas Hammer (deutsch: Hammerfaust) erneut besuchen – nichts ist verpassbar."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w14",
+   "n": 14,
+   "c": "samm",
+   "de": "Goldener Junge",
+   "en": "Golden Boy",
+   "d": "Alles Gold finden.",
+   "how": [
+    "Laut PowerPyx: 50 Goldgegenstände.",
+    "Sammelsachen werden gelb auf der Karte markiert, nachdem du den Kommandanten im Gebiet getötet hast.",
+    "Nach der Story kannst du alle Gebiete über die Konsole in der Evas Hammer (deutsch: Hammerfaust) erneut besuchen – nichts ist verpassbar."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w15",
+   "n": 15,
+   "c": "samm",
+   "de": "Terror-Billy",
+   "en": "Terror-Billy",
+   "d": "Alle Todeskarten der Maschinenkommandanten sammeln.",
+   "how": [
+    "16 Todeskarten – jeder Maschinenkommandant lässt eine fallen. Wie du sie findest, steht bei „Killermaschine“."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w16",
+   "n": 16,
+   "c": "samm",
+   "de": "Triff die Stars",
+   "en": "Meet the Cast",
+   "d": "Alle Starkarten finden.",
+   "how": [
+    "Laut PowerPyx: 75 Starkarten.",
+    "Sammelsachen werden gelb auf der Karte markiert, nachdem du den Kommandanten im Gebiet getötet hast.",
+    "Nach der Story kannst du alle Gebiete über die Konsole in der Evas Hammer (deutsch: Hammerfaust) erneut besuchen – nichts ist verpassbar."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w17",
+   "n": 17,
+   "c": "samm",
+   "de": "Kunstliebhaber",
+   "en": "Art Aficionado",
+   "d": "Sämtliche Concept Arts finden.",
+   "how": [
+    "Laut PowerPyx: 50 Concept Arts.",
+    "Sammelsachen werden gelb auf der Karte markiert, nachdem du den Kommandanten im Gebiet getötet hast.",
+    "Nach der Story kannst du alle Gebiete über die Konsole in der Evas Hammer (deutsch: Hammerfaust) erneut besuchen – nichts ist verpassbar."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w18",
+   "n": 18,
+   "c": "samm",
+   "de": "Tüftler",
+   "en": "Tinkerer",
+   "d": "Eine Waffe verbessern.",
+   "how": [
+    "Kommt mit dem ersten Waffen-Upgrade-Kit von selbst."
+   ]
+  },
+  {
+   "id": "w19",
+   "n": 19,
+   "c": "samm",
+   "de": "Spezialist",
+   "en": "Specialist",
+   "d": "Eine Waffe vollständig verbessern.",
+   "how": [
+    "Alle Upgrades in eine Waffe stecken."
+   ]
+  },
+  {
+   "id": "w20",
+   "n": 20,
+   "c": "samm",
+   "de": "Waffennarr",
+   "en": "Gun Nut",
+   "d": "Alle Waffen vollständig verbessern.",
+   "how": [
+    "Laut PowerPyx gibt es 21 Waffen-Upgrade-Kits (Zahnrad-Symbol) an festen Orten – eines z. B. im Schießstand.",
+    "Nach der Story kannst du alle Gebiete über die Konsole in der Evas Hammer (deutsch: Hammerfaust) erneut besuchen – nichts ist verpassbar."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w27",
+   "n": 27,
+   "c": "kampf",
+   "de": "Maximiere einen Vorteil",
+   "en": "Max a Perk",
+   "d": "Einen Vorteil maximieren.",
+   "how": [
+    "Kommt auf dem Weg zu „Maximiere alle Vorteile“."
+   ]
+  },
+  {
+   "id": "w28",
+   "n": 28,
+   "c": "kampf",
+   "de": "Maximiere alle Vorteile.",
+   "en": "Max all perks",
+   "d": "Alle Vorteile maximieren.",
+   "how": [
+    "Jeder Vorteil steigt in bis zu 5 Stufen, indem du eine bestimmte Kampfaktion oft wiederholst (z. B. Kopfschüsse, Granaten-Kills, lautlose Takedowns). Fortschritt im Pausenmenü.",
+    "Drei Vorteile hängen an den Kampfmods (Donnerfäuste, Pythongurte, Schlachtenläufer) – du brauchst also alle drei (siehe „Körper aus Stahl“).",
+    "Farmen geht gut mit Checkpoint neu laden – aber alles in einem Spielstand."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w29",
+   "n": 29,
+   "c": "kampf",
+   "de": "Faust aufs Auge",
+   "en": "Bull Rush",
+   "d": "Einen heranstürmenden Maschinensoldaten mit den Donnerfäusten angreifen.",
+   "how": [
+    "Zu Beginn der Mission „A New Suit“ die Donnerfäuste (Ramshackles) wählen.",
+    "Wenn ein Supersoldat (schwer gepanzert) auf dich zustürmt, selbst auf ihn zusprinten – die Donnerfäuste rammen ihn automatisch. Vorher manuell speichern.",
+    "Andere Mod gewählt? Nach der Story liegen die Donnerfäuste in New Orleans – Bienville Street District."
+   ]
+  },
+  {
+   "id": "w30",
+   "n": 30,
+   "c": "kampf",
+   "de": "Schlangenbiss",
+   "en": "Snakebite",
+   "d": "Einen Gegner mithilfe der Pythongurte überwältigen.",
+   "how": [
+    "Mit den Pythongurten (Constrictor Harness) kriechst du durch enge Spalten. Aus so einem Spalt heraus einen Gegner lautlos ausschalten.",
+    "Nach der Story bekommst du sie in Manhattan – Nuclear Bunker. Direkt danach unter einem Wagen warten, bis der Maschinenkommandant vorbeikommt, und zugreifen."
+   ]
+  },
+  {
+   "id": "w31",
+   "n": 31,
+   "c": "kampf",
+   "de": "Angriff von oben",
+   "en": "The Sky is the Limit",
+   "d": "Einen Gegner mithilfe des Schlachtenläufers überwältigen.",
+   "how": [
+    "Den Schlachtenläufer (Battle Walker) aktivierst du mit zweimal Springen. Damit zu einem Gegner eine Ebene höher hochfahren und ihn im Nahkampf erledigen.",
+    "Laut PowerPyx gut in Manhattan – Nuclear Bunker: Ein Soldat patrouilliert auf einem Steg über dir. Nach der Story bekommst du den Schlachtenläufer auf der Venus – Transporthalle District."
+   ]
+  },
+  {
+   "id": "w33",
+   "n": 33,
+   "c": "kampf",
+   "de": "Überrumpelt",
+   "en": "They did Nazi that Coming",
+   "d": "10 Gegner nacheinander heimlich töten.",
+   "how": [
+    "Geduckt von hinten anschleichen und im Nahkampf erledigen – 10-mal in Folge, ohne entdeckt zu werden.",
+    "Trick: nach jedem lautlosen Kill manuell speichern. Wirst du entdeckt, den Spielstand laden."
+   ],
+   "x": [
+    "Geht nicht über Checkpoint-Neustart."
+   ]
+  },
+  {
+   "id": "w34",
+   "n": 34,
+   "c": "kampf",
+   "de": "Helmpflicht",
+   "en": "Hard Headed",
+   "d": "1000 Helme sammeln.",
+   "how": [
+    "Helme liegen oft herum. Am schnellsten: manuell speichern, Helm aufheben, Spielstand laden – wiederholen.",
+    "Laut PowerPyx eignet sich Manhattan – Penthouse District nach der Story gut. Am besten als Letztes machen, bis dahin hast du schon viele."
+   ],
+   "x": [
+    "Ein neues Spiel löscht deinen Sammelfortschritt."
+   ]
+  },
+  {
+   "id": "w43",
+   "n": 43,
+   "c": "kampf",
+   "de": "Ave Maria",
+   "en": "Hail Mary",
+   "d": "Ein Beil werfen und einen Gegner aus 30 Metern töten.",
+   "how": [
+    "Am besten einen stehenden Gegner aus dem Versteck heraus. Eine Entfernungsanzeige gibt es nicht – vorher manuell speichern und ausprobieren."
+   ]
+  },
+  {
+   "id": "w36",
+   "n": 36,
+   "c": "extra",
+   "de": "Besucher Nr. 1",
+   "en": "Coming Back for More",
+   "d": "Jeden Bezirk besuchen.",
+   "how": [
+    "Alle 16 Aufenthaltsorte der Maschinenkommandanten entschlüsseln und jeden Bezirk besuchen.",
+    "Enigma-Codes bekommst du von getöteten Kommandanten. Nach der Story entschlüsselst du sie an der Enigma-Maschine (Stuhl im Raum mit der Missionskonsole) in der Hammerfaust.",
+    "Codes fehlen? Laut PowerPyx in Mesquite farmen – dort stehen am Anfang zwei Kommandanten."
+   ]
+  },
+  {
+   "id": "w37",
+   "n": 37,
+   "c": "extra",
+   "de": "Killermaschine",
+   "en": "Across the Board",
+   "d": "Die Abschussliste abschließen.",
+   "how": [
+    "Alle Maschinenkommandanten töten. Die Tafel mit allen Zielen hängt in der Kommandozentrale.",
+    "Einer stirbt am Ende der Story automatisch. Nach 15 Kills wird das Gebiet „Riverside“ mit dem letzten frei.",
+    "Enigma-Codes bekommst du von getöteten Kommandanten. Nach der Story entschlüsselst du sie an der Enigma-Maschine (Stuhl im Raum mit der Missionskonsole) in der Hammerfaust."
+   ]
+  },
+  {
+   "id": "w38",
+   "n": 38,
+   "c": "extra",
+   "de": "Körper aus Stahl",
+   "en": "Complete Package",
+   "d": "Alle Kampfmods und deren Verbesserungen holen.",
+   "how": [
+    "Drei Kampfmods: Donnerfäuste, Pythongurte, Schlachtenläufer. Einen wählst du in der Mission „A New Suit“, die anderen gibt es nach der Story:",
+    "Donnerfäuste: New Orleans – Bienville Street District. Pythongurte: Manhattan – Nuclear Bunker. Schlachtenläufer: Venus – Transporthalle District.",
+    "Die Verbesserungen findest du beim Erkunden – der Video-Button zeigt die Fundorte."
+   ]
+  },
+  {
+   "id": "w39",
+   "n": 39,
+   "c": "extra",
+   "de": "Aufgemotzt",
+   "en": "Plus Package",
+   "d": "Eine Kampfmod verbessern.",
+   "how": [
+    "Kommt mit der ersten Kampfmod-Verbesserung, siehe „Körper aus Stahl“."
+   ]
+  },
+  {
+   "id": "w40",
+   "n": 40,
+   "c": "extra",
+   "de": "Punktsieg",
+   "en": "Make a Point",
+   "d": "Die Höchstpunktzahl in der Schießanlage erzielen.",
+   "how": [
+    "Schießstand in der Hammerfaust, erstmals in der Mission „A Reunion“, auch nach der Story.",
+    "Den Rekord siehst du an der Tafel am Eingang. Jedes Ziel einmal treffen reicht, weiter entfernte bringen mehr. Laut PowerPyx klappt es gut mit dem Sturmgewehr aus der Hüfte: auf die Mitte zielen und schießen, wenn ein Ziel durchfährt.",
+    "Munition gibt es dort unendlich."
+   ]
+  },
+  {
+   "id": "w41",
+   "n": 41,
+   "c": "extra",
+   "de": "Erster Verlierer",
+   "en": "First Loser",
+   "d": "Die zweitbeste Zeit im Trainingshaus erzielen.",
+   "how": [
+    "Nach der Story im Obergeschoss des Schießstands den Hebel ziehen. Alle Ziele treffen (Fehlschüsse kosten Zeit) und am Ende den Bildschirm treffen.",
+    "Die Zielzeit steht an der Tafel am Eingang. Laut PowerPyx geht es mit der Schrotflinte gut."
+   ]
+  },
+  {
+   "id": "w44",
+   "n": 44,
+   "c": "extra",
+   "de": "Besichtigung",
+   "en": "Sightseeing",
+   "d": "Einen Bezirk besuchen.",
+   "how": [
+    "Enigma-Codes bekommst du von getöteten Kommandanten. Nach der Story entschlüsselst du sie an der Enigma-Maschine (Stuhl im Raum mit der Missionskonsole) in der Hammerfaust.",
+    "Danach über die Konsole daneben in den freigeschalteten Bezirk reisen."
+   ]
+  },
+  {
+   "id": "w45",
+   "n": 45,
+   "c": "extra",
+   "de": "Schlüssel zum Erfolg",
+   "en": "Puzzler",
+   "d": "Den Aufenthaltsort eines Maschinenkommandanten mit der Enigma-Maschine entschlüsseln.",
+   "how": [
+    "Enigma-Codes bekommst du von getöteten Kommandanten. Nach der Story entschlüsselst du sie an der Enigma-Maschine (Stuhl im Raum mit der Missionskonsole) in der Hammerfaust."
+   ]
+  },
+  {
+   "id": "w46",
+   "n": 46,
+   "c": "extra",
+   "de": "Retro",
+   "en": "Retro",
+   "d": "Den Klassiker spielen.",
+   "how": [
+    "In der Hammerfaust im Obergeschoss des Diners steht ein Automat mit „Wolfstone 3D“ – einfach starten."
+   ]
+  },
+  {
+   "id": "w48",
+   "n": 48,
+   "c": "extra",
+   "de": "Geist",
+   "en": "Ghost",
+   "d": "Einen Bezirk abschließen, ohne Alarm auszulösen.",
+   "how": [
+    "Nach dem Entschlüsseln einen Bezirk spielen, ohne dass ein Kommandant Alarm schlägt. Vorher manuell speichern und bei Alarm neu laden."
+   ],
+   "x": [
+    "Zählt laut PowerPyx nur beim ersten Besuch eines Bezirks. Gilt als fehleranfällig: klappt es nicht, einen anderen Bezirk probieren."
+   ]
+  },
+  {
+   "id": "w50",
+   "n": 50,
+   "c": "extra",
+   "de": "Nebenbeschäftigung",
+   "en": "Sidetracked",
+   "d": "Alle Nebenmissionen abschließen.",
+   "how": [
+    "Nebenmissionen gibt es in der Hammerfaust zwischen den Missionen – mit allen reden und auf der Karte nachsehen.",
+    "Dazu zählen die Suche nach Max' Spielzeugen und die drei Kampfmod-Aufträge. Nichts ist verpassbar."
+   ]
+  },
+  {
+   "id": "w51",
+   "n": 51,
+   "c": "joe",
+   "de": "First Down",
+   "en": "First Down",
+   "d": "Aus der Forschungseinrichtung Omega fliehen.",
+   "how": [
+    "Story-Erfolg in „Die Abenteuer des Revolverhelden Joe“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w52",
+   "n": 52,
+   "c": "joe",
+   "de": "In der Halbzeit im Rückstand",
+   "en": "Down at the Half",
+   "d": "Deine Verfolger abschütteln.",
+   "how": [
+    "Story-Erfolg in „Die Abenteuer des Revolverhelden Joe“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w53",
+   "n": 53,
+   "c": "joe",
+   "de": "Touchdown",
+   "en": "Touchdown",
+   "d": "Dich an Maschinenkommandant Metze rächen.",
+   "how": [
+    "Story-Erfolg in „Die Abenteuer des Revolverhelden Joe“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w54",
+   "n": 54,
+   "c": "joe",
+   "de": "Wie ein offenes Buch",
+   "en": "Read the Defense",
+   "d": "Alles Lesbare in „Die Abenteuer des Revolverhelden Joe“ finden.",
+   "how": [
+    "Lesbares liegt in allen drei Kapiteln der Episode. Fehlendes findest du beim erneuten Spielen der Kapitel.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w55",
+   "n": 55,
+   "c": "joe",
+   "de": "Vertragsboni",
+   "en": "Signing Bonus",
+   "d": "Alles Gold in „Die Abenteuer des Revolverhelden Joe“ finden.",
+   "how": [
+    "Gold liegt in allen drei Kapiteln der Episode – der Video-Button zeigt die Fundorte.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w56",
+   "n": 56,
+   "c": "joe",
+   "de": "Soldat der ersten Garde",
+   "en": "First Team Soldier",
+   "d": "„Die Abenteuer des Revolverhelden Joe“ auf „Der leibhaftige Tod!“ oder höher beenden.",
+   "how": [
+    "Alle drei Kapitel auf dieser Stufe schaffen. Kommt auch mit „Mein Leben!“ (siehe dort).",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w57",
+   "n": 57,
+   "c": "joe",
+   "de": "Spieler des Jahres",
+   "en": "All-Pro Warrior",
+   "d": "„Die Abenteuer des Revolverhelden Joe“ auf „Mein Leben!“ beenden.",
+   "how": [
+    "Laut TrueAchievements ist „Mein Leben!“ in den Episoden von Anfang an wählbar, und du kannst jedes Kapitel einzeln schaffen – kein ganzer Durchgang am Stück nötig.",
+    "Gibt „Der leibhaftige Tod!“ für die Episode gleich mit.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w58",
+   "n": 58,
+   "c": "joe",
+   "de": "Labor-Experte",
+   "en": "Laboratory Expert",
+   "d": "Die Herausforderung „Forschungseinrichtung Omega“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Ein kurzes Stück aus Kapitel 1: bis zum Ausgang im dritten Stock. Laut TrueAchievements am besten schleichen.",
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w59",
+   "n": 59,
+   "c": "joe",
+   "de": "Albtraum-Experte",
+   "en": "Nightmare Expert",
+   "d": "Die Herausforderung „Albtraum“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "6 Gegnerwellen in einer brennenden Arena ohne Deckung überleben. Laut TrueAchievements: ständig im Kreis laufen und mit der Schrotflinte mehrere Gegner treffen.",
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w60",
+   "n": 60,
+   "c": "joe",
+   "de": "Venus-Experte",
+   "en": "Venusian Expert",
+   "d": "Die Herausforderung „Venus“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Laut TrueAchievements kannst du den Boss überspringen: die Treppe hochsprinten und die Luftschleuse benutzen.",
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w61",
+   "n": 61,
+   "c": "stod",
+   "de": "Zurück im Spiel",
+   "en": "Back in the Field",
+   "d": "Maschinenkommandant Hans Stiglitz erledigen.",
+   "how": [
+    "Story-Erfolg in „Die Tagebücher von Agentin Stiller Tod“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w62",
+   "n": 62,
+   "c": "stod",
+   "de": "Schnitt! Schnitt! Schnitt!",
+   "en": "Cut! Cut! Cut!",
+   "d": "Chuck Lorentz eliminieren.",
+   "how": [
+    "Story-Erfolg in „Die Tagebücher von Agentin Stiller Tod“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w63",
+   "n": 63,
+   "c": "stod",
+   "de": "Dem General das Licht ausknipsen",
+   "en": "Dunked",
+   "d": "General Dunkel töten.",
+   "how": [
+    "Story-Erfolg in „Die Tagebücher von Agentin Stiller Tod“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w64",
+   "n": 64,
+   "c": "stod",
+   "de": "Ermittlung abgeschlossen",
+   "en": "Investigation Complete",
+   "d": "Alles Lesbare in „Die Tagebücher von Agentin Stiller Tod“ finden.",
+   "how": [
+    "Lesbares liegt in allen drei Kapiteln der Episode. Fehlendes findest du beim erneuten Spielen der Kapitel.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w65",
+   "n": 65,
+   "c": "stod",
+   "de": "Kalifornisches Gold",
+   "en": "California Gold",
+   "d": "Alles Gold in „Die Tagebücher von Agentin Stiller Tod“ finden.",
+   "how": [
+    "Gold liegt in allen drei Kapiteln der Episode – der Video-Button zeigt die Fundorte.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w66",
+   "n": 66,
+   "c": "stod",
+   "de": "Meisterspionin",
+   "en": "Expert Spy",
+   "d": "„Die Tagebücher von Agentin Stiller Tod“ auf „Der leibhaftige Tod!“ oder höher beenden.",
+   "how": [
+    "Alle drei Kapitel auf dieser Stufe schaffen. Kommt auch mit „Mein Leben!“ (siehe dort).",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w67",
+   "n": 67,
+   "c": "stod",
+   "de": "Ultimative Spionin",
+   "en": "Ultimate Spy",
+   "d": "„Die Tagebücher von Agentin Stiller Tod“ auf „Mein Leben!“ beenden.",
+   "how": [
+    "Laut TrueAchievements ist „Mein Leben!“ in den Episoden von Anfang an wählbar, und du kannst jedes Kapitel einzeln schaffen – kein ganzer Durchgang am Stück nötig.",
+    "Gibt „Der leibhaftige Tod!“ für die Episode gleich mit.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w68",
+   "n": 68,
+   "c": "stod",
+   "de": "Sacramento-Medaillenträgerin",
+   "en": "Sacramento Medalist",
+   "d": "Die Herausforderung „Sacramento“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w69",
+   "n": 69,
+   "c": "stod",
+   "de": "Hollywood-Medaillenträgerin",
+   "en": "Hollywood Medalist",
+   "d": "Die Herausforderung „Hollywood“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w70",
+   "n": 70,
+   "c": "stod",
+   "de": "Mond-Medaillenträgerin",
+   "en": "Lunar Medalist",
+   "d": "Die Herausforderung „Mond“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w71",
+   "n": 71,
+   "c": "wilk",
+   "de": "Auf nach Hause",
+   "en": "Homecoming",
+   "d": "Nach Amerika zurückkehren.",
+   "how": [
+    "Story-Erfolg in „Die unglaublichen Taten von Captain Wilkins“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w72",
+   "n": 72,
+   "c": "wilk",
+   "de": "Ticket gelöst",
+   "en": "Ticket Punched",
+   "d": "Die Kanonen von Kodiak Island zerstören.",
+   "how": [
+    "Story-Erfolg in „Die unglaublichen Taten von Captain Wilkins“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w73",
+   "n": 73,
+   "c": "wilk",
+   "de": "Die Reise eines Helden",
+   "en": "Hero's Journey",
+   "d": "Die Orbitalkanone lahmlegen.",
+   "how": [
+    "Story-Erfolg in „Die unglaublichen Taten von Captain Wilkins“.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w74",
+   "n": 74,
+   "c": "wilk",
+   "de": "Informationen gesammelt",
+   "en": "Intel Acquired",
+   "d": "Alles Lesbare in „Die unglaublichen Taten von Captain Wilkins“ finden.",
+   "how": [
+    "Lesbares liegt in allen drei Kapiteln der Episode. Fehlendes findest du beim erneuten Spielen der Kapitel.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w75",
+   "n": 75,
+   "c": "wilk",
+   "de": "Besoldung erhalten",
+   "en": "Stipend Gained",
+   "d": "Alles Gold in „Die unglaublichen Taten von Captain Wilkins“ finden.",
+   "how": [
+    "Gold liegt in allen drei Kapiteln der Episode – der Video-Button zeigt die Fundorte.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w76",
+   "n": 76,
+   "c": "wilk",
+   "de": "Armeeveteran",
+   "en": "Army Vet",
+   "d": "„Die unglaublichen Taten von Captain Wilkins“ auf „Der leibhaftige Tod!“ oder höher beenden.",
+   "how": [
+    "Alle drei Kapitel auf dieser Stufe schaffen. Kommt auch mit „Mein Leben!“ (siehe dort).",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w77",
+   "n": 77,
+   "c": "wilk",
+   "de": "Der beste Soldat unter der Sonne",
+   "en": "Super Soldier",
+   "d": "„Die unglaublichen Taten von Captain Wilkins“ auf „Mein Leben!“ beenden.",
+   "how": [
+    "Laut TrueAchievements ist „Mein Leben!“ in den Episoden von Anfang an wählbar, und du kannst jedes Kapitel einzeln schaffen – kein ganzer Durchgang am Stück nötig.",
+    "Gibt „Der leibhaftige Tod!“ für die Episode gleich mit.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w78",
+   "n": 78,
+   "c": "wilk",
+   "de": "Alaska-Experte",
+   "en": "Alaskan Expert",
+   "d": "Die Herausforderung „Anchorage“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w79",
+   "n": 79,
+   "c": "wilk",
+   "de": "Kodiak-Experte",
+   "en": "Kodiak Expert",
+   "d": "Die Herausforderung „Kodiak Island“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  },
+  {
+   "id": "w80",
+   "n": 80,
+   "c": "wilk",
+   "de": "Unterwasser-Experte",
+   "en": "Sub Expert",
+   "d": "Die Herausforderung „U-Boot“ auf „Der leibhaftige Tod!“ abschließen.",
+   "how": [
+    "Herausforderungen startest du im Menü der Episode.",
+    "Gehört zum Season Pass „The Freedom Chronicles“ – ohne die Erweiterung kannst du diesen Erfolg nicht holen."
+   ]
+  }
+ ]
+}

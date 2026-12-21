@@ -1,0 +1,672 @@
+{
+ "title": "Wolfenstein: The Old Blood Erfolge",
+ "sub": "Alle 50 Steam-Erfolge",
+ "yt": [
+  "Wolfenstein The Old Blood",
+  "achievement"
+ ],
+ "tips": [
+  "<b>Nichts verpassbar:</b> Mit der Kapitelauswahl holst du Sammelsachen, Albträume und die zweite Entscheidung (Kessler oder Annette) jederzeit nach.",
+  "<b>Höchste Schwierigkeit mit Abkürzung:</b> Spiel einmal auf beliebiger Stufe durch und danach nur das letzte Kapitel über die Kapitelauswahl auf „Extrem“. Das gibt „Superheld“ und „Legendärer Superheld“.",
+  "<b>Adlerauge zuerst:</b> Nach 20 lautlos ausgeschalteten Kommandanten zeigt die Karte alle Sammelsachen – das spart viel Suchen.",
+  "<b>Vorteile farmen:</b> Der Fortschritt bleibt erhalten, wenn du einen Checkpoint oder ein Kapitel neu lädst. Ein neues Spiel setzt ihn zurück.",
+  "<b>Herausforderungen:</b> „Werkstatt“ und „Badehaus“ hängen an deiner Entscheidung in Kapitel 6 – für beide Goldmedaillen brauchst du beide Wege.",
+  "<b>Vorteils-Bedingungen</b> stammen aus dem Wolfenstein-Wiki. Maßgeblich ist, was das Spiel im Vorteile-Menü anzeigt."
+ ],
+ "cats": [
+  [
+   "story",
+   "Story und Entscheidung"
+  ],
+  [
+   "schwer",
+   "Schwierigkeitsgrade"
+  ],
+  [
+   "albtraum",
+   "Albträume"
+  ],
+  [
+   "herausf",
+   "Herausforderungen"
+  ],
+  [
+   "samm",
+   "Sammeln"
+  ],
+  [
+   "vort",
+   "Vorteile"
+  ]
+ ],
+ "trophies": [
+  {
+   "id": "o1",
+   "n": 1,
+   "c": "story",
+   "de": "Geheimagent",
+   "en": "Undercover",
+   "d": "In Burg Wolfenstein eindringen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "o2",
+   "n": 2,
+   "c": "story",
+   "de": "Freiheit",
+   "en": "Freedom",
+   "d": "Aus Burg Wolfenstein entkommen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "o3",
+   "n": 3,
+   "c": "story",
+   "de": "Rache",
+   "en": "Revenge",
+   "d": "Teil 1 abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "o4",
+   "n": 4,
+   "c": "story",
+   "de": "Kessler gerettet",
+   "en": "Kessler saved",
+   "d": "Sich dafür entscheiden, Kessler zu retten.",
+   "how": [
+    "Kapitel 6 „Ruinen“: Gegen Ende kletterst du mit den Rohren eine Wand hoch zu einer Brücke. Dort gibt es zwei Wege.",
+    "Rechts durch die Werkstatt = Kessler.",
+    "Für „Annette gerettet“ Kapitel 6 über die Kapitelauswahl wiederholen und links gehen."
+   ],
+   "x": [
+    "Beide in einem Durchgang geht nicht. Dieser Weg schaltet die Herausforderungskarte „Werkstatt“ frei."
+   ],
+   "w": "Kapitel 6"
+  },
+  {
+   "id": "o5",
+   "n": 5,
+   "c": "story",
+   "de": "Annette gerettet",
+   "en": "Annette saved",
+   "d": "Sich dafür entscheiden, Annette zu retten.",
+   "how": [
+    "Kapitel 6 „Ruinen“: Gegen Ende kletterst du mit den Rohren eine Wand hoch zu einer Brücke. Dort gibt es zwei Wege.",
+    "Links durch das Badehaus = Annette.",
+    "Für „Kessler gerettet“ Kapitel 6 über die Kapitelauswahl wiederholen und rechts gehen."
+   ],
+   "x": [
+    "Beide in einem Durchgang geht nicht. Dieser Weg schaltet die Herausforderungskarte „Badehaus“ frei."
+   ],
+   "w": "Kapitel 6"
+  },
+  {
+   "id": "o6",
+   "n": 6,
+   "c": "schwer",
+   "de": "Held",
+   "en": "Hero",
+   "d": "Das Spiel auf beliebigem Schwierigkeitsgrad beenden.",
+   "how": [
+    "Einmal durchspielen – die Stufe ist egal."
+   ]
+  },
+  {
+   "id": "o7",
+   "n": 7,
+   "c": "schwer",
+   "de": "Superheld",
+   "en": "Super hero",
+   "d": "Das Spiel auf „Der leibhaftige Tod“ oder „Extrem“ beenden.",
+   "how": [
+    "Kommt zusammen mit „Legendärer Superheld“, wenn du das letzte Kapitel auf „Extrem“ spielst – siehe dort."
+   ]
+  },
+  {
+   "id": "o8",
+   "n": 8,
+   "c": "schwer",
+   "de": "Legendärer Superheld",
+   "en": "Über hero",
+   "d": "Das Spiel auf „Extrem“ (Über) beenden.",
+   "how": [
+    "Erst das Spiel einmal auf beliebiger Stufe beenden.",
+    "Dann in der Kapitelauswahl das letzte Kapitel (Kapitel 8) auf „Extrem“ starten und durchspielen – laut TrueAchievements reicht das für beide Schwierigkeits-Erfolge."
+   ],
+   "x": [
+    "Nicht mitten im ersten Durchgang auf „Extrem“ umstellen – das zählt laut Spielern nicht. Erst durchspielen, dann über die Kapitelauswahl."
+   ],
+   "w": "Kapitel 8"
+  },
+  {
+   "id": "o9",
+   "n": 9,
+   "c": "albtraum",
+   "de": "Stirb, Grösse, stirb!",
+   "en": "Die, Grösse, die!",
+   "d": "Alle Albtraum-Level abschließen.",
+   "how": [
+    "Kommt, wenn du alle 9 Albträume geschafft hast – einer im Prolog und je einer in den Kapiteln 1 bis 8."
+   ]
+  },
+  {
+   "id": "o10",
+   "n": 10,
+   "c": "albtraum",
+   "de": "Berg-Albtraum",
+   "en": "German Alps nightmare",
+   "d": "Den Albtraum im Prolog abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Im Prolog-Albtraum gibt es laut PowerPyx keinen Schlüssel – du musst nur das Tor am Ende erreichen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Prolog"
+  },
+  {
+   "id": "o11",
+   "n": 11,
+   "c": "albtraum",
+   "de": "Gefängnis-Albtraum",
+   "en": "Prison nightmare",
+   "d": "Den Albtraum im Kapitel 1 abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 1"
+  },
+  {
+   "id": "o12",
+   "n": 12,
+   "c": "albtraum",
+   "de": "Docks-Albtraum",
+   "en": "Docks nightmare",
+   "d": "Den Albtraum im Kapitel 2 abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 2"
+  },
+  {
+   "id": "o13",
+   "n": 13,
+   "c": "albtraum",
+   "de": "Burg-Wolfenstein-Albtraum",
+   "en": "Wolfenstein Keep nightmare",
+   "d": "Den Albtraum im Kapitel 3 abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 3"
+  },
+  {
+   "id": "o14",
+   "n": 14,
+   "c": "albtraum",
+   "de": "Flucht!-Albtraum",
+   "en": "Escape! nightmare",
+   "d": "Den Albtraum im Kapitel 4 abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 4"
+  },
+  {
+   "id": "o15",
+   "n": 15,
+   "c": "albtraum",
+   "de": "Wulfburg-Albtraum",
+   "en": "Wulfburg nightmare",
+   "d": "Den Albtraum im Kapitel 5 abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 5"
+  },
+  {
+   "id": "o16",
+   "n": 16,
+   "c": "albtraum",
+   "de": "Ruinen-Albtraum",
+   "en": "Ruins nightmare",
+   "d": "Den Albtraum im Kapitel 6 abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 6"
+  },
+  {
+   "id": "o17",
+   "n": 17,
+   "c": "albtraum",
+   "de": "Altstadt-Albtraum",
+   "en": "Old town nightmare",
+   "d": "Den Albtraum im Kapitel 7 abschließen.",
+   "how": [
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Ziel: Schlüssel finden und damit das silberne Tor bzw. den Aufzug am Ende öffnen.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 7"
+  },
+  {
+   "id": "o18",
+   "n": 18,
+   "c": "albtraum",
+   "de": "Guten Tag!",
+   "en": "Guten tag!",
+   "d": "Das Albtraum-Boss-Level abschließen.",
+   "how": [
+    "Der Albtraum in Kapitel 8 – am Ende wartet ein Boss.",
+    "In jedem Kapitel ist ein verstecktes Bett. Hinlegen startet ein Level aus dem alten Wolfenstein 3D.",
+    "Fehlende Albträume jederzeit über die Kapitelauswahl nachholen. Mit dem Vorteil „Adlerauge“ ist das Bett auf der Karte markiert."
+   ],
+   "w": "Kapitel 8"
+  },
+  {
+   "id": "o19",
+   "n": 19,
+   "c": "herausf",
+   "de": "Forschungszentrum-Kampfmeister",
+   "en": "Research centre combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o20",
+   "n": 20,
+   "c": "herausf",
+   "de": "Gefängnisdocks-Kampfmeister",
+   "en": "Prison docks combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o21",
+   "n": 21,
+   "c": "herausf",
+   "de": "Festungseingangshalle-Kampfmeister",
+   "en": "Keep foyer combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o22",
+   "n": 22,
+   "c": "herausf",
+   "de": "Seilbahnplattform-Kampfmeister",
+   "en": "Cable car platform combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o23",
+   "n": 23,
+   "c": "herausf",
+   "de": "Höhlen-Kampfmeister",
+   "en": "Caves combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o24",
+   "n": 24,
+   "c": "herausf",
+   "de": "Paderborner-Brücke-Kampfmeister",
+   "en": "Paderborn bridge combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o25",
+   "n": 25,
+   "c": "herausf",
+   "de": "Wulfburger-Platz-Kampfmeister",
+   "en": "Wulfburg square combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o26",
+   "n": 26,
+   "c": "herausf",
+   "de": "Werkstatt-Kampfmeister",
+   "en": "Workshop combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Die Werkstatt-Karte bekommst du nur, wenn du in Kapitel 6 Kessler rettest (rechter Weg).",
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o27",
+   "n": 27,
+   "c": "herausf",
+   "de": "Badehaus-Kampfmeister",
+   "en": "Bathhouse combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Die Badehaus-Karte bekommst du nur, wenn du in Kapitel 6 Annette rettest (linker Weg).",
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o28",
+   "n": 28,
+   "c": "herausf",
+   "de": "Friedhof-Kampfmeister",
+   "en": "Graveyard combat master",
+   "d": "Auf dieser Herausforderungskarte eine Goldmedaille holen.",
+   "how": [
+    "Herausforderungskarten startest du im Hauptmenü; sie werden beim Durchspielen freigeschaltet.",
+    "Die Punktzahl für Gold siehst du vor dem Start. Punkte gibt es für Kills – Kopfschüsse und schnelle Kill-Serien bringen mehr."
+   ]
+  },
+  {
+   "id": "o29",
+   "n": 29,
+   "c": "samm",
+   "de": "Zeitungsjunge",
+   "en": "Paperboy",
+   "d": "5 Briefe sammeln.",
+   "how": [
+    "Kommt auf dem Weg zu „Postbote“."
+   ]
+  },
+  {
+   "id": "o30",
+   "n": 30,
+   "c": "samm",
+   "de": "Postbote",
+   "en": "Postman",
+   "d": "Alle 10 Briefe sammeln.",
+   "how": [
+    "Laut PowerPyx gibt es 10 Briefe, nichts ist verpassbar.",
+    "Sammelsachen zählen sofort beim Aufheben. Fehlende über die Kapitelauswahl nachholen – dort steht, was pro Kapitel fehlt."
+   ]
+  },
+  {
+   "id": "o31",
+   "n": 31,
+   "c": "samm",
+   "de": "Glanzleistung",
+   "en": "All that glitters",
+   "d": "8 goldene Gegenstände sammeln.",
+   "how": [
+    "Kommt auf dem Weg zu „Goldmeister“."
+   ]
+  },
+  {
+   "id": "o32",
+   "n": 32,
+   "c": "samm",
+   "de": "Glänzendes Gold",
+   "en": "Glittering gold",
+   "d": "16 goldene Gegenstände sammeln.",
+   "how": [
+    "Kommt auf dem Weg zu „Goldmeister“."
+   ]
+  },
+  {
+   "id": "o33",
+   "n": 33,
+   "c": "samm",
+   "de": "Goldrausch",
+   "en": "The ecstasy of gold",
+   "d": "32 goldene Gegenstände sammeln.",
+   "how": [
+    "Kommt auf dem Weg zu „Goldmeister“."
+   ]
+  },
+  {
+   "id": "o34",
+   "n": 34,
+   "c": "samm",
+   "de": "Goldmeister",
+   "en": "Gold master",
+   "d": "Alle 64 goldenen Gegenstände sammeln.",
+   "how": [
+    "Laut PowerPyx gibt es genau 64 Goldgegenstände.",
+    "Hol dir früh den Vorteil „Adlerauge“ – dann sind alle Sammelsachen auf der Karte markiert.",
+    "In der Kapitelauswahl siehst du, wie viele pro Kapitel fehlen. Der Video-Button zeigt alle Fundorte."
+   ]
+  },
+  {
+   "id": "o35",
+   "n": 35,
+   "c": "vort",
+   "de": "Adlerauge",
+   "en": "Eagle Eye",
+   "d": "Den Vorteil „Adlerauge“ freischalten.",
+   "how": [
+    "20 Kommandanten lautlos ausschalten.",
+    "Lohnt sich früh: Danach siehst du alle Sammelsachen und Albtraum-Betten auf der Karte.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o36",
+   "n": 36,
+   "c": "vort",
+   "de": "Gesundheitsverbesserung I",
+   "en": "Health upgrade I",
+   "d": "Den Vorteil „Gesundheitsverbesserung I“ freischalten.",
+   "how": [
+    "Gesundheit auf 200 überladen.",
+    "Mit voller Gesundheit weitere Medipacks aufheben.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o37",
+   "n": 37,
+   "c": "vort",
+   "de": "Gesundheitsverbesserung II",
+   "en": "Health upgrade II",
+   "d": "Den Vorteil „Gesundheitsverbesserung II“ freischalten.",
+   "how": [
+    "Gesundheit auf 250 überladen.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o38",
+   "n": 38,
+   "c": "vort",
+   "de": "Gesundheitsverbesserung III",
+   "en": "Health upgrade III",
+   "d": "Den Vorteil „Gesundheitsverbesserung III“ freischalten.",
+   "how": [
+    "5 Gegner nacheinander töten, während deine Gesundheit überladen ist.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o39",
+   "n": 39,
+   "c": "vort",
+   "de": "Rüstungsverbesserung I",
+   "en": "Armor upgrade I",
+   "d": "Den Vorteil „Rüstungsverbesserung I“ freischalten.",
+   "how": [
+    "100 Helme von getöteten Gegnern aufsammeln.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o40",
+   "n": 40,
+   "c": "vort",
+   "de": "Rüstungsverbesserung II",
+   "en": "Armor upgrade II",
+   "d": "Den Vorteil „Rüstungsverbesserung II“ freischalten.",
+   "how": [
+    "Rüstung auf 200 überladen.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o41",
+   "n": 41,
+   "c": "vort",
+   "de": "Munitionsverbesserung",
+   "en": "Ammunition upgrade",
+   "d": "Den Vorteil „Munitionsverbesserung“ freischalten.",
+   "how": [
+    "100 Kills mit zwei Waffen gleichzeitig (Akimbo).",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o42",
+   "n": 42,
+   "c": "vort",
+   "de": "Granatengürtel",
+   "en": "Grenade belt",
+   "d": "Den Vorteil „Granatengürtel“ freischalten.",
+   "how": [
+    "3 Gegner mit einer einzigen Granate töten.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o43",
+   "n": 43,
+   "c": "vort",
+   "de": "Vampir",
+   "en": "Vampire",
+   "d": "Den Vorteil „Vampir“ freischalten.",
+   "how": [
+    "25 lautlose Takedowns.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o44",
+   "n": 44,
+   "c": "vort",
+   "de": "Kampfpistole+",
+   "en": "Kampfpistole ammo storage upgrade",
+   "d": "Den Vorteil „Kampfpistole+“ freischalten.",
+   "how": [
+    "50 Kills mit der Kampfpistole.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o45",
+   "n": 45,
+   "c": "vort",
+   "de": "Schockhammermagazin+",
+   "en": "Schockhammer clip upgrade",
+   "d": "Den Vorteil „Schockhammermagazin+“ freischalten.",
+   "how": [
+    "50 Kills mit dem Schockhammer.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o46",
+   "n": 46,
+   "c": "vort",
+   "de": "Bombenschussmagazin+",
+   "en": "Bombenschuss clip upgrade",
+   "d": "Den Vorteil „Bombenschussmagazin+“ freischalten.",
+   "how": [
+    "50 Kills mit dem Bombenschuss.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o47",
+   "n": 47,
+   "c": "vort",
+   "de": "Schweres-MG-Träger",
+   "en": "Carry heavy machinegun",
+   "d": "Den Vorteil „Schweres-MG-Träger“ freischalten.",
+   "how": [
+    "200 Kills mit dem schweren MG (MG 46).",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o48",
+   "n": 48,
+   "c": "vort",
+   "de": "Schnelles Nachladen",
+   "en": "Reload mash",
+   "d": "Den Vorteil „Schnelles Nachladen“ freischalten.",
+   "how": [
+    "20-mal einen Gegner mit der letzten Kugel im Magazin töten.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o49",
+   "n": 49,
+   "c": "vort",
+   "de": "Schnelles Umdrehen",
+   "en": "Quick turn",
+   "d": "Den Vorteil „Schnelles Umdrehen“ freischalten.",
+   "how": [
+    "50 Gegner aus der Deckung heraus töten.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "o50",
+   "n": 50,
+   "c": "vort",
+   "de": "Dickes Fell",
+   "en": "Tough Skin",
+   "d": "Den Vorteil „Dickes Fell“ freischalten.",
+   "how": [
+    "10 Untoten (Shambler) mit den Rohren den Kopf einschlagen.",
+    "Die Untoten tauchen in der zweiten Spielhälfte auf.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  }
+ ]
+}

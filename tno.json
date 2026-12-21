@@ -1,0 +1,653 @@
+{
+ "title": "Wolfenstein: The New Order Erfolge",
+ "sub": "Alle 50 Steam-Erfolge",
+ "yt": [
+  "Wolfenstein The New Order",
+  "achievement"
+ ],
+ "tips": [
+  "<b>Nichts verpassbar:</b> Über die Kapitelauswahl kannst du jedes Kapitel wiederholen – Sammelsachen, die zweite Entscheidung (Fergus oder Wyatt) und Vorteile lassen sich jederzeit nachholen.",
+  "<b>Höchste Schwierigkeit mit Abkürzung:</b> Spiel einmal auf beliebiger Stufe durch und spiel danach in der Kapitelauswahl nur das letzte Kapitel auf „Extrem“. Das gibt „Superheld“ und „Legendärer Superheld“ zusammen.",
+  "<b>Vorteile farmen:</b> Der Fortschritt bleibt erhalten, wenn du einen Checkpoint oder ein Kapitel neu lädst. Ein „Neues Spiel“ setzt die Vorteile dagegen zurück – nimm deshalb immer die Kapitelauswahl.",
+  "<b>Sammelsachen zählen sofort:</b> Gold, Briefe und Enigma-Notizen sind gespeichert, sobald du sie aufhebst – laut PowerPyx sogar über ein neues Spiel hinweg.",
+  "<b>Vorteils-Bedingungen</b> stammen aus dem Wolfenstein-Wiki. Maßgeblich ist, was das Spiel im Vorteile-Menü anzeigt."
+ ],
+ "cats": [
+  [
+   "story",
+   "Story und Entscheidung"
+  ],
+  [
+   "schwer",
+   "Schwierigkeitsgrade"
+  ],
+  [
+   "samm",
+   "Sammeln und Enigma-Codes"
+  ],
+  [
+   "stealth",
+   "Vorteile: Heimlichkeit"
+  ],
+  [
+   "taktik",
+   "Vorteile: Taktik"
+  ],
+  [
+   "angriff",
+   "Vorteile: Angriff"
+  ],
+  [
+   "zerst",
+   "Vorteile: Zerstörung"
+  ]
+ ],
+ "trophies": [
+  {
+   "id": "n1",
+   "n": 1,
+   "c": "story",
+   "de": "Schütze",
+   "en": "Gunner",
+   "d": "Die Flugzeuge der Alliierten retten.",
+   "how": [
+    "Kommt ganz am Anfang beim Abschnitt am Bordgeschütz von selbst."
+   ]
+  },
+  {
+   "id": "n2",
+   "n": 2,
+   "c": "story",
+   "de": "Fergus gerettet",
+   "en": "Fergus saved",
+   "d": "Sich dafür entscheiden, Fergus zu retten.",
+   "how": [
+    "Am Ende von Kapitel 1 musst du dich zwischen Fergus und Wyatt entscheiden – wähle Fergus.",
+    "Für den anderen Erfolg Kapitel 1 über die Kapitelauswahl wiederholen und anders entscheiden."
+   ],
+   "x": [
+    "Die Wahl bestimmt die Zeitlinie: mit Fergus knackst du später Schaltkreise, mit Wyatt Schlösser. Laut PowerPyx sind die Sammelsachen in beiden Zeitlinien gleich."
+   ]
+  },
+  {
+   "id": "n3",
+   "n": 3,
+   "c": "story",
+   "de": "Wyatt gerettet",
+   "en": "Wyatt saved",
+   "d": "Sich dafür entscheiden, Wyatt zu retten.",
+   "how": [
+    "Am Ende von Kapitel 1 Wyatt wählen.",
+    "Hast du zuerst Fergus gewählt: Kapitel 1 über die Kapitelauswahl wiederholen und diesmal Wyatt nehmen."
+   ]
+  },
+  {
+   "id": "n4",
+   "n": 4,
+   "c": "story",
+   "de": "Vive la Résistance!",
+   "en": "Vive la resistance!",
+   "d": "Den Widerstand finden.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "n5",
+   "n": 5,
+   "c": "story",
+   "de": "Alle Macht dem Laser",
+   "en": "Power to the laser",
+   "d": "Das Laserkraftwerk finden.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "n6",
+   "n": 6,
+   "c": "story",
+   "de": "Verborgen in der Tiefe",
+   "en": "Hidden in the deep",
+   "d": "Das Unterwasserversteck finden.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "n7",
+   "n": 7,
+   "c": "story",
+   "de": "Aufstand in London",
+   "en": "London uprising",
+   "d": "Das Auge von London besiegen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "n8",
+   "n": 8,
+   "c": "story",
+   "de": "Rettung",
+   "en": "Deliverance",
+   "d": "Einen Freund befreien.",
+   "how": [
+    "Story-Erfolg, kommt automatisch beim Durchspielen."
+   ]
+  },
+  {
+   "id": "n9",
+   "n": 9,
+   "c": "schwer",
+   "de": "Befreiung",
+   "en": "Liberation",
+   "d": "Das Spiel auf beliebigem Schwierigkeitsgrad beenden.",
+   "how": [
+    "Einmal durchspielen – die Stufe ist egal."
+   ]
+  },
+  {
+   "id": "n10",
+   "n": 10,
+   "c": "schwer",
+   "de": "Superheld",
+   "en": "Super hero",
+   "d": "Das Spiel auf „Der leibhaftige Tod“ oder „Extrem“ beenden.",
+   "how": [
+    "Kommt zusammen mit „Legendärer Superheld“, wenn du das letzte Kapitel auf „Extrem“ spielst – siehe dort."
+   ]
+  },
+  {
+   "id": "n11",
+   "n": 11,
+   "c": "schwer",
+   "de": "Legendärer Superheld",
+   "en": "Über hero",
+   "d": "Das Spiel auf „Extrem“ (Über) beenden.",
+   "how": [
+    "Erst das Spiel einmal auf beliebiger Stufe beenden.",
+    "Dann in der Kapitelauswahl nur das letzte Kapitel auf „Extrem“ starten und durchspielen – das reicht laut vielen Spielern auf Steam und TrueAchievements für beide Schwierigkeits-Erfolge.",
+    "Vorher am besten Vorteile freispielen: Mehr Gesundheit, Munition und Granaten machen den Endkampf deutlich leichter."
+   ],
+   "x": [
+    "Über die Kapitelauswahl spielen, nicht über „Neues Spiel“ – ein neues Spiel setzt deine Vorteile zurück."
+   ],
+   "w": "Letztes Kapitel"
+  },
+  {
+   "id": "n12",
+   "n": 12,
+   "c": "samm",
+   "de": "Glanzleistung",
+   "en": "All that glitters",
+   "d": "25 goldene Gegenstände sammeln.",
+   "how": [
+    "Kommt auf dem Weg zu „Herz aus Gold“."
+   ]
+  },
+  {
+   "id": "n13",
+   "n": 13,
+   "c": "samm",
+   "de": "Herz aus Gold",
+   "en": "Heart of gold",
+   "d": "Alle 50 goldenen Gegenstände sammeln.",
+   "how": [
+    "Laut PowerPyx gibt es 50 Goldgegenstände, nichts davon ist verpassbar.",
+    "Lautlos getötete Kommandanten markieren einige Fundorte mit einem Fragezeichen auf der Karte.",
+    "In der Kapitelauswahl siehst du, wie viele dir pro Kapitel noch fehlen. Der Video-Button zeigt alle Fundorte."
+   ]
+  },
+  {
+   "id": "n14",
+   "n": 14,
+   "c": "samm",
+   "de": "Das Leben der Anderen",
+   "en": "The lives of others",
+   "d": "Alle 10 Briefe sammeln.",
+   "how": [
+    "Laut PowerPyx gibt es 10 Briefe. Fehlende über die Kapitelauswahl nachholen."
+   ]
+  },
+  {
+   "id": "n15",
+   "n": 15,
+   "c": "samm",
+   "de": "Geheimnisse aufgedeckt (I)",
+   "en": "Secrets revealed I",
+   "d": "Den ersten Enigma-Code lösen.",
+   "how": [
+    "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 1 und 8 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
+    "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 01,02,03,04,05,06,07,08,09 / 08,07,06,05,04,03,02,01,09.",
+    "Schaltet zusätzlich den Spielmodus „999“ frei – den brauchst du für keinen Erfolg."
+   ]
+  },
+  {
+   "id": "n16",
+   "n": 16,
+   "c": "samm",
+   "de": "Geheimnisse aufgedeckt (II)",
+   "en": "Secrets revealed II",
+   "d": "Den zweiten Enigma-Code lösen.",
+   "how": [
+    "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 2 und 7 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
+    "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 02,04,06,08,01,03,05,07,09 / 07,05,03,01,08,06,04,02,09.",
+    "Schaltet zusätzlich den Spielmodus „Walk in the Park“ frei – den brauchst du für keinen Erfolg."
+   ]
+  },
+  {
+   "id": "n17",
+   "n": 17,
+   "c": "samm",
+   "de": "Geheimnisse aufgedeckt (III)",
+   "en": "Secrets revealed III",
+   "d": "Den dritten Enigma-Code lösen.",
+   "how": [
+    "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 3 und 6 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
+    "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 03,06,09,03,06,09,03,06,09 / 06,03,09,06,03,09,06,03,09.",
+    "Schaltet zusätzlich den Spielmodus „Hardcore“ frei – den brauchst du für keinen Erfolg."
+   ]
+  },
+  {
+   "id": "n18",
+   "n": 18,
+   "c": "samm",
+   "de": "Geheimnisse aufgedeckt (IV)",
+   "en": "Secrets revealed IV",
+   "d": "Den vierten Enigma-Code lösen.",
+   "how": [
+    "Dafür brauchst du alle Enigma-Notizen, deren Nummer mit 4 und 5 beginnt (insgesamt gibt es 72 Notizen in den Kapiteln).",
+    "Gelöst wird im Titelmenü unter Extras. Laut PowerPyx lautet die Lösung: 04,08,03,07,02,06,01,05,09 / 05,01,06,02,07,03,08,04,09.",
+    "Schaltet zusätzlich den Spielmodus „Ironman“ frei – den brauchst du für keinen Erfolg."
+   ]
+  },
+  {
+   "id": "n19",
+   "n": 19,
+   "c": "stealth",
+   "de": "Späher (I)",
+   "en": "Scout I",
+   "d": "Heimlichkeitsvorteil 1 freischalten.",
+   "how": [
+    "Einen Kommandanten lautlos ausschalten.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n20",
+   "n": 20,
+   "c": "stealth",
+   "de": "Messerwerfer",
+   "en": "Knife throwing",
+   "d": "Heimlichkeitsvorteil 2 freischalten.",
+   "how": [
+    "5 lautlose Kills (Stealth-Kills) machen.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n21",
+   "n": 21,
+   "c": "stealth",
+   "de": "Messerscheide +",
+   "en": "Knife sheath +",
+   "d": "Heimlichkeitsvorteil 3 freischalten.",
+   "how": [
+    "5 lautlose Kills mit Wurfmessern. Vorher brauchst du „Messerwerfer“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n22",
+   "n": 22,
+   "c": "stealth",
+   "de": "Messerscheide ++",
+   "en": "Knife sheath ++",
+   "d": "Heimlichkeitsvorteil 4 freischalten.",
+   "how": [
+    "20 lautlose Kills mit Wurfmessern. Vorher brauchst du „Messerscheide +“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n23",
+   "n": 23,
+   "c": "stealth",
+   "de": "Leiser Schuss",
+   "en": "Silent shot",
+   "d": "Heimlichkeitsvorteil 5 freischalten.",
+   "how": [
+    "5 lautlose Kills mit der schallgedämpften Pistole.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n24",
+   "n": 24,
+   "c": "stealth",
+   "de": "Vampir",
+   "en": "Vampire",
+   "d": "Heimlichkeitsvorteil 6 freischalten.",
+   "how": [
+    "5 lautlose Takedowns, während deine Gesundheit überladen ist (über 100). Vorher brauchst du „Leiser Schuss“.",
+    "Gesundheit überlädst du mit Medipacks, wenn sie schon voll ist.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n25",
+   "n": 25,
+   "c": "stealth",
+   "de": "Späher (II)",
+   "en": "Scout II",
+   "d": "Heimlichkeitsvorteil 7 freischalten.",
+   "how": [
+    "5 Kommandanten lautlos ausschalten.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n26",
+   "n": 26,
+   "c": "stealth",
+   "de": "Attentäter",
+   "en": "Assassin",
+   "d": "Heimlichkeitsvorteil 8 freischalten.",
+   "how": [
+    "Laut Wolfenstein-Wiki: 50 lautlose Kills an Soldaten und 5 lautlose Kills an Kampfhunden.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n27",
+   "n": 27,
+   "c": "taktik",
+   "de": "Todsicher",
+   "en": "Deadeye",
+   "d": "Taktikvorteil 1 freischalten.",
+   "how": [
+    "Je 3 Kopfschuss-Kills mit Sturmgewehr und Pistole, während du über Kimme und Korn zielst.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n28",
+   "n": 28,
+   "c": "taktik",
+   "de": "Schnelles Ziehen",
+   "en": "Quick draw",
+   "d": "Taktikvorteil 2 freischalten.",
+   "how": [
+    "40 Kopfschuss-Kills.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n29",
+   "n": 29,
+   "c": "taktik",
+   "de": "Schnelle Regeneration",
+   "en": "Quick regeneration",
+   "d": "Taktikvorteil 3 freischalten.",
+   "how": [
+    "Gesundheit auf 200 überladen.",
+    "Mit voller Gesundheit weitere Medipacks aufheben.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n30",
+   "n": 30,
+   "c": "taktik",
+   "de": "Pistolenmagazin +",
+   "en": "Gun magazine +",
+   "d": "Taktikvorteil 4 freischalten.",
+   "how": [
+    "15 Pistolen-Kills aus der Deckung.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n31",
+   "n": 31,
+   "c": "taktik",
+   "de": "Schrotflintenmagazin +",
+   "en": "Shotgun magazine +",
+   "d": "Taktikvorteil 5 freischalten.",
+   "how": [
+    "10 Abpraller-Kills mit dem Schrapnell-Modus der Schrotflinte. Vorher brauchst du „Pistolenmagazin +“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n32",
+   "n": 32,
+   "c": "taktik",
+   "de": "SG-Magazin +",
+   "en": "AR magazine +",
+   "d": "Taktikvorteil 6 freischalten.",
+   "how": [
+    "80 Sturmgewehr-Kills aus der Deckung.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n33",
+   "n": 33,
+   "c": "taktik",
+   "de": "Scharfschützenmagazin +",
+   "en": "Marksman magazine +",
+   "d": "Taktikvorteil 7 freischalten.",
+   "how": [
+    "3 Kills nacheinander mit dem Marksman-Gewehr, ohne das Zielfernrohr zu verlassen. Vorher brauchst du „SG-Magazin +“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n34",
+   "n": 34,
+   "c": "taktik",
+   "de": "Schnelles Nachladen",
+   "en": "Quick reload",
+   "d": "Taktikvorteil 8 freischalten.",
+   "how": [
+    "100 Sturmgewehr-, 50 Pistolen- und 25 Marksman-Kills.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n35",
+   "n": 35,
+   "c": "angriff",
+   "de": "Doppeltes Nachladen",
+   "en": "Double reload",
+   "d": "Angriffsvorteil 1 freischalten.",
+   "how": [
+    "10 Kills mit zwei Waffen gleichzeitig (Akimbo).",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n36",
+   "n": 36,
+   "c": "angriff",
+   "de": "Ausdauer (I)",
+   "en": "Endurance I",
+   "d": "Angriffsvorteil 2 freischalten.",
+   "how": [
+    "3 Kills während du rutschst (aus dem Sprint ducken).",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n37",
+   "n": 37,
+   "c": "angriff",
+   "de": "Beutejäger",
+   "en": "Scavenger",
+   "d": "Angriffsvorteil 3 freischalten.",
+   "how": [
+    "3 Kills nacheinander mit zwei Sturmgewehren, ohne den Abzug loszulassen. Vorher brauchst du „Ausdauer (I)“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n38",
+   "n": 38,
+   "c": "angriff",
+   "de": "Nachlader",
+   "en": "Bullet feeder",
+   "d": "Angriffsvorteil 4 freischalten.",
+   "how": [
+    "20 Kills an einem fest montierten Geschütz.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n39",
+   "n": 39,
+   "c": "angriff",
+   "de": "Ausdauer (II)",
+   "en": "Endurance II",
+   "d": "Angriffsvorteil 5 freischalten.",
+   "how": [
+    "5 Kills innerhalb von 10 Sekunden mit einem abmontierten schweren MG. Vorher brauchst du „Nachlader“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n40",
+   "n": 40,
+   "c": "angriff",
+   "de": "Automatische Panzerung",
+   "en": "Autopanzer",
+   "d": "Angriffsvorteil 6 freischalten.",
+   "how": [
+    "Ein voll geladenes Laserkraftwerk leer schießen, ohne einmal danebenzutreffen.",
+    "Am besten auf einen großen, langsamen Gegner oder Roboter aus der Nähe.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n41",
+   "n": 41,
+   "c": "angriff",
+   "de": "L.K.W.-Batterie +",
+   "en": "LKW battery +",
+   "d": "Angriffsvorteil 7 freischalten.",
+   "how": [
+    "5 Abpraller-Kills mit dem aufgerüsteten Laserkraftwerk. Vorher brauchst du „Automatische Panzerung“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n42",
+   "n": 42,
+   "c": "angriff",
+   "de": "Akimbo-Profi",
+   "en": "Dual-wield expert",
+   "d": "Angriffsvorteil 8 freischalten.",
+   "how": [
+    "100 Akimbo-Kills und 25 Kills mit dem Laserkraftwerk.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n43",
+   "n": 43,
+   "c": "zerst",
+   "de": "Zurückwerfen",
+   "en": "Throwback",
+   "d": "Zerstörungsvorteil 1 freischalten.",
+   "how": [
+    "2 Gegner mit einer einzigen Granate töten.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n44",
+   "n": 44,
+   "c": "zerst",
+   "de": "Granatentasche +",
+   "en": "Grenade pouch +",
+   "d": "Zerstörungsvorteil 2 freischalten.",
+   "how": [
+    "10 Granaten-Kills.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n45",
+   "n": 45,
+   "c": "zerst",
+   "de": "Granatentasche ++",
+   "en": "Grenade pouch ++",
+   "d": "Zerstörungsvorteil 3 freischalten.",
+   "how": [
+    "Einen Kommandanten mit einer Granate töten. Vorher brauchst du „Granatentasche +“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n46",
+   "n": 46,
+   "c": "zerst",
+   "de": "Volltreffer",
+   "en": "Bullseye",
+   "d": "Zerstörungsvorteil 4 freischalten.",
+   "how": [
+    "5 mechanische Gegner mit Granaten zerstören. Vorher brauchst du „Granatentasche ++“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n47",
+   "n": 47,
+   "c": "zerst",
+   "de": "Raketenmagazin +",
+   "en": "Rocket magazine +",
+   "d": "Zerstörungsvorteil 5 freischalten.",
+   "how": [
+    "5 Kills mit zwei Unterlauf-Raketenwerfern (Akimbo) innerhalb von 10 Sekunden. Vorher brauchst du „Volltreffer“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n48",
+   "n": 48,
+   "c": "zerst",
+   "de": "Verdampfen",
+   "en": "Vaporize",
+   "d": "Zerstörungsvorteil 6 freischalten.",
+   "how": [
+    "5 Explosions-Kills, indem du Gegner anschießt, sodass sie ihre Granate fallen lassen.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n49",
+   "n": 49,
+   "c": "zerst",
+   "de": "Wächter",
+   "en": "Sentinel",
+   "d": "Zerstörungsvorteil 7 freischalten.",
+   "how": [
+    "5 Gegner mit zurückgeworfenen Granaten töten. Vorher brauchst du „Verdampfen“.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  },
+  {
+   "id": "n50",
+   "n": 50,
+   "c": "zerst",
+   "de": "Gestählt",
+   "en": "Hardened",
+   "d": "Zerstörungsvorteil 8 freischalten.",
+   "how": [
+    "50 Kills mit Granaten oder dem Unterlauf-Raketenwerfer.",
+    "Die genaue Bedingung und deinen Fortschritt zeigt das Spiel im Pausenmenü unter „Vorteile“."
+   ]
+  }
+ ]
+}
