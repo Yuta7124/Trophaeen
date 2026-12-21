@@ -1,0 +1,55 @@
+# Trophaeen Steam-Helfer: meldet der Trophaeen-Seite, welche Steam-Spiele auf diesem PC installiert sind.
+# Lauscht nur auf 127.0.0.1 (nicht im Netzwerk erreichbar) und gibt nur Steam-App-Nummern heraus.
+# Entfernen: Verknuepfung "Trophaeen Steam-Helfer" im Autostart-Ordner (shell:startup) und den Ordner %APPDATA%\Trophaeen loeschen.
+$Port = 47123
+$Seite = 'https://yuta7124.github.io'
+
+if (-not $PSCommandPath) {
+  # Per "irm ... | iex" gestartet: einrichten und sofort starten.
+  [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+  $dir = Join-Path $env:APPDATA 'Trophaeen'
+  New-Item -ItemType Directory -Force $dir | Out-Null
+  $f = Join-Path $dir 'steam-helfer.ps1'
+  Invoke-WebRequest "$Seite/Trophaeen/steam-helfer.txt" -OutFile $f -UseBasicParsing
+  $a = "-NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$f`""
+  $lnk = (New-Object -ComObject WScript.Shell).CreateShortcut((Join-Path ([Environment]::GetFolderPath('Startup')) 'Trophaeen Steam-Helfer.lnk'))
+  $lnk.TargetPath = 'powershell.exe'; $lnk.Arguments = $a; $lnk.WindowStyle = 7; $lnk.Save()
+  Start-Process powershell.exe -ArgumentList $a -WindowStyle Hidden
+  Write-Host 'Fertig: Der Steam-Helfer laeuft jetzt und startet ab sofort mit Windows.' -ForegroundColor Green
+  Start-Sleep 4
+  return
+}
+
+function Get-Installiert {
+  $steam = (Get-ItemProperty 'HKCU:\Software\Valve\Steam' -ErrorAction SilentlyContinue).SteamPath
+  if (-not $steam) { return '{"steam":false,"apps":[]}' }
+  $libs = @($steam)
+  $vdf = Join-Path $steam 'steamapps\libraryfolders.vdf'
+  if (Test-Path $vdf) {
+    foreach ($m in [regex]::Matches((Get-Content $vdf -Raw), '"path"\s+"([^"]+)"')) { $libs += ($m.Groups[1].Value -replace '\\\\', '\') }
+  }
+  $apps = foreach ($lib in $libs) {
+    Get-ChildItem (Join-Path $lib 'steamapps') -Filter 'appmanifest_*.acf' -ErrorAction SilentlyContinue | ForEach-Object {
+      # StateFlags Bit 4 = vollstaendig installiert (6 = installiert, Update steht aus)
+      if ((Get-Content $_.FullName -Raw) -match '"StateFlags"\s+"(\d+)"' -and ([int]$Matches[1] -band 4)) { [int]($_.BaseName -replace 'appmanifest_', '') }
+    }
+  }
+  '{"steam":true,"apps":[' + ((@($apps) | Sort-Object -Unique) -join ',') + ']}'
+}
+
+try { $l = [Net.Sockets.TcpListener]::new([Net.IPAddress]::Loopback, $Port); $l.Start() } catch { exit }  # laeuft schon
+while ($true) {
+  $c = $l.AcceptTcpClient()
+  try {
+    $s = $c.GetStream(); $s.ReadTimeout = 3000
+    $r = New-Object IO.StreamReader($s)
+    $first = $r.ReadLine()
+    while (($h = $r.ReadLine()) -ne $null -and $h -ne '') {}
+    $body = if ($first -match '^GET /installiert') { Get-Installiert } else { '' }
+    $code = if ($first -match '^(GET|OPTIONS) ') { '200 OK' } else { '404 Not Found' }
+    $b = [Text.Encoding]::UTF8.GetBytes($body)
+    $head = "HTTP/1.1 $code`r`nContent-Type: application/json`r`nAccess-Control-Allow-Origin: $Seite`r`nAccess-Control-Allow-Private-Network: true`r`nCache-Control: no-store`r`nContent-Length: $($b.Length)`r`nConnection: close`r`n`r`n"
+    $hb = [Text.Encoding]::ASCII.GetBytes($head)
+    $s.Write($hb, 0, $hb.Length); $s.Write($b, 0, $b.Length); $s.Flush()
+  } catch {} finally { $c.Close() }
+}

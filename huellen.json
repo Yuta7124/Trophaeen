@@ -55,7 +55,7 @@
    "s": 93,
    "u": "https://www.gamestar.de/artikel/elden-ring-test,3378168.html"
   },
-  "launch": "steam://rungameid/1245620"
+  "app": 1245620
  },
  {
   "match": [
@@ -86,7 +86,7 @@
    "s": 88,
    "u": "https://www.gamestar.de/spiele/death-stranding-2-on-the-beach,15795.html"
   },
-  "launch": "steam://rungameid/3280350"
+  "app": 3280350
  },
  {
   "match": [
@@ -116,7 +116,7 @@
    "s": 86,
    "u": "https://www.gamestar.de/spiele/wolfenstein-the-new-order,tests,2885.html"
   },
-  "launch": "steam://rungameid/201810"
+  "app": 201810
  },
  {
   "match": [
@@ -146,7 +146,7 @@
    "s": 85,
    "u": "https://www.gamestar.de/artikel/wolfenstein-the-old-blood-altes-blut-frisch-vergossen,3085694.html"
   },
-  "launch": "steam://rungameid/350080"
+  "app": 350080
  },
  {
   "match": [
@@ -177,7 +177,7 @@
    "s": 89,
    "u": "https://www.gamestar.de/artikel/wolfenstein-2-the-new-colossus-brutal-gut,3321502.html"
   },
-  "launch": "steam://rungameid/612880"
+  "app": 612880
  },
  {
   "match": [
@@ -207,7 +207,7 @@
    "s": 83,
    "u": "https://www.gamestar.de/spiele/death-stranding,998.html"
   },
-  "launch": "steam://rungameid/1850570"
+  "app": 1850570
  },
  {
   "match": [
@@ -235,7 +235,7 @@
    "s": 85,
    "u": "https://www.gamestar.de/artikel/fortnite-der-neue-battle-royale-koenig,3329852.html"
   },
-  "launch": "com.epicgames.launcher://apps/Fortnite?action=launch&silent=true"
+  "kein": "Nicht auf Steam – Fortnite läuft über den Epic Games Launcher"
  },
  {
   "match": [
@@ -256,6 +256,6 @@
   ],
   "mc": null,
   "gs": null,
-  "launch": "steam://rungameid/5335510"
+  "app": 5335510
  }
 ]

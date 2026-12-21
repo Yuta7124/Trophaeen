@@ -348,7 +348,11 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 #artv{background:none;width:fit-content;height:fit-content;max-width:94vw;max-height:94vh;margin:auto;border-radius:10px;overflow:hidden;cursor:zoom-out}#artv img{display:block;max-width:94vw;max-height:90vh}
 .vdesc{display:flex;flex-direction:column;gap:6px}.vdesc h3{margin:0;font-size:17px;font-weight:800}.vdesc p{margin:0;line-height:1.55}
 .bk .bkt{position:absolute;left:0;right:0;bottom:0;padding:22% 10% 9%;background:linear-gradient(transparent,rgb(0 0 0/.78));color:#fff;font:900 15px/1.1 Archivo,sans-serif;text-shadow:0 1px 3px rgb(0 0 0/.6)}
-.disc{position:relative;width:88%;aspect-ratio:1;padding:0;border:0;border-radius:50%;overflow:hidden;cursor:pointer;background:#c9ccd2;box-shadow:0 2px 8px rgb(0 0 0/.7);-webkit-mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%);mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%)}
+.dw{width:88%;display:grid;transition:filter .4s}.dw.on{filter:drop-shadow(0 0 10px rgb(255 170 40/.85))}
+.dw.off .disc img,.dw.off .dph{filter:grayscale(1) brightness(.38)}.dw.off .disc::after{opacity:.35}
+.dwhy{position:absolute;left:5%;right:5%;bottom:2.5%;margin:0;display:flex;flex-direction:column;align-items:center;gap:5px;text-align:center;color:#e3e5ea;font:700 13px/1.25 Archivo,sans-serif;text-shadow:0 1px 2px #000}.dwhy:empty{display:none}
+.dwhy button{padding:5px 10px;border:1.5px solid #e3e5ea;border-radius:14px;background:none;color:inherit;font:inherit;font-size:12px;cursor:pointer}
+.disc{position:relative;width:100%;aspect-ratio:1;padding:0;border:0;border-radius:50%;overflow:hidden;cursor:pointer;background:#c9ccd2;box-shadow:0 2px 8px rgb(0 0 0/.7);-webkit-mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%);mask:radial-gradient(circle,transparent 0 7.6%,#000 8.2%)}
 .disc img,.dph{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .dph{display:grid;place-items:center;padding:22%;text-align:center;background:linear-gradient(150deg,#e5186b,#ff8a00);color:#fff;font:900 16px/1.05 Archivo,sans-serif}
 .disc::before{content:"";position:absolute;inset:0;z-index:1;border-radius:50%;background:radial-gradient(circle,transparent 0 8.2%,rgb(214 218 226/.96) 8.7% 15%,rgb(255 255 255/.55) 15.4%,transparent 16% 96.5%,rgb(255 255 255/.4) 97.5%)}
@@ -561,12 +565,12 @@ function showView(g,flying){
   const test=s==null?'':`<div class="vtest"><div class="vscore"><b class="${tier(s)}">${fmt1(s)}</b><span>von 10</span></div>${CATS.filter(([k])=>g.rev[k]).map(([k,l])=>`<div class="vrow"><span>${l}</span><span class="b"><i style="width:${g.rev[k]*10}%"></i></span><b>${g.rev[k]}</b></div>`).join('')}</div>`;
   const tro=p?`<div class="vtro"><div class="h">${cup('var(--orng)')}Trophäen<b>${p.d} / ${p.t}</b></div><div class="bar"><i style="width:${p.t?p.d/p.t*100:0}%"></i></div><button class="btn" data-tro="${tl}">Trophäenliste öffnen</button></div>`:'';
   const art=g.img?`<img src="${esc(g.img)}" alt="">`:'';
-  el('vwc').innerHTML=`<div class="vcase"><div class="case"><div class="tray"><button class="disc" aria-label="Disc antippen: Details anzeigen">${art||`<span class="dph">${esc(g.name)}</span>`}</button></div>`
+  el('vwc').innerHTML=`<div class="vcase"><div class="case"><div class="tray"><span class="dw off"><button class="disc" aria-label="Disc antippen: Details anzeigen">${art||`<span class="dph">${esc(g.name)}</span>`}</button></span><p class="dwhy" id="dwhy"></p></div>`
     +`<div class="door" role="button" tabindex="0" aria-label="Hülle auf- oder zuklappen"><div class="door-front">${boxHtml(g)}</div><div class="door-back"><div class="bk"></div></div></div>`
     +`<div class="cback bks">${backInner(g,META[mkey(g)])}</div></div></div>`
     +`<div class="vbar"><p class="vhint" id="vhint"></p><button class="btn" data-back>Zurückstellen</button><button class="btn" data-flip>Rückseite</button>${p?`<button class="btn pri" data-tro="${tl}">Trophäen</button>`:''}</div>`
     +`<div class="vinfo"><h2 id="vt">${esc(g.name)}</h2><p class="vmeta">${meta}</p>${tro}${test}${g.fazit?`<p class="vfz">„${esc(g.fazit)}“</p>`:''}${v?priceHtml(g,v):''}<div class="vdesc" hidden><h3>Über das Spiel</h3><p></p></div><div class="vacts"><button class="btn pri" data-edit="${esc(g.id)}">Bearbeiten</button></div></div>`;
-  el('vwc').dataset.gid=g.id;paintBk(g,META[mkey(g)]);setSt('closed');vw.showModal();fitBack(el('vwc').querySelector('.cback'));
+  el('vwc').dataset.gid=g.id;paintBk(g,META[mkey(g)]);paintDisc();if(PC.matches&&g.plat==='Steam')instLoad();setSt('closed');vw.showModal();fitBack(el('vwc').querySelector('.cback'));
   gameMeta(g).then(m=>applyMeta(g,m));
 }
 // Drei Schritte: zu (Cover) → aufgeklappt (Disc) → Details.
@@ -576,14 +580,14 @@ function setSt(st){
   // Rückseite: Hülle umdrehen und größer zeigen, damit die Beschreibung lesbar ist.
   if(st==='back'){const bs=Math.max(1,Math.min(1.6,(v.clientWidth-16)/c.offsetWidth));c.style.setProperty('--bs',bs.toFixed(3));vc.style.margin=`${Math.round(c.offsetHeight*(bs-1)/2)+6}px 0`}else vc.style.margin='';
   if((v.dataset.st==='closed')!==(st==='closed')&&st!=='back'&&v.dataset.st!=='back')klack(st==='closed');
-  v.dataset.st=st;el('vhint').textContent=st==='closed'?'Tippe auf die Hülle, um sie aufzuklappen.':st==='open'?(launchUrl()?'Tippe auf die Disc – das Spiel startet am PC.':'Tippe auf die Disc.'):'';
+  v.dataset.st=st;el('vhint').textContent=st==='closed'?'Tippe auf die Hülle, um sie aufzuklappen.':st==='open'?hintOpen():'';
   v.querySelector('[data-flip]').textContent=st==='back'?'Vorderseite':'Rückseite';
   if(st==='info')setTimeout(()=>v.querySelector('.vinfo').scrollIntoView({behavior:'smooth',block:'nearest'}),450);
 }
 // Rückseite: Für Spiele in huellen.json (von Claude zusammengestellt) Text, Artwork und drei Bilder von dort.
 // Sonst automatisch: Text aus der deutschen Wikipedia, Bilder vom Steam-CDN über die Steam-ID aus Wikidata (P1733).
 // Automatische Ergebnisse bleiben 30 Tage im Browser, damit nicht bei jedem Öffnen neu gesucht wird.
-const META={},mkey=g=>'huelle2:'+g.name.toLowerCase(),HUE=fetch('huellen.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
+const META={},mkey=g=>'huelle3:'+g.name.toLowerCase(),HUE=fetch('huellen.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[]);
 let HUES=null;HUE.then(h=>{HUES=h;render()});
 const hueFor=g=>HUES?.find(e=>e.match.some(a=>nrm(g.name).includes(' '+a+' ')));
 const steam=(a,f)=>`https://cdn.cloudflare.steamstatic.com/steam/apps/${a}/${f}`,steam2=(a,f)=>`https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/${a}/${f}`;
@@ -605,7 +609,7 @@ async function gameMeta(g){
   const m={t:Date.now(),text:String(pg?.extract||'').trim()};
   const q=pg?.pageprops?.wikibase_item;
   if(q){const w=await get(`https://www.wikidata.org/w/api.php?action=wbgetclaims&entity=${encodeURIComponent(q)}&property=P1733&format=json&origin=*`);const a=w?.claims?.P1733?.[0]?.mainsnak?.datavalue?.value;
-    if(/^\d+$/.test(a||''))m.hero=await firstOk([steam(a,'library_hero.jpg'),steam2(a,'library_hero.jpg')])}
+    if(/^\d+$/.test(a||''))m.app=+a,m.hero=await firstOk([steam(a,'library_hero.jpg'),steam2(a,'library_hero.jpg')])}
   try{localStorage.setItem(k,JSON.stringify(m))}catch{}
   return META[k]=m;
 }
@@ -629,7 +633,7 @@ function paintBk(g,m){
   const bk=el('vwc').querySelector('.bk'),src=m?.match&&m.art!==g.img?m.art:null;
   bk.className='bk'+(src?' art':'')+(src&&m.artlb?' lb':'');
   bk.innerHTML=(src?`<img src="${esc(src)}" alt="" style="object-position:${esc(m.artpos||'50%')} 50%">`:'')+`<b class="bkt">${esc(g.name)}</b>`+rateHtml(m,!!src);
-  bk.querySelector('img')?.addEventListener('error',()=>{bk.querySelector('img').remove();bk.className='bk'});
+  const im=bk.querySelector('img');im?.addEventListener('error',()=>{if(im.isConnected){im.remove();bk.className='bk'}});
 }
 // Wertungen aus huellen.json; Metacritic-Farben wie auf der Seite (ab 75 grün, ab 50 gelb, darunter rot).
 function rateHtml(m,art){
@@ -641,7 +645,7 @@ function rateHtml(m,art){
 }
 function applyMeta(g,m){
   const v=el('vwc');if(!vw.open||v.dataset.gid!==g.id)return;
-  paintBk(g,m);
+  paintBk(g,m);paintDisc();
   document.querySelectorAll('#vwc .cback,#fly .cf.back').forEach(r=>{r.innerHTML=backInner(g,m);document.fonts.ready.then(()=>fitBack(r))});
   const d=v.querySelector('.vdesc');if(m?.text){d.hidden=false;d.querySelector('p').textContent=m.text}
 }
@@ -825,6 +829,7 @@ document.addEventListener('click',e=>{
   const tr=e.target.closest('[data-tro]');if(tr){if(vw.open)vw.close();location.hash=tr.dataset.tro;return}
   const ci=e.target.closest('[data-ci]');if(ci)return csPick(+ci.dataset.ci);
   const re=e.target.closest('[data-redit],[data-rnew]');if(re)return openShelf(re.dataset.redit||null);
+  const hb=e.target.closest('[data-helfer]');if(hb){navigator.clipboard.writeText(HCMD).then(()=>{hb.textContent='Kopiert – Windows-Taste + R, einfügen, Enter'},()=>{hb.textContent='Kopieren ging nicht'});return}
   if(e.target.closest('[data-rclose]'))return rd.close();
   if(e.target.closest('[data-flip]')&&!flying)return setSt(el('vwc').dataset.st==='back'?'closed':'back');
   const bk=e.target.closest('.bk');if(bk&&['open','info'].includes(el('vwc').dataset.st)){
@@ -971,7 +976,32 @@ el("ton").addEventListener("click",()=>{ton=!ton;localStorage.setItem("tro-ton",
 
 /* ---- Disc startet das Spiel (nur am PC mit Maus) ---- */
 const PC=matchMedia("(hover:hover) and (pointer:fine)");
-function launchUrl(){const g=games.find(x=>x.id===outId);return PC.matches&&g?.owned&&hueFor(g)?.launch||null}
+function launchUrl(){const g=games.find(x=>x.id===el("vwc").dataset.gid);return g&&!why(g)?"steam://rungameid/"+(hueFor(g)||META[mkey(g)]).app:null}
+const hintOpen=()=>launchUrl()?"Tippe auf die Disc – das Spiel startet am PC.":"Tippe auf die Disc.";
+/* ---- Disc farbig nur, wenn das Spiel über Steam startbar ist ----
+   Der Steam-Helfer (steam-helfer.txt) läuft auf dem PC und meldet über 127.0.0.1, welche Steam-Spiele installiert sind. */
+const HCMD=`powershell -ExecutionPolicy Bypass -c "[Net.ServicePointManager]::SecurityProtocol='Tls12';irm https://yuta7124.github.io/Trophaeen/steam-helfer.txt|iex"`;
+let INST;// undefined = wird gefragt, null = Helfer nicht erreichbar, sonst Liste der installierten App-Nummern
+const instLoad=()=>fetch("http://127.0.0.1:47123/installiert",{cache:"no-store",signal:AbortSignal.timeout(2000)}).then(r=>r.json()).then(j=>j.apps).catch(()=>null).then(a=>{INST=a;paintDisc()});
+// Leerer Text = startbar; sonst der Grund, warum die Disc grau ist.
+function why(g){
+  const h=hueFor(g)||META[mkey(g)];
+  if(h?.kein)return h.kein;
+  if(g.plat!=="Steam")return `Nicht über Steam – ${g.plat}-Spiel`;
+  if(!g.owned)return "Noch nicht gekauft – steht auf deiner Wunschliste";
+  if(h===undefined)return "Wird geprüft …";
+  if(!h?.app)return "Keine Steam-Seite zum Spiel gefunden";
+  if(!PC.matches)return "Starten geht nur am PC";
+  if(INST===undefined)return "Wird geprüft …";
+  if(!INST)return "Steam-Helfer am PC läuft nicht";
+  return INST.includes(+h.app)?"":"Nicht installiert";
+}
+function paintDisc(){
+  const v=el("vwc"),g=games.find(x=>x.id===v?.dataset.gid),w=v?.querySelector(".dw");if(!g||!w)return;
+  const y=why(g);w.className="dw "+(y?"off":"on");
+  el("dwhy").innerHTML=y?esc(y)+(INST===null&&y.startsWith("Steam-Helfer")?'<button type="button" data-helfer>Helfer einrichten</button>':""):"";
+  if(v.dataset.st==="open")el("vhint").textContent=hintOpen();
+}
 
 /* ---- Wann wurde was geholt: auf diesem Gerät abgehakt oder von Steam ---- */
 let WANN={};try{WANN=JSON.parse(localStorage.getItem("tro-wann")||"{}")}catch{}
