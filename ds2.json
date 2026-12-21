@@ -1,0 +1,691 @@
+{
+ "title": "Death Stranding 2 Erfolge",
+ "sub": "Alle 55 Steam-Erfolge bis „Homo liberans“",
+ "yt": [
+  "Death Stranding 2",
+  "trophy guide"
+ ],
+ "tips": [
+  "<b>Nichts verpassbar:</b> Laut PowerPyx und Game8 lässt sich alles nach der Story im freien Spiel (Episode 17) nachholen. Ein paar Spieler berichten, dass einzelne Standardaufträge verschwinden – im Zweifel Aufträge nicht ewig liegen lassen.",
+  "<b>Schwierigkeit für „Erfahrener Bote“:</b> mindestens „Casual“. Im Story-Modus zählen S-Ränge nicht.",
+  "<b>Online spielen:</b> „Vielversprechende Zeichen“ und „Ein erstklassiger Bote“ brauchen das Online-Netzwerk, und online steigen Likes und Ränge viel schneller.",
+  "<b>Zeit:</b> etwa 70–100 Stunden, der Großteil davon für die Verbindungsstufe 5 bei allen 42 Einrichtungen.",
+  "<b>Baumeister:</b> Beim Bauen keine Spielstände neu laden, sonst kann der Erfolg hängen bleiben.",
+  "<b>Namen:</b> Einrichtungen und NPCs stehen teils auf Englisch dabei, damit du sie in Guides und Videos leichter findest."
+ ],
+ "cats": [
+  [
+   "alle",
+   "Alle Erfolge"
+  ],
+  [
+   "story",
+   "Story"
+  ],
+  [
+   "bote",
+   "Boten-Alltag"
+  ],
+  [
+   "bau",
+   "Bauen und Verbinden"
+  ],
+  [
+   "welt",
+   "Welt und Extras"
+  ],
+  [
+   "neben",
+   "Nebengeschichten"
+  ]
+ ],
+ "trophies": [
+  {
+   "id": "d1",
+   "n": 1,
+   "c": "alle",
+   "de": "Homo liberans: Der Retter der Menschheit",
+   "en": "Homo Liberans: The Savior of Humanity",
+   "d": "Alle anderen Erfolge freischalten.",
+   "how": [
+    "Rechne mit 70–100 Stunden, je nachdem, wie zügig du die Einrichtungen hochlevelst. Schwierigkeit laut PowerPyx 3 von 10.",
+    "Nach der Story geht es als Episode 17 im freien Spiel weiter – alles lässt sich dort nachholen, es gibt kein Neues Spiel+."
+   ],
+   "x": [
+    "Zwei Erfolge brauchen das Online-Netzwerk: „Vielversprechende Zeichen“ und „Ein erstklassiger Bote“."
+   ]
+  },
+  {
+   "id": "d2",
+   "n": 2,
+   "c": "story",
+   "de": "Lou? Hörst du mich? Siehst du mich?",
+   "en": "Lou? Can you hear me? Can you see me?",
+   "d": "Episode 1 (Sam) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 7 abschließen und zurück zu Sams Unterkunft."
+  },
+  {
+   "id": "d3",
+   "n": 3,
+   "c": "story",
+   "de": "Zeit, eine neue Reise zu beginnen",
+   "en": "Time to Start a New Journey",
+   "d": "Episode 2 (Lou) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Kommt mit der Zwischensequenz nach Episode 1."
+  },
+  {
+   "id": "d4",
+   "n": 4,
+   "c": "story",
+   "de": "Hilf uns, Australien anzuschließen",
+   "en": "Help us Bring Australia into the Network",
+   "d": "Episode 3 (Drawbridge) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 14 in Rainbow Valley abschließen."
+  },
+  {
+   "id": "d5",
+   "n": 5,
+   "c": "story",
+   "de": "Die Hoffnung deines Regens",
+   "en": "We'll Show the World the Hope in Your Rain",
+   "d": "Episode 4 (Raindrops) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 16 am Northern Environmental Observatory abschließen."
+  },
+  {
+   "id": "d6",
+   "n": 6,
+   "c": "story",
+   "de": "Sagte er 'Nirwana'?",
+   "en": "Did He Say Nirvana?",
+   "d": "Episode 5 (Conflagration) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 17 abschließen und den Ergebnisbildschirm wegklicken."
+  },
+  {
+   "id": "d7",
+   "n": 7,
+   "c": "story",
+   "de": "Unsere kleine Familie",
+   "en": "To Our Little Family",
+   "d": "Episode 6 (Chrysalis) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 23 in Heartmans Labor abschließen."
+  },
+  {
+   "id": "d8",
+   "n": 8,
+   "c": "story",
+   "de": "Der gute Sam – tappt im Dunkeln",
+   "en": "Sam the Man—In the Dark About Everything",
+   "d": "Episode 7 (Pod) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 30 in East Fort Knot (F4) abschließen."
+  },
+  {
+   "id": "d9",
+   "n": 9,
+   "c": "story",
+   "de": "Sein Name ist Neil. Neil Vana",
+   "en": "His Name is Neil. Neil Vana",
+   "d": "Episode 8 (Deluge) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Nach Main Order 37 bei The Adventurer zurück zur Magellan."
+  },
+  {
+   "id": "d10",
+   "n": 10,
+   "c": "story",
+   "de": "Ich bin hart im Nehmen!",
+   "en": "I Don't Break That Easily",
+   "d": "Episode 9 (Puppets) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 43 am Southern Environmental Observatory abschließen."
+  },
+  {
+   "id": "d11",
+   "n": 11,
+   "c": "story",
+   "de": "Du wirst niemals allein sein",
+   "en": "You Will Never, Ever Be Alone",
+   "d": "Episode 10 (Isolation) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 44 im F7 North Distribution Center abschließen."
+  },
+  {
+   "id": "d12",
+   "n": 12,
+   "c": "story",
+   "de": "Beschütze Lou ...",
+   "en": "Keep Lou Safe...",
+   "d": "Episode 11 (Quake) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 45 abschließen."
+  },
+  {
+   "id": "d13",
+   "n": 13,
+   "c": "story",
+   "de": "Die Stärke finden, weiterzumachen",
+   "en": "To Help You Find the Strength to Carry On",
+   "d": "Episode 12 (Fragile) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 46 in F8 Terminal Fort Knot abschließen."
+  },
+  {
+   "id": "d14",
+   "n": 14,
+   "c": "story",
+   "de": "Unser Fleisch und unsere Freiheit aufgeben",
+   "en": "To Forsake Our Flesh and Our Freedom",
+   "d": "Episode 13 (Die Hard) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Kommt mit den Zwischensequenzen nach Main Order 46."
+  },
+  {
+   "id": "d15",
+   "n": 15,
+   "c": "story",
+   "de": "Wir brauchen Tomorrow zurück",
+   "en": "We Have to Get Tomorrow Back",
+   "d": "Episode 14 (Last Stranding) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Nach Main Order 47 zurück zur Magellan und zu Sams Unterkunft."
+  },
+  {
+   "id": "d16",
+   "n": 16,
+   "c": "story",
+   "de": "Ich werde immer bei dir sein",
+   "en": "I'll Always Be With You",
+   "d": "Episode 15 (On the Beach) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Den Bosskampf „On the Beach“ gewinnen."
+  },
+  {
+   "id": "d17",
+   "n": 17,
+   "c": "story",
+   "de": "Der Tod trennt uns nicht",
+   "en": "Death Can't Tear Us Apart",
+   "d": "Episode 16 (Tomorrow) abschließen.",
+   "how": [
+    "Story-Erfolg, kommt automatisch. Nicht verpassbar."
+   ],
+   "w": "Main Order 48 abschließen und die Story beenden."
+  },
+  {
+   "id": "d18",
+   "n": 18,
+   "c": "bote",
+   "de": "Standardbote",
+   "en": "Standard Porter",
+   "d": "Zum ersten Mal einen Standardauftrag abschließen.",
+   "how": [
+    "Kommt ganz am Anfang von selbst."
+   ]
+  },
+  {
+   "id": "d19",
+   "n": 19,
+   "c": "bote",
+   "de": "Erfahrener Bote",
+   "en": "Seasoned Porter",
+   "d": "30 Standardaufträge mit Rang S abschließen (je 10 Lieferung, Bergung und Ausschalten/Zerstören).",
+   "how": [
+    "Schwierigkeit mindestens „Casual“ – im Story-Modus zählt der Rang nicht. Gewertet wird die niedrigste Schwierigkeit, die während des Auftrags eingestellt war.",
+    "Schaden an der Fracht zählt ab Annahme des Auftrags – nimm einen Auftrag erst an, wenn du ihn direkt erledigen kannst.",
+    "Ausschalten und Zerstören zählen zusammen."
+   ],
+   "x": [
+    "Nicht auf „Story“ stellen, während ein Auftrag läuft."
+   ]
+  },
+  {
+   "id": "d20",
+   "n": 20,
+   "c": "bote",
+   "de": "Verbindungshelfer",
+   "en": "Helping People to Connect",
+   "d": "Zum ersten Mal eine Hilfsanfrage abschließen.",
+   "how": [
+    "Irgendeine Hilfsanfrage eines anderen Spielers erledigen – kommt beim normalen Spielen."
+   ]
+  },
+  {
+   "id": "d28",
+   "n": 28,
+   "c": "bote",
+   "de": "Gefällt mir",
+   "en": "It's Like That",
+   "d": "Zum ersten Mal ein Like vergeben.",
+   "how": [
+    "Neben einer Konstruktion eines anderen Spielers die Like-Taste drücken."
+   ]
+  },
+  {
+   "id": "d27",
+   "n": 27,
+   "c": "bote",
+   "de": "Selbstoptimierung",
+   "en": "Self-Improvement",
+   "d": "Zum ersten Mal eine APAS-Verbesserung aktivieren.",
+   "how": [
+    "Im APAS-Menü eine beliebige Verbesserung einschalten."
+   ]
+  },
+  {
+   "id": "d31",
+   "n": 31,
+   "c": "bote",
+   "de": "Meine erste Trainingseinheit",
+   "en": "My First Training Session",
+   "d": "Zum ersten Mal ein VR-Training abschließen.",
+   "how": [
+    "Irgendein VR-Trainingsprogramm abschließen."
+   ]
+  },
+  {
+   "id": "d32",
+   "n": 32,
+   "c": "bote",
+   "de": "Ein erster Blick auf das SNW",
+   "en": "A First Glimpse of the SSS",
+   "d": "Zum ersten Mal einen SNW-Beitrag lesen.",
+   "how": [
+    "Einfach das Menü des Sozialen Netzwerks (SNW/SSS) öffnen."
+   ]
+  },
+  {
+   "id": "d42",
+   "n": 42,
+   "c": "bote",
+   "de": "Boten regieren die Welt",
+   "en": "Porters Make the World Go Round",
+   "d": "Zum ersten Mal mit einem anderen Boten tauschen.",
+   "how": [
+    "Mit einem NPC-Boten unterwegs Gegenstände tauschen."
+   ]
+  },
+  {
+   "id": "d29",
+   "n": 29,
+   "c": "bote",
+   "de": "Ein viel beachtetes Leben",
+   "en": "A Life Well Liked",
+   "d": "2.400 Likes für abgeschlossene Aufträge erhalten.",
+   "how": [
+    "Kommt beim normalen Spielen von selbst."
+   ]
+  },
+  {
+   "id": "d30",
+   "n": 30,
+   "c": "bote",
+   "de": "Ein äußerst beliebter Bote",
+   "en": "A Porter at Peak Popularity",
+   "d": "50.000 Likes für abgeschlossene Aufträge erhalten.",
+   "how": [
+    "Kommt beim normalen Spielen, spätestens beim Hochleveln aller Einrichtungen."
+   ]
+  },
+  {
+   "id": "d53",
+   "n": 53,
+   "c": "bote",
+   "de": "Zwanghafter Frachtträger",
+   "en": "Compulsive Cargo Carrier",
+   "d": "Insgesamt 500 Frachtstücke ausliefern.",
+   "how": [
+    "Kommt beim normalen Spielen von selbst."
+   ]
+  },
+  {
+   "id": "d54",
+   "n": 54,
+   "c": "bote",
+   "de": "Schwerer Heber",
+   "en": "Heavy Lifter",
+   "d": "Insgesamt 2 Tonnen Fracht ausliefern.",
+   "how": [
+    "Kommt beim normalen Spielen von selbst."
+   ]
+  },
+  {
+   "id": "d55",
+   "n": 55,
+   "c": "bote",
+   "de": "Langstrecken-Träger",
+   "en": "Long-Distance Lugger",
+   "d": "Insgesamt 80 km zurücklegen.",
+   "how": [
+    "Gezählt wird die Strecke auf den Ergebnisbildschirmen der Aufträge – kommt von selbst."
+   ]
+  },
+  {
+   "id": "d52",
+   "n": 52,
+   "c": "bote",
+   "de": "Ein erstklassiger Bote",
+   "en": "A Premier Porter",
+   "d": "In allen Kategorien Boten-Rang 40 oder höher erreichen.",
+   "how": [
+    "Braucht das Online-Netzwerk.",
+    "Am langsamsten ist „Bridge Link“: Straßen und Monorail-Strecken mit ausbauen und nützliche Schilder aufstellen."
+   ],
+   "x": [
+    "Offline steigt „Bridge Link“ kaum – online spielen."
+   ]
+  },
+  {
+   "id": "d21",
+   "n": 21,
+   "c": "bau",
+   "de": "Vielversprechende Zeichen",
+   "en": "Promising Signs",
+   "d": "Zum ersten Mal ein Online-Hilfsanfrage-Schild bauen.",
+   "how": [
+    "Online sein und ein Hilfsanfrage-Schild aufstellen."
+   ]
+  },
+  {
+   "id": "d22",
+   "n": 22,
+   "c": "bau",
+   "de": "Meine erste Konstruktion",
+   "en": "My First Structure",
+   "d": "Irgendeine Konstruktion bauen.",
+   "how": [
+    "Kommt in der Story von selbst."
+   ]
+  },
+  {
+   "id": "d23",
+   "n": 23,
+   "c": "bau",
+   "de": "Baumeister",
+   "en": "Master Builder",
+   "d": "Jede Konstruktionsart bauen, inklusive Werkzeuge, Schilde, Fallen und Schilder.",
+   "how": [
+    "Alle 18 Arten bauen. Brücke und Unterkunft (Safe House) selbst fertigstellen.",
+    "Wegweiser, Falle und Schild wirklich in der Welt aufstellen."
+   ],
+   "x": [
+    "Beim Bauen keine Spielstände neu laden – laut PowerPyx kann der Erfolg sonst nicht kommen."
+   ]
+  },
+  {
+   "id": "d24",
+   "n": 24,
+   "c": "bau",
+   "de": "Startpunkt",
+   "en": "Starting Point",
+   "d": "Zum ersten Mal mit dem Q-pid verbinden.",
+   "how": [
+    "Kommt in der Story von selbst."
+   ]
+  },
+  {
+   "id": "d25",
+   "n": 25,
+   "c": "bau",
+   "de": "Immer weiter verbinden",
+   "en": "Keep on Connecting",
+   "d": "Alle Einrichtungen mit dem Q-pid verbinden.",
+   "how": [
+    "Alle 42 Einrichtungen ans Netzwerk anschließen."
+   ]
+  },
+  {
+   "id": "d26",
+   "n": 26,
+   "c": "bau",
+   "de": "Verbindung von Herz und Verstand",
+   "en": "Connecting Hearts and Minds",
+   "d": "Mit allen Einrichtungen die höchste Verbindungsstufe erreichen.",
+   "how": [
+    "Alle 42 Einrichtungen auf Stufe 5 bringen – der größte Zeitfresser.",
+    "Manche Einrichtungen schalten erst auf höheren Stufen weitere Aufträge frei.",
+    "Schnell geht's mit schweren Standardaufträgen, die viele Likes bringen."
+   ]
+  },
+  {
+   "id": "d36",
+   "n": 36,
+   "c": "bau",
+   "de": "Straßenerneuerer",
+   "en": "Road Restorer",
+   "d": "Einen Straßenabschnitt instandsetzen.",
+   "how": [
+    "Material in einen Straßenfertiger (Auto-Paver) geben, bis ein Abschnitt fertig ist."
+   ]
+  },
+  {
+   "id": "d37",
+   "n": 37,
+   "c": "bau",
+   "de": "Graben, graben, graben!",
+   "en": "Dig, Dig, Dig!",
+   "d": "Drei Minen instandsetzen.",
+   "how": [
+    "Drei beliebige Minen wiederherstellen."
+   ]
+  },
+  {
+   "id": "d38",
+   "n": 38,
+   "c": "bau",
+   "de": "Bahnerneuerer",
+   "en": "Rail Restorer",
+   "d": "Eine Monorail-Strecke instandsetzen und komplett wieder in Betrieb nehmen.",
+   "how": [
+    "Eine Strecke (West, Ost oder Mitte) komplett wiederherstellen – inklusive der Mine, an die sie angeschlossen ist."
+   ]
+  },
+  {
+   "id": "d39",
+   "n": 39,
+   "c": "bau",
+   "de": "Rettungskraft",
+   "en": "Emergency Worker",
+   "d": "Zum ersten Mal Notfallhilfe leisten.",
+   "how": [
+    "Eine beschädigte Konstruktion mit einer Notfall-Reparaturanfrage (gelbes Hammer-Symbol) reparieren."
+   ]
+  },
+  {
+   "id": "d33",
+   "n": 33,
+   "c": "welt",
+   "de": "Persönlicher Touch",
+   "en": "Making It Your Own",
+   "d": "Das Privatzimmer mit einem Foto aus dem Fotomodus schmücken.",
+   "how": [
+    "Im Privatzimmer einen Fotomodus-Screenshot als Wandbild setzen."
+   ]
+  },
+  {
+   "id": "d43",
+   "n": 43,
+   "c": "welt",
+   "de": "Eine Privatvorstellung!",
+   "en": "A Private Show!",
+   "d": "Eine Live-Vorstellung im Privatzimmer ansehen.",
+   "how": [
+    "Im Zimmer auf der Magellan das Lied „Horizon Dreamer“ abspielen und dann Dollmans Einladung zur Vorstellung annehmen."
+   ]
+  },
+  {
+   "id": "d34",
+   "n": 34,
+   "c": "welt",
+   "de": "Kreaturentröster",
+   "en": "Creature Comforter",
+   "d": "Zum ersten Mal ein wildes Tier im Tierheim abliefern.",
+   "how": [
+    "Ein wildes Tier ins Tierheim (Animal Shelter) bringen – Tiere, die für Aufträge gebraucht werden, zählen nicht."
+   ]
+  },
+  {
+   "id": "d35",
+   "n": 35,
+   "c": "welt",
+   "de": "Retter seltener Exemplare",
+   "en": "Rare Specimen Rescuer",
+   "d": "Zum ersten Mal ein Albino-Tier im Tierheim abliefern.",
+   "how": [
+    "Am einfachsten ist das Albino-Känguru nördlich von The Data Scientist.",
+    "Albino-Tiere tauchen wieder auf – nicht verpassbar."
+   ]
+  },
+  {
+   "id": "d40",
+   "n": 40,
+   "c": "welt",
+   "de": "Sprudelnde Quelle",
+   "en": "Spring into Life",
+   "d": "Zum ersten Mal eine heiße Quelle graben.",
+   "how": [
+    "Den Quellengräber (Hot Spring Digger) bekommst du vom Hydrologen (The Hydrologist) in Heartmans Labor. Damit an einer passenden Stelle graben."
+   ]
+  },
+  {
+   "id": "d41",
+   "n": 41,
+   "c": "welt",
+   "de": "Es steht in den Sternen",
+   "en": "Written in the Stars",
+   "d": "Zum ersten Mal den Nachthimmel studieren.",
+   "how": [
+    "Nachts bei klarem Himmel in eine heiße Quelle setzen und „Sterne ansehen“ wählen.",
+    "Laut PowerPyx klappt es am einfachsten an der Miracle Spring oder Healing Spring."
+   ]
+  },
+  {
+   "id": "d50",
+   "n": 50,
+   "c": "welt",
+   "de": "Bester Freund des GDs",
+   "en": "BT's Best Friend",
+   "d": "Zum ersten Mal einen großen GD einfangen.",
+   "how": [
+    "Eine Bestia schwächen und dann eine EX-Fanggranate in ihr Maul werfen.",
+    "Die Granaten gibt es nach Main Order 33."
+   ]
+  },
+  {
+   "id": "d51",
+   "n": 51,
+   "c": "welt",
+   "de": "Bezwinger der goldenen Chiralkreatur",
+   "en": "Conqueror of the Golden CC",
+   "d": "Die goldene Chiralkreatur besiegen.",
+   "how": [
+    "Laut PowerPyx zu finden nahe der Mine nördlich von F1 oder beim Tierheim. Aus der Distanz beschießen."
+   ]
+  },
+  {
+   "id": "d44",
+   "n": 44,
+   "c": "neben",
+   "de": "DU bist also der Pizzabäcker!",
+   "en": "So YOU'RE the Pizza Chef!",
+   "d": "Die Wahrheit über den Pizzabäcker aufdecken.",
+   "how": [
+    "Passiert in Episode 7 rund um den Pizzabäcker. Die genauen Schritte zeigt der Video-Button – PowerPyx hat dafür auch eine eigene Seite."
+   ]
+  },
+  {
+   "id": "d45",
+   "n": 45,
+   "c": "neben",
+   "de": "Showdown am Teer-See",
+   "en": "Showdown at the Tar Lake",
+   "d": "Den Herrn des Teer-Sees besiegen.",
+   "how": [
+    "Hängt laut PowerPyx mit dem Fischer (The Fisherman) zusammen: Mach seine Aufträge, im Verlauf kommt es zum Kampf gegen den GD am Teer-See."
+   ]
+  },
+  {
+   "id": "d46",
+   "n": 46,
+   "c": "neben",
+   "de": "Die Kopflosen im Sattel entlarvt",
+   "en": "The Headless Riders Unmasked",
+   "d": "Das Rätsel der kopflosen Reiter lösen.",
+   "how": [
+    "Gehört zu den Aufträgen des Geisterjägers (The Ghost Hunter)."
+   ]
+  },
+  {
+   "id": "d47",
+   "n": 47,
+   "c": "neben",
+   "de": "Retter von Terminal Fort Knot",
+   "en": "Savior of Terminal Fort Knot",
+   "d": "Verhindern, dass Terminal Fort Knot ausgelöscht wird.",
+   "how": [
+    "Letzter Nebenauftrag des Geisterjägers (The Ghost Hunter)."
+   ]
+  },
+  {
+   "id": "d48",
+   "n": 48,
+   "c": "neben",
+   "de": "Die Narben der Riesen",
+   "en": "The Scars Left by the Giants",
+   "d": "Den GD-Knotenpunkt im F3-Krater erreichen.",
+   "how": [
+    "Der Krater liegt nördlich von Heartmans Labor. Du kannst früh mit dem Coffin Board hinfahren oder wirst nach Sub Order 121 bei The Adventurer hingeschickt."
+   ]
+  },
+  {
+   "id": "d49",
+   "n": 49,
+   "c": "neben",
+   "de": "Die wahre Geschichte des Geisterjägers",
+   "en": "The Real Story of the Ghost Hunter",
+   "d": "Die Wahrheit über den Geisterjäger aufdecken.",
+   "how": [
+    "Nach der Story den Q-pid „Drawbridge“ aktivieren und dann eine Lieferung zum Geisterjäger (The Ghost Hunter) machen."
+   ],
+   "x": [
+    "Danach den Drawbridge-Q-pid wieder ausschalten, sonst klappen normale Lieferungen nicht richtig."
+   ],
+   "w": "Nach der Story."
+  }
+ ]
+}

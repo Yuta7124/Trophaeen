@@ -394,7 +394,11 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 const $=s=>document.querySelector(s),el=i=>document.getElementById(i);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 // Trophäenlisten: id = Dateiname, match = Namen, unter denen das Spiel in der Bibliothek stehen kann.
-const LISTS=[{id:"gta6",name:"GTA VI (PS5)",match:["gta 6","gta vi","grand theft auto 6","grand theft auto vi"]}];
+const LISTS=[
+  {id:"gta6",name:"GTA VI (PS5)",match:["gta 6","gta vi","grand theft auto 6","grand theft auto vi"]},
+  {id:"elden",name:"Elden Ring (Steam)",match:["elden ring"]},
+  {id:"ds2",name:"Death Stranding 2 (Steam)",match:["death stranding 2","death stranding ii","ds2"]}
+];
 const cup=c=>`<svg class="cup" style="color:${c}" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3h10v5a5 5 0 0 1-4 4.9V17h3v3H8v-3h3v-4.1A5 5 0 0 1 7 8z"/><path fill="none" stroke="currentColor" stroke-width="2" d="M7 5H4v2a3 3 0 0 0 3 3M17 5h3v2a3 3 0 0 1-3 3"/></svg>`;
 let auth=null,fs=null,user=null,mode="lib";
 let TRO={},P={};// Trophäenlisten (JSON) und Fortschritt je Liste: P[liste][trophäe]={d,n}

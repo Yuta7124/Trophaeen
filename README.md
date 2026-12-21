@@ -10,4 +10,5 @@ App mit zwei Bereichen, läuft am PC und am Handy und lässt sich dort als App i
 
 - **Anmeldung:** E-Mail und Passwort, dasselbe Konto wie in der Spiele-App.
 - **Daten:** Firebase-Projekt `alans-turnier-dc34c` (Zugangsdaten in `config.js`): `spiele/{uid}/games`, `spiele/{uid}/regale`, `spiele/{uid}/trophaeen/{liste}_{trophäe}`, nur für das eigene Konto lesbar. Die Regeln stehen im Repo Alans-Turnier in `firestore.rules`.
+- **Listen:** GTA VI (`gta6.json`, PS5-Trophäen), Elden Ring (`elden.json`, Steam-Erfolge), Death Stranding 2 (`ds2.json`, Steam-Erfolge). Neue Listen kommen künftig immer als Steam-Erfolge.
 - **Neue Trophäenliste:** eine JSON-Datei im Aufbau von `gta6.json` anlegen und in `LISTS` in `index.html` eintragen (mit den Namen, unter denen das Spiel in der Bibliothek stehen kann). Ab zwei Listen erscheint oben eine Auswahl.
