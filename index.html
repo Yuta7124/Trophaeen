@@ -43,7 +43,8 @@ label.btn,a.btn{display:inline-grid;place-items:center;text-decoration:none}
 <style>
 header{background:var(--pink);color:#fff;padding:14px 16px 18px;overflow:hidden}
 header .in{max-width:1240px;margin:auto;position:relative}
-.sun{position:absolute;right:-56px;top:-30px;width:210px;height:210px;opacity:.9;pointer-events:none}
+.sun{position:absolute;right:8px;top:6px;width:170px;height:170px;opacity:.9;pointer-events:none}
+@media(max-width:600px){.sun{top:62px;right:0;width:100px;height:100px}}
 header .in>*:not(.sun){position:relative}
 .appnav{display:inline-flex;gap:4px;padding:4px;margin-bottom:14px;border-radius:26px;background:rgb(0 0 0/.18)}
 .appnav button{min-height:44px;padding:0 18px;border:0;border-radius:22px;background:none;color:#fff;font-weight:800;cursor:pointer;white-space:nowrap}
@@ -60,7 +61,7 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .back{min-height:40px;margin:0 0 8px;padding:0 14px 0 10px;border:0;border-radius:20px;background:rgb(0 0 0/.18);color:#fff;font-weight:800;cursor:pointer}
 </style>
 <header><div class="in">
-<svg class="sun" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#ff8a00"/><g fill="#e5186b"><rect y="110" width="200" height="5"/><rect y="126" width="200" height="7"/><rect y="144" width="200" height="9"/><rect y="164" width="200" height="11"/><rect y="186" width="200" height="14"/></g></svg>
+<svg class="sun" viewBox="0 0 200 200" aria-hidden="true"><g fill="#ff8a00"><path d="M54 14H146V62A46 46 0 0 1 54 62Z"/><path d="M57 30H30V50A32 32 0 0 0 66 84M143 30H170V50A32 32 0 0 1 134 84" fill="none" stroke="#ff8a00" stroke-width="12"/><rect x="89" y="104" width="22" height="44"/><rect x="62" y="146" width="76" height="16" rx="3"/><rect x="48" y="162" width="104" height="26" rx="4"/></g><g fill="#e5186b"><rect y="70" width="200" height="3"/><rect y="84" width="200" height="4"/><rect y="100" width="200" height="5"/><rect y="118" width="200" height="6"/><rect y="138" width="200" height="7"/><rect y="158" width="200" height="8"/><rect y="179" width="200" height="9"/></g></svg>
 <nav class="appnav" aria-label="Bereiche" id="appnav" hidden><button type="button" data-go="bibliothek">Bibliothek</button><button type="button" data-go="trophaeen">Trophäen</button><button type="button" data-go="statistik">Statistik</button></nav>
 <div id="hlib"><h1>Bibliothek</h1><p class="sub" id="stats">Deine Spiele im Regal und ihre Trophäen</p></div>
 <div id="htro" hidden>
