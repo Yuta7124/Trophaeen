@@ -1,0 +1,362 @@
+{
+ "title": "Doki Doki Literature Club Plus! Erfolge",
+ "sub": "Alle 19 Steam-Erfolge",
+ "yt": [
+  "Doki Doki Literature Club Plus",
+  "achievement"
+ ],
+ "cats": [
+  [
+   "story",
+   "Geschichte und Enden"
+  ],
+  [
+   "gedicht",
+   "Gedichte"
+  ],
+  [
+   "monika",
+   "Akt 3 mit Monika"
+  ],
+  [
+   "desktop",
+   "Desktop"
+  ],
+  [
+   "plus",
+   "Nebengeschichten und Sammlung"
+  ]
+ ],
+ "app": 1388880,
+ "road": [
+  "Akt 1 dreimal spielen – einmal für Sayori, einmal für Natsuki, einmal für Yuri. Schreib dabei an allen Tagen für dieselbe und mach jeweils ein perfektes Gedicht. Das bringt die drei „Perfekt!“-Erfolge und alle 9 Szenen fürs gute Ende.",
+  "Nebenbei bei einem Gedicht einmal warten, bis die Musik neu startet, und einmal in unter 20 Sekunden fertig werden.",
+  "Akt 2 einfach durchspielen – hier sind die Entscheidungen egal.",
+  "Akt 3 mit Monika in dieser Reihenfolge: mindestens 15 ihrer Gespräche anhören, ihr Gedicht schreiben, „DDLC beenden“ → „Nein“. Erst dann monika.chr löschen.",
+  "Bis zum Abspann spielen. Mit allen Szenen kommt das gute Ende mit Dans Nachricht.",
+  "Nach dem Abspann reset.sh ausführen und Monika ein zweites Mal löschen.",
+  "Desktop-Erfolge jederzeit: Kästchen ziehen, Hintergrundbild setzen, 20 Minuten Musik, Projektplan um 2:40 Uhr.",
+  "Alle Nebengeschichten lesen, dann fehlende Bilder sammeln und bei 100 % „TEST VM“ starten."
+ ],
+ "tips": [
+  "<b>Nichts ist endgültig verpassbar:</b> Mit reset.sh auf dem Desktop setzt du das Spiel zurück und kannst alles nachholen. Es kostet nur Zeit.",
+  "<b>Spielstände:</b> Speichere in Akt 1 vor jedem Gedicht und vor dem Festival. So musst du für die drei Mädchen nicht jedes Mal ganz von vorn anfangen.",
+  "<b>Überspringen:</b> Schon gelesene Texte kannst du überspringen – das spart bei mehreren Durchgängen viele Stunden.",
+  "<b>Spoiler:</b> Das Spiel ist ein Psycho-Horror-Spiel. Wenn du es zum ersten Mal spielst, lies die Anleitungen erst, wenn du hängst."
+ ],
+ "trophies": [
+  {
+   "id": "k1",
+   "n": 1,
+   "c": "story",
+   "de": "Neues Spiel",
+   "en": "Start a New Game",
+   "d": "Ein neues Spiel starten.",
+   "how": [
+    "Kommt beim Durchspielen: Nach dem Ende von Akt 1 beginnt das Spiel neu – damit startet Akt 2."
+   ],
+   "w": "Ende Akt 1",
+   "api": "act_2",
+   "p": 60.9
+  },
+  {
+   "id": "k8",
+   "n": 8,
+   "c": "story",
+   "de": "Danke",
+   "en": "Thank you",
+   "d": "Alles Liebe, Monika.",
+   "how": [
+    "Kommt am Ende der Geschichte, nachdem du Monikas Datei gelöscht und das Spiel bis zum Abspann gespielt hast."
+   ],
+   "w": "Abspann",
+   "api": "final_message",
+   "p": 48.5
+  },
+  {
+   "id": "k9",
+   "n": 9,
+   "c": "story",
+   "de": "Dan sagt Hallo",
+   "en": "Dan says hi",
+   "d": "Dans besondere Nachricht finden.",
+   "how": [
+    "Gibt es nur beim guten Ende.",
+    "Dafür brauchst du in Akt 1 alle 9 Szenen der Mädchen – je drei für Sayori, Natsuki und Yuri. Die bekommst du, wenn du an allen Tagen für dasselbe Mädchen schreibst. Also Akt 1 dreimal spielen, je einmal für jede.",
+    "Dazu in Akt 3 Monikas Szene: Erst ihr Gedicht schreiben, dann ihre Datei löschen.",
+    "Dann bis zum Abspann spielen – am Ende kommt Dans Nachricht."
+   ],
+   "x": [
+    "Fehlt eine Szene, bekommst du nur das normale Ende. Gesammelte Szenen erscheinen im Abspann farbig."
+   ],
+   "w": "Abspann",
+   "api": "dan_message",
+   "p": 18.4
+  },
+  {
+   "id": "k15",
+   "n": 15,
+   "c": "story",
+   "de": "Alles ruinieren",
+   "en": "Ruin everything",
+   "d": "Das Spiel ruinieren.",
+   "how": [
+    "In Akt 3 mit „DDLC beenden“ auf den Desktop wechseln.",
+    "Dateien → characters → monika.chr löschen und bestätigen.",
+    "DDLC wieder starten – das zählt als Spiel ruiniert."
+   ],
+   "x": [
+    "Vorher in Akt 3 „Sie wird nie echt sein“ und „Perfekt! Monika“ holen."
+   ],
+   "w": "Akt 3",
+   "api": "killed_everyone",
+   "p": 51.4
+  },
+  {
+   "id": "k19",
+   "n": 19,
+   "c": "story",
+   "de": "Doppelt gelöscht",
+   "en": "2-Stocked",
+   "d": "Monika zweimal löschen, ohne selbst gelöscht zu werden.",
+   "how": [
+    "Erst Monikas Datei einmal löschen und bis zum Abspann spielen (siehe „Alles ruinieren“).",
+    "Nach dem Abspann auf dem Desktop unter Dateien „reset.sh“ ausführen – das setzt das Spiel zurück.",
+    "Dann monika.chr ein zweites Mal löschen."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "second_delete",
+   "p": 31.2
+  },
+  {
+   "id": "k2",
+   "n": 2,
+   "c": "gedicht",
+   "de": "Perfekt! Sayori",
+   "en": "Perfect! Sayori",
+   "d": "Ein perfektes Gedicht für Sayori schreiben.",
+   "how": [
+    "Beim Gedicht-Minispiel hüpft oben die Figur, der das gewählte Wort gefällt. Für ein perfektes Gedicht nimmst du 20 Wörter, bei denen nur sie hüpft.",
+    "Sayori mag fröhliche und gefühlvolle Alltagswörter – etwa Glück, Sonnenschein, Tränen oder Freunde.",
+    "Speichere vor jedem Gedicht – dann kannst du es neu laden und es noch einmal versuchen."
+   ],
+   "x": [
+    "Schreib in Akt 1 an allen Tagen für Sayori: So bekommst du auch ihre drei Szenen, die du für das gute Ende brauchst."
+   ],
+   "w": "Akt 1",
+   "api": "perfect_poem_sayori",
+   "p": 24.0
+  },
+  {
+   "id": "k3",
+   "n": 3,
+   "c": "gedicht",
+   "de": "Perfekt! Natsuki",
+   "en": "Perfect! Natsuki",
+   "d": "Ein perfektes Gedicht für Natsuki schreiben.",
+   "how": [
+    "Beim Gedicht-Minispiel hüpft oben die Figur, der das gewählte Wort gefällt. Für ein perfektes Gedicht nimmst du 20 Wörter, bei denen nur sie hüpft.",
+    "Natsuki mag kurze, niedliche Wörter – etwa Süßigkeiten, Kätzchen, hüpfen oder flauschig.",
+    "Speichere vor jedem Gedicht – dann kannst du es neu laden und es noch einmal versuchen."
+   ],
+   "x": [
+    "Schreib in Akt 1 an allen Tagen für Natsuki: So bekommst du auch ihre drei Szenen, die du für das gute Ende brauchst."
+   ],
+   "w": "Akt 1",
+   "api": "perfect_poem_natsuki",
+   "p": 22.3
+  },
+  {
+   "id": "k4",
+   "n": 4,
+   "c": "gedicht",
+   "de": "Perfekt! Yuri",
+   "en": "Perfect! Yuri",
+   "d": "Ein perfektes Gedicht für Yuri schreiben.",
+   "how": [
+    "Beim Gedicht-Minispiel hüpft oben die Figur, der das gewählte Wort gefällt. Für ein perfektes Gedicht nimmst du 20 Wörter, bei denen nur sie hüpft.",
+    "Yuri mag lange, düstere und anspruchsvolle Wörter – etwa Melancholie, Finsternis, Entschlossenheit oder Leidenschaft.",
+    "Speichere vor jedem Gedicht – dann kannst du es neu laden und es noch einmal versuchen."
+   ],
+   "x": [
+    "Schreib in Akt 1 an allen Tagen für Yuri: So bekommst du auch ihre drei Szenen, die du für das gute Ende brauchst."
+   ],
+   "w": "Akt 1",
+   "api": "perfect_poem_yuri",
+   "p": 22.8
+  },
+  {
+   "id": "k10",
+   "n": 10,
+   "c": "gedicht",
+   "de": "Any%-Weltrekordversuch",
+   "en": "Any% WR attempts",
+   "d": "Ein Gedicht in 20 Sekunden oder schneller schreiben.",
+   "how": [
+    "Bei irgendeinem Gedicht einfach so schnell wie möglich 20 Wörter anklicken – welche, ist egal."
+   ],
+   "w": "Jedes Gedicht",
+   "api": "speed_poetry",
+   "p": 44.7
+  },
+  {
+   "id": "k12",
+   "n": 12,
+   "c": "gedicht",
+   "de": "Doki Doki Poetry Slam",
+   "en": "Doki Doki Poetry Slam",
+   "d": "Beim Gedicht-Minispiel so lange bleiben, bis die Musik von vorn beginnt.",
+   "how": [
+    "Bei einem Gedicht einfach nichts anklicken und warten, bis das Musikstück einmal durch ist und neu startet."
+   ],
+   "w": "Jedes Gedicht",
+   "api": "poetry_slam",
+   "p": 60.8
+  },
+  {
+   "id": "k5",
+   "n": 5,
+   "c": "monika",
+   "de": "Perfekt! Monika",
+   "en": "Perfect! Monika",
+   "d": "Ein perfektes Gedicht für Monika schreiben.",
+   "how": [
+    "Kommt in Akt 3 im Raum mit Monika: Beim Gedicht stehen nur noch Wörter wie „Monika“ zur Auswahl – jedes passt."
+   ],
+   "x": [
+    "Schreib das Gedicht, bevor du Monikas Datei löschst. Ihre Szene dazu brauchst du auch für das gute Ende."
+   ],
+   "w": "Akt 3",
+   "api": "perfect_poem_monika",
+   "p": 53.3
+  },
+  {
+   "id": "k11",
+   "n": 11,
+   "c": "monika",
+   "de": "Sie wird nie echt sein",
+   "en": "She will never be real",
+   "d": "Sich viel von dem anhören, was Monika zu sagen hat.",
+   "how": [
+    "In Akt 3 sitzt du mit Monika allein im Raum. Hör ihr einfach zu und klick dich durch ihre Gespräche.",
+    "Nach mindestens 15 Gesprächen (etwa 30 Minuten) kommt der Erfolg."
+   ],
+   "x": [
+    "Lösch Monikas Datei erst danach – sonst musst du über reset.sh wieder bis Akt 3 spielen."
+   ],
+   "w": "Akt 3",
+   "api": "monika_topics_15",
+   "p": 25.4
+  },
+  {
+   "id": "k16",
+   "n": 16,
+   "c": "monika",
+   "de": "Nein",
+   "en": "No",
+   "d": "Sich dagegen entscheiden, DDLC zu beenden.",
+   "how": [
+    "Im Spiel auf „DDLC beenden“ klicken und in der Abfrage „Nein“ wählen.",
+    "Am besten in Akt 3 bei Monika, bevor du ihre Datei löschst."
+   ],
+   "w": "Jederzeit",
+   "api": "dont_quit",
+   "p": 44.5
+  },
+  {
+   "id": "k13",
+   "n": 13,
+   "c": "desktop",
+   "de": "Gute Funktion",
+   "en": "Good feature",
+   "d": "Kästchen auf den Desktop zeichnen.",
+   "how": [
+    "Auf dem Desktop mit gedrückter Maustaste Auswahl-Kästchen aufziehen – viele hintereinander in verschiedenen Größen, bis der Erfolg kommt (etwa 50)."
+   ],
+   "w": "Jederzeit",
+   "api": "draw_boxes",
+   "p": 16.4
+  },
+  {
+   "id": "k14",
+   "n": 14,
+   "c": "desktop",
+   "de": "Fehler",
+   "en": "Error",
+   "d": "Dein Hintergrundbild konnte wegen einer Richtlinie nicht geändert werden. (Die Steam-Beschreibung ist ein Witz.)",
+   "how": [
+    "Auf dem Desktop die Bilder öffnen, ein Bild wählen und als Hintergrundbild setzen („Set Wallpaper“), dann bestätigen.",
+    "Es kommt eine Fehlermeldung – und dabei der Erfolg."
+   ],
+   "w": "Jederzeit",
+   "api": "change_wallpaper",
+   "p": 52.3
+  },
+  {
+   "id": "k17",
+   "n": 17,
+   "c": "desktop",
+   "de": "Kauft mein Mixtape",
+   "en": "Buy my mixtape",
+   "d": "20 Minuten lang auf dem Desktop Musik hören.",
+   "how": [
+    "Auf dem Desktop den Musikspieler öffnen und Musik laufen lassen.",
+    "Nach insgesamt 20 Minuten kommt der Erfolg – du kannst nebenbei etwas anderes machen."
+   ],
+   "w": "Jederzeit",
+   "api": "mixtape",
+   "p": 17.5
+  },
+  {
+   "id": "k18",
+   "n": 18,
+   "c": "desktop",
+   "de": "Stonks",
+   "en": "Stonks",
+   "d": "Paulas Projektplan ansehen.",
+   "how": [
+    "Stell die Uhr deines PCs auf 2:40 Uhr. Hilft das nicht, probier 14:40 Uhr.",
+    "Dann auf dem Desktop unter Dateien → internal → 2 → 2 → 1 die Datei „project plan.txt“ öffnen.",
+    "Danach die Uhr wieder auf automatisch stellen."
+   ],
+   "w": "Jederzeit",
+   "api": "project_plan_open",
+   "p": 14.7
+  },
+  {
+   "id": "k6",
+   "n": 6,
+   "c": "plus",
+   "de": "Freundschaft und Literatur",
+   "en": "Friendship and Literature",
+   "d": "Alle Nebengeschichten abschließen.",
+   "how": [
+    "Die Nebengeschichten findest du auf dem Desktop. Teil 1 jeder Geschichte schaltest du im Hauptspiel frei.",
+    "Teil 2 kommt, sobald du Teil 1 gelesen hast.",
+    "Hast du alle sechs Geschichten mit beiden Teilen gelesen, erscheint das Bonuskapitel „Equals“. Danach gibt es den Erfolg.",
+    "Mit der Überspringen-Funktion geht das schnell."
+   ],
+   "w": "Nach dem Hauptspiel",
+   "api": "epilogue_cg",
+   "p": 15.7
+  },
+  {
+   "id": "k7",
+   "n": 7,
+   "c": "plus",
+   "de": "Durchbruch",
+   "en": "Breakthrough",
+   "d": "Die Datensammlung zu 100 % abschließen.",
+   "how": [
+    "Die Datensammlung sind alle Bilder, Szenen, Gedichte, Skizzen und Geheimnisse. Wie viel dir fehlt, zeigt der Desktop.",
+    "Bei 100 % im Reiter mit den Nebengeschichten ganz nach unten scrollen und „TEST VM“ einmal starten – dann kommt der Erfolg."
+   ],
+   "x": [
+    "Mach diesen Erfolg als letzten: Für 100 % brauchst du fast alles andere."
+   ],
+   "w": "Zum Schluss",
+   "api": "testvm_open",
+   "p": 9.4
+  }
+ ]
+}
