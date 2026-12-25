@@ -990,7 +990,7 @@ const steamLoad=()=>{
     .catch(()=>fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json?t="+Math.floor(Date.now()/6e4),{cache:"no-cache"}).then(json))
     .then(j=>{if(j?.games&&j.t!==STEAM?.t){STEAM=j;steamSync()}}).catch(()=>{});
 };
-setInterval(steamLoad,5*6e4);
+setInterval(steamLoad,20*6e4);// alle 20 Minuten (Wunsch), dazu beim Öffnen und beim Zurückkehren zur Seite
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")steamLoad()});
 function steamSync(){
   if(!STEAM?.games||!pLoaded||!tcol)return;let n=0;
