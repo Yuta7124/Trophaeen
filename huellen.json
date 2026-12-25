@@ -303,5 +303,31 @@
   },
   "gs": null,
   "app": 1222140
+ },
+ {
+  "match": [
+   "doki doki literature club",
+   "ddlc"
+  ],
+  "head": "Schreib dich in ihr Herz",
+  "acc": "#ff7dc6",
+  "text": "Deine Kindheitsfreundin Sayori überredet dich, dem Literaturklub beizutreten. Bald schreibst du Gedichte, um Natsuki, Yuri oder Monika zu beeindrucken. Was wie eine süße Schulromanze beginnt, wird zu einem der bekanntesten Psycho-Horror-Spiele überhaupt. Die Plus-Version bringt sechs neue Nebengeschichten, über 100 freischaltbare Bilder und einen Desktop voller Geheimnisse.",
+  "art": "https://i.pinimg.com/736x/2b/b4/ca/2bb4ca2518647e735534ed24af9dd266.jpg",
+  "artpos": "50%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388880/6527ea4ea5d63200d3b9ad3a0e568caaed4015f4/library_hero.jpg?t=1769459840",
+  "pos": "50%",
+  "box": "bottom",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388880/ss_c1b83b8087b9a38f1e936181c58a83fbb57c7770.600x338.jpg?t=1769459840",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388880/ss_f67eeb201d95835bf8f950dcc30fcbadbca98401.600x338.jpg?t=1769459840",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1388880/ss_188001a5bfcfede5be35099f06f7b5ced2d2bcec.600x338.jpg?t=1769459840"
+  ],
+  "mc": {
+   "s": 81,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/doki-doki-literature-club-plus/critic-reviews/?platform=pc"
+  },
+  "gs": null,
+  "app": 1388880
  }
 ]
