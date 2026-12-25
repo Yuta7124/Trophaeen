@@ -981,10 +981,16 @@ function when(k,ts){if(ts)WANN[k]??=ts;else delete WANN[k];try{localStorage.setI
    Eine GitHub-Action holt alle 30 Minuten die freigeschalteten Erfolge (Steam Web API) und legt sie
    im Zweig "steam" als steam-progress.json ab: {t, games:{appid:{api_name:unlocktime}}}. */
 let STEAM=null,pLoaded=false;
-// Die GitHub-Action fragt Steam alle 30 Minuten ab; die offene Seite holt sich das Ergebnis alle 5 Minuten und beim Zurückkehren.
-// ?t= umgeht den 5-Minuten-Zwischenspeicher von GitHub, sonst kommt ein frischer Abgleich zu spät an.
-const steamLoad=()=>fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json?t="+Math.floor(Date.now()/6e4),{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j?.t&&j.t!==STEAM?.t){STEAM=j;steamSync()}}).catch(()=>{});
-steamLoad();setInterval(steamLoad,5*6e4);
+// Steam-Daten holt der Cloudflare-Worker "trophaeen-steam" frisch von Steam (5 Minuten zwischengespeichert).
+// Fällt er aus, nimmt die Seite die Datei der GitHub-Action. ?t= umgeht GitHubs 5-Minuten-Zwischenspeicher.
+const steamLoad=()=>{
+  const apps=Object.values(TRO).map(l=>l.app).filter(Boolean);if(!apps.length)return;
+  const json=r=>r.ok?r.json():Promise.reject(r.status);
+  fetch("https://trophaeen-steam.otto-matz712.workers.dev/fortschritt?apps="+apps.join(","),{cache:"no-store"}).then(json)
+    .catch(()=>fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json?t="+Math.floor(Date.now()/6e4),{cache:"no-cache"}).then(json))
+    .then(j=>{if(j?.games&&j.t!==STEAM?.t){STEAM=j;steamSync()}}).catch(()=>{});
+};
+setInterval(steamLoad,5*6e4);
 document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")steamLoad()});
 function steamSync(){
   if(!STEAM?.games||!pLoaded||!tcol)return;let n=0;
@@ -1077,7 +1083,7 @@ el("forgot").addEventListener("click",()=>{const m=LF.em.value.trim();if(!m)retu
 el("out").addEventListener("click",()=>auth?.signOut());
 
 // Trophäenlisten laden (klein, liegen neben der Seite).
-Promise.all(LISTS.map(l=>fetch(l.id+".json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{j.id=l.id;TRO[l.id]=j}).catch(()=>{}))).then(()=>{route();steamSync()});// Listen kommen oft erst nach Steam-Daten und Firebase an
+Promise.all(LISTS.map(l=>fetch(l.id+".json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{j.id=l.id;TRO[l.id]=j}).catch(()=>{}))).then(()=>{route();steamLoad()});// Listen kommen oft erst nach Steam-Daten und Firebase an
 
 if(!window.firebase||!window.TURNIER_CONFIG){el("login").hidden=false;lmsg("Die App konnte nicht laden. Prüf dein Internet und lade die Seite neu.")}
 else{
