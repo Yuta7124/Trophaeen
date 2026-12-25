@@ -981,7 +981,8 @@ function when(k,ts){if(ts)WANN[k]??=ts;else delete WANN[k];try{localStorage.setI
    Eine GitHub-Action holt alle 30 Minuten die freigeschalteten Erfolge (Steam Web API) und legt sie
    im Zweig "steam" als steam-progress.json ab: {t, games:{appid:{api_name:unlocktime}}}. */
 let STEAM=null,pLoaded=false;
-fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{STEAM=j;steamSync()}).catch(()=>{});
+// ?t= umgeht den 5-Minuten-Zwischenspeicher von GitHub, sonst kommt ein frischer Abgleich zu spät an.
+fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json?t="+Math.floor(Date.now()/6e4),{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{STEAM=j;steamSync()}).catch(()=>{});
 function steamSync(){
   if(!STEAM?.games||!pLoaded||!tcol)return;let n=0;
   for(const l of LISTS){const L=TRO[l.id],u=L?.app&&STEAM.games[L.app];if(!u)continue;
@@ -1073,7 +1074,7 @@ el("forgot").addEventListener("click",()=>{const m=LF.em.value.trim();if(!m)retu
 el("out").addEventListener("click",()=>auth?.signOut());
 
 // Trophäenlisten laden (klein, liegen neben der Seite).
-Promise.all(LISTS.map(l=>fetch(l.id+".json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{j.id=l.id;TRO[l.id]=j}).catch(()=>{}))).then(route);
+Promise.all(LISTS.map(l=>fetch(l.id+".json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{j.id=l.id;TRO[l.id]=j}).catch(()=>{}))).then(()=>{route();steamSync()});// Listen kommen oft erst nach Steam-Daten und Firebase an
 
 if(!window.firebase||!window.TURNIER_CONFIG){el("login").hidden=false;lmsg("Die App konnte nicht laden. Prüf dein Internet und lade die Seite neu.")}
 else{
