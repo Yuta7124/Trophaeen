@@ -329,5 +329,35 @@
   },
   "gs": null,
   "app": 1388880
+ },
+ {
+  "match": [
+   "the witcher 3",
+   "witcher 3",
+   "wild hunt"
+  ],
+  "head": "Die Wilde Jagd naht",
+  "acc": "#e0483e",
+  "text": "Geralt von Riva, Hexer und Monsterjäger, sucht seine Ziehtochter Ciri – gejagt von der Wilden Jagd, einer Geisterarmee aus einer anderen Welt. Zieh durch das vom Krieg zerrissene Velen, die Großstadt Novigrad und die rauen Inseln von Skellige, nimm Hexeraufträge an und triff Entscheidungen mit echten Folgen. Hearts of Stone und Blood and Wine führen dich zu einem unsterblichen Banditen und ins sonnige Toussaint.",
+  "art": "https://i.pinimg.com/736x/0a/2b/5a/0a2b5ae64e775e988e077edad74427cb.jpg",
+  "artpos": "50%",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/8a97157ec7e4f3d458d70a0942779f093f404d8c/ss_8a97157ec7e4f3d458d70a0942779f093f404d8c.1920x1080.jpg?t=1797005586",
+  "pos": "50%",
+  "box": "bottom",
+  "shots": [
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/0a38e4d0d57f15934772dbe09b322d08132d5518/ss_0a38e4d0d57f15934772dbe09b322d08132d5518.600x338.jpg?t=1797005586",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/203487f667e4ac00baf482b1c93c87a2b830a6fc/ss_203487f667e4ac00baf482b1c93c87a2b830a6fc.600x338.jpg?t=1797005586",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/9436c0e2632ea9e2db315fc3483d8f9ff3facc8d/ss_9436c0e2632ea9e2db315fc3483d8f9ff3facc8d.600x338.jpg?t=1797005586"
+  ],
+  "mc": {
+   "s": 93,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/the-witcher-3-wild-hunt/critic-reviews/?platform=pc"
+  },
+  "gs": {
+   "s": 92,
+   "u": "https://www.gamestar.de/artikel/the-witcher-3-wild-hunt-auch-auf-dem-pc-ein-meisterwerk,3085818.html"
+  },
+  "app": 292030
  }
 ]

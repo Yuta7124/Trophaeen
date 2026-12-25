@@ -1,0 +1,1355 @@
+{
+ "title": "The Witcher 3: Wild Hunt Erfolge",
+ "sub": "Alle 78 Steam-Erfolge mit Hearts of Stone und Blood and Wine",
+ "yt": [
+  "The Witcher 3 Wild Hunt",
+  "achievement"
+ ],
+ "app": 292030,
+ "cats": [
+  [
+   "story",
+   "Hauptgeschichte"
+  ],
+  [
+   "schwer",
+   "Schwierigkeitsgrade"
+  ],
+  [
+   "neben",
+   "Nebengeschichten und Hexeraufträge"
+  ],
+  [
+   "kampf",
+   "Kampf"
+  ],
+  [
+   "faust",
+   "Faustkämpfe und Pferderennen"
+  ],
+  [
+   "gwint",
+   "Gwint"
+  ],
+  [
+   "welt",
+   "Erkunden, Ausrüstung und Alchemie"
+  ],
+  [
+   "hos",
+   "Erweiterung: Hearts of Stone"
+  ],
+  [
+   "baw",
+   "Erweiterung: Blood and Wine"
+  ]
+ ],
+ "road": [
+  "Neues Spiel gleich auf „Todesmarsch“ starten und bis zum Abspann nie senken. Das bringt alle drei Schwierigkeits-Erfolge auf einmal.",
+  "In Weißgarten die 5 Orte der Macht in 30 Minuten aktivieren („Überwältigende Macht“) und mit dem Gwint-Sammeln anfangen.",
+  "Akt 1 in Velen, Novigrad und Skellige: alle Neben-Quests, Hexeraufträge, Faustkämpfe, Rennen und Gwint-Spiele mitnehmen. Vor jeder Gwint-Quest, jedem Rennen und jedem Faustkampf speichern.",
+  "Die verpassbaren Ketten fertig machen: Keira, Königsmacher, die Novigrad-Quests für Königsmörder und alle Waffenbrüder für „Volles Haus“ – alles vor „Die Nebelinsel“. Leg davor einen eigenen Spielstand an.",
+  "Hauptgeschichte bis zum Abspann spielen. Danach darfst du den Schwierigkeitsgrad senken.",
+  "Hearts of Stone (ab etwa Stufe 30): vor Hochzeit, Auktion, gemalter Welt und Iris' Albträumen jeweils speichern.",
+  "Blood and Wine (ab etwa Stufe 34): Golyat gleich am Anfang mit der Armbrust ins Auge, das Turnier fehlerfrei gewinnen, die Tugenden für Aerondight sammeln. Vor der Entscheidung um Syanna speichern – so holst du beide Enden.",
+  "Zum Schluss die Grind-Erfolge: Meisterschütze, Axii, Aard, Drachentraum, Zu viel des Guten, Kartensammler, Skellige-Deck, Großmeister-Schemata und Corvo Bianco."
+ ],
+ "tips": [
+  "<b>Todesmarsch von Anfang an:</b> Wer den Schwierigkeitsgrad nur einmal senkt, verliert „Spur geschafft“ für diesen Spielstand. Mit Todesmarsch brauchst du nur einen Durchgang.",
+  "<b>Die Nebelinsel:</b> Bevor du zur Hauptquest „Die Nebelinsel“ (The Isle of Mists) aufbrichst, schlagen viele offene Quests fehl. Mach vorher alles Verpassbare und leg einen eigenen Spielstand an.",
+  "<b>Gwint-Karten:</b> Einige Karten gibt es nur einmal – bei Gwint-Quests immer Karten statt Geld nehmen und vor jedem Spiel speichern.",
+  "<b>Eigene Spielstände:</b> Schnellspeichern reicht nicht – leg vor wichtigen Entscheidungen einen eigenen Spielstand an, damit du zurückkannst.",
+  "<b>Quest-Namen:</b> Wo der deutsche Name fehlt, steht der englische – im deutschen Tagebuch heißt die Quest dann anders."
+ ],
+ "trophies": [
+  {
+   "id": "h1",
+   "n": 1,
+   "c": "story",
+   "de": "Flieder und Stachelbeeren",
+   "en": "Lilac and Gooseberries",
+   "d": "Yennefer von Vengerberg finden.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte.",
+    "Kommt in Weißgarten am Ende des Prologs."
+   ],
+   "w": "Prolog",
+   "api": "LILAC",
+   "p": 60.3
+  },
+  {
+   "id": "h2",
+   "n": 2,
+   "c": "story",
+   "de": "Ein Freund in Not",
+   "en": "A Friend in Need",
+   "d": "Rittersporn finden und befreien.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte.",
+    "Teil der Novigrad-Geschichte um Rittersporn."
+   ],
+   "w": "Akt 1",
+   "api": "FRIEND_IN_NEED",
+   "p": 30.6
+  },
+  {
+   "id": "h3",
+   "n": 3,
+   "c": "story",
+   "de": "Nekromant",
+   "en": "Necromancer",
+   "d": "Yennefer helfen, Informationen aus Skjalls Leiche zu holen.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte.",
+    "Teil der Skellige-Geschichte mit Yennefer."
+   ],
+   "w": "Akt 1",
+   "api": "NECROMANCER",
+   "p": 29.1
+  },
+  {
+   "id": "h4",
+   "n": 4,
+   "c": "story",
+   "de": "Familienberatung",
+   "en": "Family Counselor",
+   "d": "Die Frau und die Tochter des Barons finden.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte.",
+    "Teil der Velen-Geschichte um den Blutigen Baron."
+   ],
+   "w": "Akt 1",
+   "api": "FAMILY_COUNSELOR",
+   "p": 37.5
+  },
+  {
+   "id": "h5",
+   "n": 5,
+   "c": "story",
+   "de": "Etwas mehr",
+   "en": "Something More",
+   "d": "Ciri finden.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte."
+   ],
+   "w": "Akt 2",
+   "api": "SOMETHING_MORE",
+   "p": 24.6
+  },
+  {
+   "id": "h6",
+   "n": 6,
+   "c": "story",
+   "de": "Xenonaut",
+   "en": "Xenonaut",
+   "d": "Tir ná Lia besuchen und Ge'els überzeugen, Eredin zu verraten.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte."
+   ],
+   "w": "Akt 3",
+   "api": "XENONAUT",
+   "p": 23.5
+  },
+  {
+   "id": "h7",
+   "n": 7,
+   "c": "story",
+   "de": "Der König ist tot",
+   "en": "The King is Dead",
+   "d": "Eredin besiegen.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte.",
+    "Der letzte Bosskampf der Hauptgeschichte."
+   ],
+   "w": "Ende",
+   "api": "THE_KING",
+   "p": 22.1
+  },
+  {
+   "id": "h8",
+   "n": 8,
+   "c": "story",
+   "de": "Prüfung bestanden",
+   "en": "Passed the Trial",
+   "d": "Das Spiel auf einem beliebigen Schwierigkeitsgrad abschließen.",
+   "how": [
+    "Kommt automatisch beim Durchspielen der Hauptgeschichte.",
+    "Kommt nach dem Abspann. Wenn du auf „Todesmarsch“ spielst, gibt es diesen Erfolg gleich mit."
+   ],
+   "w": "Ende",
+   "api": "PASSED_THE_TRIAL",
+   "p": 22.0
+  },
+  {
+   "id": "h9",
+   "n": 9,
+   "c": "schwer",
+   "de": "Spur abgeschlossen",
+   "en": "Ran the Gauntlet",
+   "d": "Das Spiel auf „Blut, Schweiß und Tränen“ oder „Todesmarsch“ abschließen.",
+   "how": [
+    "Wähle den Schwierigkeitsgrad gleich beim Start und senke ihn bis zum Ende der Hauptgeschichte nie.",
+    "Kommt beim Durchspielen auf „Todesmarsch“ automatisch mit."
+   ],
+   "x": [
+    "Senkst du den Schwierigkeitsgrad nur einmal, zählt der Spielstand nicht mehr. Das Spiel warnt dich beim ersten Senken."
+   ],
+   "w": "Von Anfang an",
+   "api": "RAN_THE_GAUNTLET",
+   "p": 6.6
+  },
+  {
+   "id": "h10",
+   "n": 10,
+   "c": "schwer",
+   "de": "Spur geschafft",
+   "en": "Walked the Path",
+   "d": "Das Spiel auf „Todesmarsch“ abschließen.",
+   "how": [
+    "Neues Spiel gleich auf „Todesmarsch“ starten und bis zum Abspann nie senken. Nur die Hauptgeschichte zählt – die Erweiterungen sind egal.",
+    "Geht auch in „Neues Spiel+“, wenn du dort „Todesmarsch“ wählst.",
+    "Am Anfang (bis etwa Stufe 7) ist es am schwersten. Mach in Weißgarten und Velen viele Nebenquests, bevor du die Hauptquests machst.",
+    "Nach dem Abspann darfst du den Schwierigkeitsgrad senken und den Rest leichter machen."
+   ],
+   "x": [
+    "Senkst du nur einmal, zählt der Spielstand nicht mehr. Leg vor dem Senken immer einen eigenen Spielstand an."
+   ],
+   "w": "Von Anfang an",
+   "api": "WALKED_THE_PATH",
+   "p": 3.7
+  },
+  {
+   "id": "h11",
+   "n": 11,
+   "c": "neben",
+   "de": "Geralt - Der Profi",
+   "en": "Geralt: The Professional",
+   "d": "Alle Hexeraufträge abschließen.",
+   "how": [
+    "Gemeint sind die Hexeraufträge des Hauptspiels in Velen, Novigrad und Skellige. Nimm jeden Auftrag von den Anschlagbrettern an und mach ihn fertig.",
+    "Besuch jedes Dorf mit Anschlagbrett: Manche Aufträge stehen nur dort.",
+    "Die Aufträge aus den Erweiterungen zählen nicht."
+   ],
+   "x": [
+    "Mach die Aufträge möglichst vor „Die Nebelinsel“ – danach kannst du eine Weile nicht frei reisen."
+   ],
+   "w": "Akt 1–3",
+   "api": "THE_PROFESSIONAL",
+   "p": 10.3
+  },
+  {
+   "id": "h12",
+   "n": 12,
+   "c": "neben",
+   "de": "Königsmacher",
+   "en": "Kingmaker",
+   "d": "Die Geschichte um Skelliges Herrscher abschließen.",
+   "how": [
+    "Nach der Hauptquest „Der König ist tot – lang lebe der König“ (The King is Dead – Long Live the King) kommen die Quests „Possession“ (für Cerys) und „The Lord of Undvik“ (für Hjalmar).",
+    "Mach beide und danach „King's Gambit“. Hilf dort Cerys oder Hjalmar – wem, ist egal.",
+    "Nicht die dritte Antwort wählen: Dann wird niemand König und Hjalmar fehlt dir für „Volles Haus“."
+   ],
+   "x": [
+    "Spätestens vor der Hauptquest „Die Nebelinsel“ (The Isle of Mists) erledigen – danach geht es nicht mehr."
+   ],
+   "w": "Akt 1",
+   "api": "MAKER",
+   "p": 24.8,
+   "miss": true
+  },
+  {
+   "id": "h13",
+   "n": 13,
+   "c": "neben",
+   "de": "Königsmörder",
+   "en": "Assassin of Kings",
+   "d": "Beim Attentat auf König Radovid mitmachen.",
+   "how": [
+    "Vorher in Novigrad diese Quests machen: „Die meistgesuchte Frau Redaniens“ (Redania's Most Wanted), „Auge um Auge“ (An Eye for an Eye), „Eine Frage von Leben und Tod“ (A Matter of Life and Death), „Jetzt oder nie“ (Now or Never) und „A Deadly Plot“.",
+    "Dann in „Blindingly Obvious“ bei Dijkstra und Philippa die erste Antwort wählen.",
+    "Danach startet „Staatsräson“ (Reason of State). Hilf Roche oder Dijkstra – das Attentat passiert in beiden Fällen."
+   ],
+   "x": [
+    "Spätestens vor der Hauptquest „Die Nebelinsel“ (The Isle of Mists) erledigen – danach geht es nicht mehr.",
+    "Fehlt eine Quest oder wählst du die falsche Antwort, gibt es „Staatsräson“ nicht."
+   ],
+   "w": "Akt 1–3",
+   "api": "ASSASSIN",
+   "p": 15.2,
+   "miss": true
+  },
+  {
+   "id": "h14",
+   "n": 14,
+   "c": "neben",
+   "de": "Freunde mit gewissen Vorzügen",
+   "en": "Friends With Benefits",
+   "d": "Die Geschichte um Keira Metz abschließen.",
+   "how": [
+    "In Velen nach der Hauptgeschichte um Keira (Hauptquests rund um die Lampe) ihre vier Nebenquests machen: „An Invitation from Keira Metz“, „A Towerful of Mice“, „A Favor for a Friend“ und „For the Advancement of Learning“.",
+    "Am Ende Keira nach Kaer Morhen schicken. Nicht mit ihr kämpfen und sie nicht zu Radovid gehen lassen."
+   ],
+   "x": [
+    "Spätestens vor der Hauptquest „Die Nebelinsel“ (The Isle of Mists) erledigen – danach geht es nicht mehr.",
+    "Wenn Keira stirbt, ist auch „Volles Haus“ verloren."
+   ],
+   "w": "Akt 1",
+   "api": "FRIENDS_WITH_BENEFITS",
+   "p": 34.1,
+   "miss": true
+  },
+  {
+   "id": "h15",
+   "n": 15,
+   "c": "neben",
+   "de": "Volles Haus",
+   "en": "Full Crew",
+   "d": "Alle möglichen Verbündeten nach Kaer Morhen holen.",
+   "how": [
+    "Wenn du die Hauptquest „Die Nebelinsel“ bekommst, erscheinen auch die Quests „Waffenbrüder“ (Brothers in Arms) für Velen, Novigrad, Skellige und Nilfgaard. Mach sie vorher und hol diese 7 Verbündeten:",
+    "Keira Metz – ihre Geschichte fertig machen und sie nach Kaer Morhen schicken (siehe „Freunde mit gewissen Vorzügen“).",
+    "Triss – in „Jetzt oder nie“ am Hafen sagen, dass sie bleiben soll und dass du sie liebst.",
+    "Roche und Ves – „Auge um Auge“ machen, dann bei „Waffenbrüder: Novigrad“ mit Roche reden. Er bringt Ves mit.",
+    "Zoltan – bei „Waffenbrüder: Novigrad“ mit ihm reden.",
+    "Ermion – bei „Waffenbrüder: Skellige“ mit ihm reden.",
+    "Hjalmar – „Königsmacher“ machen und mit dem neuen Herrscher reden.",
+    "Letho zählt nicht dazu."
+   ],
+   "x": [
+    "Spätestens vor der Hauptquest „Die Nebelinsel“ (The Isle of Mists) erledigen – danach geht es nicht mehr.",
+    "Prüf vor „Die Nebelinsel“, ob alle Waffenbrüder-Ziele im Tagebuch erledigt sind."
+   ],
+   "w": "Ende Akt 1",
+   "api": "FULL_CREW",
+   "p": 19.2,
+   "miss": true
+  },
+  {
+   "id": "h47",
+   "n": 47,
+   "c": "neben",
+   "de": "Kreischling",
+   "en": "Shrieker",
+   "d": "Den Auftrag zum Kreischling abschließen.",
+   "how": [
+    "Hexeraufträge hängen an den Anschlagbrettern in den Dörfern und Städten. Du bekommst diesen Erfolg ohnehin, wenn du alle Aufträge für „Geralt - Der Profi“ machst."
+   ],
+   "w": "Akt 1",
+   "api": "SHRIEKER",
+   "p": 30.6
+  },
+  {
+   "id": "h48",
+   "n": 48,
+   "c": "neben",
+   "de": "Furchtloser Vampirjäger",
+   "en": "Fearless Vampire Slayer",
+   "d": "Den Auftrag zu Sarasti abschließen.",
+   "how": [
+    "Hexeraufträge hängen an den Anschlagbrettern in den Dörfern und Städten. Du bekommst diesen Erfolg ohnehin, wenn du alle Aufträge für „Geralt - Der Profi“ machst."
+   ],
+   "w": "Akt 1",
+   "api": "FEARLESS_VAMPIRE_SLAYER",
+   "p": 22.7
+  },
+  {
+   "id": "h49",
+   "n": 49,
+   "c": "neben",
+   "de": "Geist des Waldes",
+   "en": "Woodland Spirit",
+   "d": "Den Auftrag zum Waldgeist abschließen.",
+   "how": [
+    "Hexerauftrag „In the Heart of the Woods“ im Dorf Farylund auf Skellige (ab etwa Stufe 22).",
+    "Nimm das Angebot von Sven an und kämpf gegen den Waldgeist. Wenn du Haralds Ritual wählst, gibt es keinen Kampf und keinen Erfolg."
+   ],
+   "x": [
+    "Verpassbar – nur mit Svens Angebot."
+   ],
+   "w": "Akt 1–2",
+   "api": "WOODLAND_SPIRIT",
+   "p": 12.7,
+   "miss": true
+  },
+  {
+   "id": "h50",
+   "n": 50,
+   "c": "neben",
+   "de": "Freund oder Feind?",
+   "en": "Fiend or Foe?",
+   "d": "Den Auftrag zu Morvudd abschließen.",
+   "how": [
+    "Hexeraufträge hängen an den Anschlagbrettern in den Dörfern und Städten. Du bekommst diesen Erfolg ohnehin, wenn du alle Aufträge für „Geralt - Der Profi“ machst."
+   ],
+   "w": "Akt 1–2",
+   "api": "FIEND_OR_FOE",
+   "p": 18.3
+  },
+  {
+   "id": "h51",
+   "n": 51,
+   "c": "neben",
+   "de": "Asche zu Asche",
+   "en": "Ashes to Ashes",
+   "d": "Den Auftrag zu Therazane abschließen.",
+   "how": [
+    "Hexeraufträge hängen an den Anschlagbrettern in den Dörfern und Städten. Du bekommst diesen Erfolg ohnehin, wenn du alle Aufträge für „Geralt - Der Profi“ machst."
+   ],
+   "w": "Akt 1–2",
+   "api": "ASHES_TO_ASHES",
+   "p": 20.0
+  },
+  {
+   "id": "h52",
+   "n": 52,
+   "c": "neben",
+   "de": "Der Doppler-Effekt",
+   "en": "The Doppler Effect",
+   "d": "Das Doppler-Problem in Novigrad lösen.",
+   "how": [
+    "Den Auftrag „An Elusive Thief“ (Contract: Imp) vom Anschlagbrett am Hierarchenplatz in Novigrad nehmen.",
+    "Tagsüber den Spuren folgen, den Doppler stellen und besiegen. Ob du ihn laufen lässt oder tötest, ist egal – Hauptsache, du schließt die Quest ab. Danach zum Händler am Markt zurück."
+   ],
+   "w": "Akt 1",
+   "api": "THE_DOPPLER_EFFECT",
+   "p": 23.9
+  },
+  {
+   "id": "h16",
+   "n": 16,
+   "c": "kampf",
+   "de": "Dendrologe",
+   "en": "Dendrologist",
+   "d": "Alle Fähigkeiten in einem Baum freischalten.",
+   "how": [
+    "Wähle einen Fähigkeitsbaum (Kampf, Zeichen, Alchemie oder Allgemein) und steck alle Punkte hinein, bis jede Fähigkeit darin voll ist. Ausrüsten musst du sie nicht.",
+    "Dafür brauchst du viele Punkte – meist klappt es erst spät, mit den Erweiterungen. Extra Punkte gibt es an jedem Ort der Macht."
+   ],
+   "w": "Später",
+   "api": "DENDROLOGIST",
+   "p": 7.8
+  },
+  {
+   "id": "h17",
+   "n": 17,
+   "c": "kampf",
+   "de": "Der Feind meines Feindes",
+   "en": "The Enemy of My Enemy",
+   "d": "Mit Axii einen Gegner zwingen, einen anderen zu töten – 20-mal.",
+   "how": [
+    "Axii auf einen Gegner in einer Gruppe wirken. Er greift dann seine Freunde an.",
+    "Zählt nur, wenn er wirklich jemanden tötet. Nimm dafür schwache Gegner wie Banditen oder Ertrunkene und mach selbst nur wenig Schaden.",
+    "Die Fähigkeit „Wahnsinn“ (Puppet) beim Axii-Baum hilft sehr."
+   ],
+   "w": "Jederzeit",
+   "api": "ENEMY_OF_MY_ENEMY",
+   "p": 2.7
+  },
+  {
+   "id": "h18",
+   "n": 18,
+   "c": "kampf",
+   "de": "Goggelmoggel",
+   "en": "Humpty Dumpty",
+   "d": "10 Gegner mit Aard von einer Höhe stoßen und so töten.",
+   "how": [
+    "Such ein Banditenlager auf einem Felsvorsprung oder an einer Klippe, z. B. das Lager Devil's Pit in Velen. Pro Besuch klappen dort etwa 4–6.",
+    "Stell dich so, dass die Gegner zwischen dir und dem Abgrund stehen, und benutz Aard.",
+    "Das Lager kommt nach einiger Zeit wieder – meditier oder komm später zurück."
+   ],
+   "w": "Jederzeit",
+   "api": "HUMPTY_DUMPTY",
+   "p": 2.1
+  },
+  {
+   "id": "h19",
+   "n": 19,
+   "c": "kampf",
+   "de": "Umweltunfreundlich",
+   "en": "Environmentally Unfriendly",
+   "d": "50 Gegner mit der Umgebung töten (z. B. Sumpfgas, Insekten oder Gegenstände).",
+   "how": [
+    "Kommt meist von allein: Sumpfgas oder Bienenstöcke anzünden bzw. abschießen, Gegner in Feuer locken.",
+    "Gezielt: In Sümpfen mit Gas Igni auf das Gas wirken, wenn Ertrunkene drinstehen."
+   ],
+   "w": "Jederzeit",
+   "api": "ENVIRONMENTALLY_UNFRIENDLY",
+   "p": 29.1
+  },
+  {
+   "id": "h20",
+   "n": 20,
+   "c": "kampf",
+   "de": "Ausbildung alter Schule",
+   "en": "Kaer Morhen Trained",
+   "d": "10 erfolgreiche Konter am Stück, ohne getroffen zu werden oder zu parieren.",
+   "how": [
+    "Konter heißt: kurz bevor der Gegner trifft, die Parieren-Taste drücken. Normales Blocken zählt nicht.",
+    "Nimm einen langsamen, menschlichen Gegner und kämpf mit ihm allein. Laut PowerPyx geht es gut beim freundlichen Bogenschützen am Fluss nördlich der Woesong-Brücke in Velen."
+   ],
+   "w": "Jederzeit",
+   "api": "KAER_MORHEN_TRAINED",
+   "p": 4.3
+  },
+  {
+   "id": "h21",
+   "n": 21,
+   "c": "kampf",
+   "de": "Finesse",
+   "en": "Can't Touch This!",
+   "d": "In einem Kampf 5 Gegner töten, ohne Schaden zu nehmen (Toxizität zählt nicht) und ohne Quen.",
+   "how": [
+    "Such eine Gruppe schwacher Gegner, z. B. Ertrunkene oder Wölfe auf niedriger Stufe, und kämpf ohne Quen.",
+    "Viel ausweichen und gezielt zuschlagen. Zur Not auf niedrigem Schwierigkeitsgrad (erst nach „Spur geschafft“)."
+   ],
+   "w": "Jederzeit",
+   "api": "CANT_TOUCH_THIS",
+   "p": 43.0
+  },
+  {
+   "id": "h22",
+   "n": 22,
+   "c": "kampf",
+   "de": "Das größte Übel ...",
+   "en": "That Is the Evilest Thing",
+   "d": "Das Gas einer Drachentraum-Bombe mit einem brennenden Gegner entzünden – 10-mal.",
+   "how": [
+    "Das Rezept für die Drachentraum-Bombe gibt es laut PowerPyx beim Kräuterkundler im Osten von Novigrad.",
+    "Erst einen Gegner mit Igni anzünden, dann die Drachentraum-Bombe neben ihn werfen. Das Gas explodiert am Feuer.",
+    "10-mal wiederholen – die Zahl zählt über mehrere Kämpfe."
+   ],
+   "w": "Jederzeit",
+   "api": "THE_EVILEST_THING",
+   "p": 3.2
+  },
+  {
+   "id": "h24",
+   "n": 24,
+   "c": "kampf",
+   "de": "Schlächter von Blaviken",
+   "en": "Butcher of Blaviken",
+   "d": "In unter 10 Sekunden mindestens 5 Gegner töten.",
+   "how": [
+    "Kommt meist von allein bei großen Gruppen schwacher Gegner, etwa Ertrunkenen oder Ghulen.",
+    "Mit Wirbel (Kampfbaum) oder Bomben geht es noch schneller."
+   ],
+   "w": "Jederzeit",
+   "api": "BUTCHER_OF_BLAVIKEN",
+   "p": 51.1
+  },
+  {
+   "id": "h25",
+   "n": 25,
+   "c": "kampf",
+   "de": "Dreifache Gefahr",
+   "en": "Triple Threat",
+   "d": "In einem Kampf 3 Gegner auf 3 verschiedene Arten töten (Schwert, Bomben, Armbrust, Zeichen usw.).",
+   "how": [
+    "Gegen eine Gruppe schwacher Gegner: einen mit dem Schwert, einen mit der Armbrust, einen mit Igni oder einer Bombe töten."
+   ],
+   "w": "Jederzeit",
+   "api": "TRIPLE_THREAT",
+   "p": 31.7
+  },
+  {
+   "id": "h27",
+   "n": 27,
+   "c": "kampf",
+   "de": "Zu viel des Guten",
+   "en": "Overkill",
+   "d": "Einen Gegner gleichzeitig bluten, vergiftet sein und brennen lassen – 10-mal.",
+   "how": [
+    "Laut PowerPyx: Breitkopfbolzen (Bluten), Teufelsbovist (Gift) und Tanzender Stern (Brennen) auf denselben Gegner.",
+    "Gegner mit viel Leben, z. B. auf hohem Schwierigkeitsgrad, sterben nicht zu früh. Gut im Banditenlager Devil's Pit.",
+    "Die 10 zählen über mehrere Kämpfe."
+   ],
+   "w": "Jederzeit",
+   "api": "OVERKILL",
+   "p": 3.1
+  },
+  {
+   "id": "h28",
+   "n": 28,
+   "c": "kampf",
+   "de": "Meisterschütze",
+   "en": "Master Marksman",
+   "d": "50 menschliche oder nichtmenschliche Gegner mit einem Armbrustbolzen in den Kopf töten.",
+   "how": [
+    "Der längste Kampf-Grind. Nimm die beste Armbrust und starke Bolzen.",
+    "Schwache Gegner (z. B. Banditen) mit dem Schwert fast besiegen, dann mit der Armbrust auf den Kopf zielen. Monster zählen nicht.",
+    "Die Fähigkeiten im Meisterschütze-Baum helfen beim Zielen."
+   ],
+   "w": "Jederzeit",
+   "api": "MASTER_MARKSMAN",
+   "p": 1.9
+  },
+  {
+   "id": "h29",
+   "n": 29,
+   "c": "kampf",
+   "de": "Was war das?",
+   "en": "What Was That?",
+   "d": "In unter 4 Sekunden angreifen, kontern, ein Zeichen wirken und eine Bombe werfen.",
+   "how": [
+    "Gegen einen einzelnen menschlichen Gegner: auf seinen Angriff warten und kontern, sofort zuschlagen, Zeichen wirken, Bombe werfen.",
+    "Die Bombe vorher auf den Schnellzugriff legen. Bombenzutaten gibt es laut PowerPyx bei der Kräuterfrau in Weißgarten."
+   ],
+   "w": "Jederzeit",
+   "api": "WHAT_WAS_THAT",
+   "p": 3.1
+  },
+  {
+   "id": "h30",
+   "n": 30,
+   "c": "kampf",
+   "de": "Faire Chancen",
+   "en": "Even Odds",
+   "d": "2 Monster aus Hexeraufträgen töten, ohne Zeichen, Tränke, Mutagene, Öle oder Bomben.",
+   "how": [
+    "Vor dem Kampf alle Mutagene herausnehmen und keine Tränke, Öle oder Bomben benutzen – nur Schwert, Ausweichen und Rollen.",
+    "Nimm leichte Auftragsmonster deutlich unter deiner Stufe, sonst wird es zäh.",
+    "Zwei Aufträge reichen. Sie müssen nicht direkt hintereinander sein."
+   ],
+   "x": [
+    "Es gibt nur eine bestimmte Zahl an Auftragsmonstern. Spar dir 2 leichte Aufträge auf."
+   ],
+   "w": "Jederzeit",
+   "api": "EVEN_ODDS",
+   "p": 9.5
+  },
+  {
+   "id": "h26",
+   "n": 26,
+   "c": "faust",
+   "de": "Schlägertyp",
+   "en": "Brawler",
+   "d": "Olaf besiegen, den Faustkampf-Champion von Skellige.",
+   "how": [
+    "Teil der Faustkampf-Quests auf Skellige. Erst die anderen Kämpfer dort besiegen, dann kommt Olaf."
+   ],
+   "w": "Akt 1–2",
+   "api": "BRAWLER",
+   "p": 15.6
+  },
+  {
+   "id": "h40",
+   "n": 40,
+   "c": "faust",
+   "de": "Faustkampfmeister",
+   "en": "Brawl Master",
+   "d": "Alle Faustkampf-Quests in Velen, Skellige und Novigrad abschließen.",
+   "how": [
+    "14 Faustkämpfe in drei Gebieten. Sie kommen nach der Geschichte um den Blutigen Baron. Anmelden kannst du dich jeweils beim Buchmacher.",
+    "Pro Gebiet gibt es einen Champion – den kannst du erst nach den anderen Kämpfen dort herausfordern.",
+    "Für den letzten Kampf in Velen brauchst du vorher eine Nebenquest um einen Geist in der Arena.",
+    "Speichere vorher von Hand – dann kannst du bei einem Fehler neu laden."
+   ],
+   "x": [
+    "Verlierst du einen Kampf und speicherst, kann die Quest fehlschlagen. Immer vorher speichern."
+   ],
+   "w": "Akt 1–3",
+   "api": "BRAWL_MASTER",
+   "p": 13.9,
+   "miss": true
+  },
+  {
+   "id": "h41",
+   "n": 41,
+   "c": "faust",
+   "de": "Flott und furios",
+   "en": "Fast and Furious",
+   "d": "Alle Pferderennen im Spiel gewinnen.",
+   "how": [
+    "11 Rennen: 3 in Velen, 4 in Novigrad, 4 auf Skellige. Manche kommen erst nach anderen Siegen.",
+    "Plötze kannst du mit besseren Sätteln verbessern. Auf der Strecke immer sprinten und Ausdauer sparen.",
+    "Speichere vorher von Hand – dann kannst du bei einem Fehler neu laden."
+   ],
+   "x": [
+    "Ein verlorenes Rennen kann die Quest beenden. Immer vorher speichern."
+   ],
+   "w": "Akt 1–3",
+   "api": "FAST_AND_FURIOUS",
+   "p": 9.9,
+   "miss": true
+  },
+  {
+   "id": "h44",
+   "n": 44,
+   "c": "faust",
+   "de": "Faust des Südsterns",
+   "en": "Fist of the South Star",
+   "d": "Einen Faustkampf gewinnen, ohne Schaden zu nehmen.",
+   "how": [
+    "Nimm einen schwachen Gegner bei einem der ersten Faustkämpfe. Speichere vorher und lade neu, sobald du getroffen wirst.",
+    "Auf seine Schläge kontern, dann selbst zuschlagen."
+   ],
+   "w": "Akt 1",
+   "api": "FIST_OF_THE_SOUTH_STAR",
+   "p": 49.7
+  },
+  {
+   "id": "h33",
+   "n": 33,
+   "c": "gwint",
+   "de": "Kartensammler",
+   "en": "Card Collector",
+   "d": "Alle Gwint-Karten des Hauptspiels sammeln.",
+   "how": [
+    "Die meisten Karten bekommst du, wenn du gegen jeden Händler, Wirt und Gwint-Spieler gewinnst, und bei den Gwint-Quests.",
+    "Einmalige Karten, die du verpassen kannst:",
+    "„Eine Frage von Leben und Tod“ (A Matter of Life and Death): beim Maskenball alle drei Gwint-Spiele gewinnen, bevor du weitermachst (Milva, Vampir: Bruxa, Rittersporn).",
+    "„A Dangerous Game“: als Belohnung die Karten statt Geld nehmen.",
+    "„Hoher Einsatz“ (High Stakes): alle Spiele gewinnen, sonst sind 4 Karten weg (siehe „Gwintmeister“).",
+    "Hearts of Stone und Blood and Wine zählen nicht – die Skellige-Karten sind ein eigener Erfolg."
+   ],
+   "x": [
+    "Speichere vor jeder Gwint-Quest. Lass dir die Karten nie entgehen, wenn es Geld oder Karte zur Wahl gibt."
+   ],
+   "w": "Akt 1–3",
+   "api": "CARD_COLLECTOR",
+   "p": 4.9,
+   "miss": true
+  },
+  {
+   "id": "h34",
+   "n": 34,
+   "c": "gwint",
+   "de": "Gwintmeister",
+   "en": "Gwent Master",
+   "d": "Tybalt besiegen und das Gwint-Turnier in der Passiflora gewinnen.",
+   "how": [
+    "In der Passiflora in Novigrad 1000 Kronen zahlen. Dann startet „Hoher Einsatz“ (High Stakes) mit vier starken Gegnern, am Ende Tybalt.",
+    "Gut vorbereitet reingehen – laut PowerPyx mit einem starken Deck der Nördlichen Königreiche.",
+    "Speichere vor jedem Spiel und lade neu, wenn du verlierst."
+   ],
+   "x": [
+    "Verlierst du ein Spiel und speicherst, ist das Turnier vorbei – und 4 Karten für „Kartensammler“ auch."
+   ],
+   "w": "Akt 1–2",
+   "api": "GWENT_MASTER",
+   "p": 11.4,
+   "miss": true
+  },
+  {
+   "id": "h45",
+   "n": 45,
+   "c": "gwint",
+   "de": "Geralt und Freunde",
+   "en": "Geralt and Friends",
+   "d": "Eine Gwint-Runde nur mit neutralen Karten gewinnen.",
+   "how": [
+    "Neutrale Karten sind z. B. Geralt, Ciri, Yennefer und Triss.",
+    "Gegen einen schwachen Gegner in einer Runde nur neutrale Karten legen und die Runde gewinnen – das Spiel musst du nicht gewinnen."
+   ],
+   "w": "Jederzeit",
+   "api": "GERALT_AND_FRIENDS",
+   "p": 16.6
+  },
+  {
+   "id": "h46",
+   "n": 46,
+   "c": "gwint",
+   "de": "Geh aufs Ganze",
+   "en": "All In",
+   "d": "In einer Gwint-Runde drei Heldenkarten legen und das Spiel gewinnen.",
+   "how": [
+    "Heldenkarten sind die Karten mit goldenem Rand. Sammle mindestens drei davon im Deck.",
+    "Leg in einer Runde alle drei und gewinn danach das ganze Spiel."
+   ],
+   "w": "Jederzeit",
+   "api": "ALL_IN",
+   "p": 15.6
+  },
+  {
+   "id": "h23",
+   "n": 23,
+   "c": "welt",
+   "de": "Mutant",
+   "en": "Mutant",
+   "d": "Alle Mutagen-Plätze füllen.",
+   "how": [
+    "Es gibt 4 Mutagen-Plätze. Sie werden mit deiner Stufe frei (der letzte etwa ab Stufe 28).",
+    "Leg in jeden Platz ein Mutagen. Mutagene bekommst du von Monstern oder aus Alchemie."
+   ],
+   "w": "Später",
+   "api": "MUTANT",
+   "p": 26.7
+  },
+  {
+   "id": "h31",
+   "n": 31,
+   "c": "welt",
+   "de": "Weltenbummler",
+   "en": "Globetrotter",
+   "d": "100 Schnellreisepunkte entdecken.",
+   "how": [
+    "Schnellreisepunkte sind die Wegweiser auf der Karte. Reit überall hin, besonders in Velen, Novigrad und Skellige.",
+    "Ganz nebenbei beim Erkunden und für „Geralt - Der Profi“."
+   ],
+   "w": "Jederzeit",
+   "api": "GLOBETROTTER",
+   "p": 24.7
+  },
+  {
+   "id": "h32",
+   "n": 32,
+   "c": "welt",
+   "de": "Seuchenkontrolle",
+   "en": "Pest Control",
+   "d": "Alle Monsternester in Velen/Novigrad oder auf Skellige zerstören.",
+   "how": [
+    "Ein Gebiet reicht: Velen mit Novigrad oder Skellige. Velen ist leichter zu erreichen.",
+    "Monsternester sind die Fragezeichen auf der Karte. Zerstören mit einer Bombe (z. B. Tanzender Stern oder Samum), die du direkt in das Nest wirfst."
+   ],
+   "w": "Später",
+   "api": "PEST_CONTROL",
+   "p": 8.5
+  },
+  {
+   "id": "h35",
+   "n": 35,
+   "c": "welt",
+   "de": "Trankmeister",
+   "en": "Let's Cook!",
+   "d": "12 Trankrezepte lernen.",
+   "how": [
+    "Rezepte gibt es bei Kräuterkundlern zu kaufen und in Truhen. Kauf einfach die günstigsten."
+   ],
+   "w": "Akt 1",
+   "api": "LETS_COOK",
+   "p": 45.1
+  },
+  {
+   "id": "h36",
+   "n": 36,
+   "c": "welt",
+   "de": "Artillerist",
+   "en": "Bombardier",
+   "d": "6 verschiedene Bombenrezepte sammeln.",
+   "how": [
+    "Bombenrezepte gibt es bei Kräuterkundlern zu kaufen, z. B. in Novigrad und Oxenfurt."
+   ],
+   "w": "Akt 1",
+   "api": "BOMBARDIER",
+   "p": 33.0
+  },
+  {
+   "id": "h37",
+   "n": 37,
+   "c": "welt",
+   "de": "Bücherwurm",
+   "en": "Bookworm",
+   "d": "30 Bücher, Tagebücher oder andere Schriften lesen.",
+   "how": [
+    "Kommt nebenbei. Gezielt: bei Händlern billige Bücher kaufen und im Inventar lesen."
+   ],
+   "w": "Jederzeit",
+   "api": "BOOKWORM",
+   "p": 40.3
+  },
+  {
+   "id": "h38",
+   "n": 38,
+   "c": "welt",
+   "de": "Gefährlich gerüstet",
+   "en": "Armed and Dangerous",
+   "d": "Alle Teile einer Hexerausrüstung finden und anlegen.",
+   "how": [
+    "Am einfachsten die Greifenschule: Schatzsuche „Scavenger Hunt: Griffin School Gear“ in Velen. Die Fundorte findest du über die Karten in der Quest.",
+    "Die 6 Teile (Rüstung, Handschuhe, Hose, Stiefel, Stahl- und Silberschwert) beim Waffen- und Rüstungsschmied, z. B. in Oxenfurt, herstellen lassen. Für Silberbarren alte Silberschwerter zerlegen.",
+    "Alle 6 Teile gleichzeitig anlegen."
+   ],
+   "w": "Akt 1",
+   "api": "ARMED_AND_DANGEROUS",
+   "p": 17.4
+  },
+  {
+   "id": "h39",
+   "n": 39,
+   "c": "welt",
+   "de": "Überwältigende Macht",
+   "en": "Power Overwhelming",
+   "d": "Alle Boni der Orte der Macht gleichzeitig aktiv haben.",
+   "how": [
+    "In Weißgarten gibt es 5 Orte der Macht – je einen für Aard, Igni, Yrden, Quen und Axii.",
+    "Alle 5 innerhalb von 30 Minuten aktivieren. Schnellreise ist erlaubt.",
+    "Nicht meditieren, sonst laufen die Boni ab."
+   ],
+   "w": "Jederzeit",
+   "api": "POWER_OVERWHELMING",
+   "p": 5.3
+  },
+  {
+   "id": "h42",
+   "n": 42,
+   "c": "welt",
+   "de": "Munchkin",
+   "en": "Munchkin",
+   "d": "Charakterstufe 35 erreichen.",
+   "how": [
+    "Kommt beim Spielen. Mit Hearts of Stone und Blood and Wine hast du viel Erfahrung übrig."
+   ],
+   "w": "Später",
+   "api": "MUNCHKIN",
+   "p": 24.3
+  },
+  {
+   "id": "h43",
+   "n": 43,
+   "c": "welt",
+   "de": "Feuerfalle",
+   "en": "Fire in the Hole",
+   "d": "10 Monsternester mit Bomben zerstören.",
+   "how": [
+    "Kommt automatisch mit „Seuchenkontrolle“: Jedes Nest zerstörst du mit einer Bombe."
+   ],
+   "w": "Jederzeit",
+   "api": "FIRE_IN_THE_HOLE",
+   "p": 25.3
+  },
+  {
+   "id": "h53",
+   "n": 53,
+   "c": "hos",
+   "de": "Das Ding küsse ich nicht",
+   "en": "I'm Not Kissing That",
+   "d": "Den in eine Kröte verfluchten Prinzen töten.",
+   "how": [
+    "Kommt in der ersten Quest von Hearts of Stone („Evil's Soft First Touches“) – der Kampf in der Kanalisation ist Pflicht."
+   ],
+   "w": "HoS-Start",
+   "api": "EP1_1",
+   "p": 19.1
+  },
+  {
+   "id": "h54",
+   "n": 54,
+   "c": "hos",
+   "de": "Genießen wir die gute Zeit!",
+   "en": "Let the Good Times Roll!",
+   "d": "Bei der Hochzeit an allen Aktivitäten teilnehmen.",
+   "how": [
+    "Quest „Dead Man's Party“, Hochzeit in Brunwich: alles mitmachen, bevor die Uhr Mitternacht schlägt.",
+    "Pflicht: Schweine fangen (ohne Axii), beim Halbling-Gwint mitspielen, den Feuerschlucker und den Hund finden, Shanis Schuh holen.",
+    "Dazu die kleinen Dinge: mit der Frau am Baum beim Schweinepferch reden, vor der Bühne an der Scheune tanzen, bei den Zwergen im Zelt sitzen, über die Leiter außen auf die Heukissen klettern, mit der Frau an der Leiter reden und am kleinen Tisch links vom Tor trinken.",
+    "Mach die kleinen Dinge zuerst – die vierte große Aktivität lässt die Zeit auf Mitternacht springen."
+   ],
+   "x": [
+    "Nur einmal möglich. Speichere vor der Hochzeit."
+   ],
+   "w": "HoS",
+   "api": "EP1_2",
+   "p": 8.7,
+   "miss": true
+  },
+  {
+   "id": "h55",
+   "n": 55,
+   "c": "hos",
+   "de": "Kaufrausch",
+   "en": "Shopaholic",
+   "d": "Alle Gegenstände bei der Auktion im Haus Borsodi kaufen.",
+   "how": [
+    "Quest „Open Sesame“: Bei der Auktion alle drei Gegenstände kaufen – die Figur von Graf Romilly (300), die Brille des Professors (350) und das Bild „Sternennacht über dem Pontar“.",
+    "Nimm mindestens 1000 Kronen mit. Die Viper-Schemata der Gräfin zählen nicht."
+   ],
+   "x": [
+    "Nur bei dieser Auktion möglich."
+   ],
+   "w": "HoS",
+   "api": "EP1_3",
+   "p": 9.7,
+   "miss": true
+  },
+  {
+   "id": "h56",
+   "n": 56,
+   "c": "hos",
+   "de": "Kurator der Albträume",
+   "en": "Curator of Nightmares",
+   "d": "Alle Albträume von Iris in der gemalten Welt nachstellen.",
+   "how": [
+    "Quest „Scenes From a Marriage“: In der gemalten Welt alle 8 Erinnerungen wiederherstellen.",
+    "Fang am Pavillon im Hof an: Buch in Olgierds Hand, Palette auf den Tisch. Dann Brunnen, Esszimmer, Schlafzimmer, Maleratelier, Arbeitszimmer, Keller und Speisesaal.",
+    "Geh erst weiter, wenn die Szene sich aufgebaut hat."
+   ],
+   "x": [
+    "Nur möglich, solange du in der gemalten Welt bist."
+   ],
+   "w": "HoS",
+   "api": "EP1_4",
+   "p": 11.1,
+   "miss": true
+  },
+  {
+   "id": "h57",
+   "n": 57,
+   "c": "hos",
+   "de": "Pacta Sunt Servanda",
+   "en": "Pacta Sunt Servanda",
+   "d": "Die Erweiterung „Hearts of Stone“ abschließen.",
+   "how": [
+    "Kommt am Ende der Geschichte – egal welches Ende.",
+    "Speichere vor dem Tempel von Lilvani: Die zwei Enden geben unterschiedliche Belohnungen."
+   ],
+   "w": "HoS-Ende",
+   "api": "EP1_5",
+   "p": 16.5
+  },
+  {
+   "id": "h58",
+   "n": 58,
+   "c": "hos",
+   "de": "Einer gegen alle",
+   "en": "When It's Many Against One…",
+   "d": "Alle Albträume von Iris von Everec gleichzeitig zum Kampf herausfordern und besiegen.",
+   "how": [
+    "Im Raum mit Iris' größter Angst stehen 6 schlafende Olgierds. Schlag jeden einmal an, damit alle aufwachen – erst dann darfst du einen töten.",
+    "Beim Aufwecken nichts mit Flächenschaden benutzen (kein Wirbel, kein breites Igni, keine Bomben).",
+    "Dann Quen wirken, viel zur Seite ausweichen und alle besiegen."
+   ],
+   "x": [
+    "Nur in diesem Raum möglich. Speichere vorher."
+   ],
+   "w": "HoS",
+   "api": "EP1_6",
+   "p": 2.7,
+   "miss": true
+  },
+  {
+   "id": "h59",
+   "n": 59,
+   "c": "hos",
+   "de": "Zurück an den Absender",
+   "en": "Return to Sender",
+   "d": "3 Gegner mit ihren eigenen Pfeilen töten.",
+   "how": [
+    "Die Fähigkeit „Pfeilabweisung“ im Kampfbaum ganz ausbauen. Dann prallen Pfeile beim Parieren zurück.",
+    "Bogenschützen fast besiegen und dann ihre Pfeile parieren. Gut geht das bei den Lagern der gefallenen Ritter."
+   ],
+   "w": "HoS",
+   "api": "EP1_7",
+   "p": 3.5
+  },
+  {
+   "id": "h60",
+   "n": 60,
+   "c": "hos",
+   "de": "Ich kann jederzeit aufhören",
+   "en": "Can Quit Anytime I Want",
+   "d": "Gleichzeitig unter der Wirkung von sieben Tränken oder Absuden stehen.",
+   "how": [
+    "Mehr Toxizität aushalten: Fähigkeiten „Erworbene Toleranz“ oder „Stoffwechselkontrolle“ aus dem Alchemiebaum.",
+    "Tränke mit langer Wirkung zuerst, dann die kürzeren. Heiltränke wie Schwalbe wirken sofort und zählen nicht.",
+    "Speichere vorher."
+   ],
+   "w": "HoS",
+   "api": "EP1_8",
+   "p": 3.9
+  },
+  {
+   "id": "h61",
+   "n": 61,
+   "c": "hos",
+   "de": "Entdornte Wildrose",
+   "en": "Wild Rose Dethorned",
+   "d": "Alle gefallenen Ritter besiegen und ihre Lager plündern.",
+   "how": [
+    "Die Lager der gefallenen Ritter liegen im Nordosten von Novigrad. Besieg alle Ritter und plündere in jedem Lager die markierte Truhe.",
+    "Die Quest „Rose on a Red Field“ führt nicht zu allen Lagern – lies die gefundenen Befehle und such die restlichen auf der Karte."
+   ],
+   "w": "HoS",
+   "api": "EP1_9",
+   "p": 6.9
+  },
+  {
+   "id": "h62",
+   "n": 62,
+   "c": "hos",
+   "de": "Ich trug Ophiri, bevor es in Mode kam",
+   "en": "I Wore Ofieri Before It Was Cool",
+   "d": "Alle Ophiri-Rüstungsteile und Pferdeausrüstungen sowie mindestens ein Ophiri-Schwert sammeln.",
+   "how": [
+    "Rüstung, Hose, Handschuhe, Stiefel: die vier Schemata über die Quest „From Ofier's Distant Shores“ holen und vom Händler Dulla übersetzen lassen, dann herstellen.",
+    "Ophiri-Sattel: das Rennen „Swift as the Western Winds“ gewinnen.",
+    "Scheuklappen und Satteltaschen: bei Dulla kh'Amanni in Upper Mill kaufen. Dazu mindestens ein Ophiri-Schwert.",
+    "Alles im Inventar oder in der Truhe behalten, bis der Erfolg kommt."
+   ],
+   "w": "HoS",
+   "api": "EP1_10",
+   "p": 2.7
+  },
+  {
+   "id": "h63",
+   "n": 63,
+   "c": "hos",
+   "de": "Muuhrd und Totschlag",
+   "en": "Moo-rderer",
+   "d": "20 Kühe töten.",
+   "how": [
+    "Such eine Kuhherde (nicht in Weißgarten – dort taucht nach vielen toten Kühen ein Monster auf).",
+    "Kühe töten, wegreiten oder meditieren, bis sie wieder da sind. Wachen in der Nähe meiden."
+   ],
+   "w": "Jederzeit",
+   "api": "EP1_11",
+   "p": 3.0
+  },
+  {
+   "id": "h64",
+   "n": 64,
+   "c": "hos",
+   "de": "Geiler Stil, Alter!",
+   "en": "Rad Steez, Bro!",
+   "d": "Mindestens 10 Sekunden ohne Pause einen Abhang hinunterrutschen.",
+   "how": [
+    "Auf Skellige an einem langen, steilen Schneehang hinunterlaufen – Geralt rutscht dann. Steine und Kanten meiden."
+   ],
+   "w": "Jederzeit",
+   "api": "EP1_12",
+   "p": 13.4
+  },
+  {
+   "id": "h65",
+   "n": 65,
+   "c": "hos",
+   "de": "Mörderblatt",
+   "en": "Killed It",
+   "d": "Eine Gwint-Runde mit mindestens 187 Stärke gewinnen.",
+   "how": [
+    "Ein Gegner ohne Brand-Karte (Scorch) macht es leichter. Spiel die Runde lang und leg viele Karten.",
+    "Gut geht es mit den Nördlichen Königreichen (Belagerungseinheiten mit Hornverstärkung) oder Monstern mit Muster-Ketten.",
+    "Die Runde muss gewonnen werden."
+   ],
+   "w": "Jederzeit",
+   "api": "EP1_13",
+   "p": 5.6
+  },
+  {
+   "id": "h66",
+   "n": 66,
+   "c": "baw",
+   "de": "Der Hexer im Süden",
+   "en": "The Witcher's Gone South",
+   "d": "Ins Herzogtum Toussaint reisen.",
+   "how": [
+    "Kommt automatisch, wenn du Blood and Wine startest und in Toussaint ankommst."
+   ],
+   "w": "BaW-Start",
+   "api": "EP2_1",
+   "p": 19.3
+  },
+  {
+   "id": "h67",
+   "n": 67,
+   "c": "baw",
+   "de": "Der Held von Toussaint",
+   "en": "Last Action Hero",
+   "d": "Mit dem Orden von Vitis Vinifera ausgezeichnet werden.",
+   "how": [
+    "Gibt es nur beim guten Ende von Blood and Wine: Im Märchenland (Land of a Thousand Fables) Syannas Schleife mitnehmen.",
+    "Nach dem Kampf gegen Dettlaff das fünfte Opfer untersuchen, mit Syanna reden und bei der Zeremonie die versöhnliche Antwort wählen."
+   ],
+   "x": [
+    "Geht nicht zusammen mit „Verurteilt in Toussaint“. Speichere vor der Entscheidung in „Night of Long Fangs“, dann holst du beide."
+   ],
+   "w": "BaW-Ende",
+   "api": "EP2_2",
+   "p": 13.1,
+   "miss": true
+  },
+  {
+   "id": "h68",
+   "n": 68,
+   "c": "baw",
+   "de": "Verurteilt in Toussaint",
+   "en": "Kling of the Clink",
+   "d": "Eine Strafe in Toussaint absitzen.",
+   "how": [
+    "Gibt es beim Ende, in dem Syanna stirbt: Syannas Schleife im Märchenland liegen lassen. Dann tötet Dettlaff sie und Geralt kommt ins Gefängnis."
+   ],
+   "x": [
+    "Geht nicht zusammen mit „Der Held von Toussaint“. Lade dafür den Spielstand vor der Entscheidung."
+   ],
+   "w": "BaW-Ende",
+   "api": "EP2_3",
+   "p": 3.0,
+   "miss": true
+  },
+  {
+   "id": "h69",
+   "n": 69,
+   "c": "baw",
+   "de": "Ein denkwürdiger Ritter",
+   "en": "A Knight to Remember",
+   "d": "Alle Wettkämpfe beim Ritterturnier fehlerfrei gewinnen.",
+   "how": [
+    "Beim Ritterturnier in Beauclair (Quest „The Warble of a Smitten Knight“) jeden Wettkampf ohne Fehler gewinnen.",
+    "Speichere vorher von Hand – dann kannst du bei einem Fehler neu laden."
+   ],
+   "x": [
+    "Muss vor der Quest „Capture the Castle“ erledigt sein."
+   ],
+   "w": "BaW",
+   "api": "EP2_4",
+   "p": 11.5,
+   "miss": true
+  },
+  {
+   "id": "h70",
+   "n": 70,
+   "c": "baw",
+   "de": "Inbild der fünf Rittertugenden",
+   "en": "Embodiment of the Five Virtues",
+   "d": "Von der Herrin des Sees Aerondight bekommen.",
+   "how": [
+    "Du brauchst alle fünf Tugenden – sie stehen im Tagebuch:",
+    "Mitgefühl: Den Shaelmaar nach dem Arenakampf in „The Beast of Toussaint“ verschonen.",
+    "Weisheit: Wenn es darum geht, wo Milton sich versteckt, das Gewächshaus nennen.",
+    "Großzügigkeit: Dem Jungen 5 Kronen geben, der dir den Brief von Moreau bringt.",
+    "Ehre: Beim Turnier als Geralt antreten und Prinz Anséis besiegen.",
+    "Mut: Das Turnier gewinnen oder in „Raging Wolf“ den Meister besiegen.",
+    "Dann zum Einsiedler am See Lac Célavy und gegen ihn kämpfen – danach gibt es Aerondight."
+   ],
+   "x": [
+    "Die Tugenden kannst du verpassen. Speichere vor den genannten Quests."
+   ],
+   "w": "BaW",
+   "api": "EP2_5",
+   "p": 12.2,
+   "miss": true
+  },
+  {
+   "id": "h71",
+   "n": 71,
+   "c": "baw",
+   "de": "Zu Hause ist es am schönsten",
+   "en": "Playing House",
+   "d": "Alle Ausbauten für Corvo Bianco nutzen.",
+   "how": [
+    "Corvo Bianco ist das Weingut, das du in Blood and Wine bekommst. Rede mit dem Verwalter Barnabas-Basil Foremans.",
+    "Alle 9 Ausbauten kosten zusammen etwa 14.000 Kronen. Zuerst die große Renovierung (5000) kaufen."
+   ],
+   "w": "BaW",
+   "api": "EP2_6",
+   "p": 13.3
+  },
+  {
+   "id": "h72",
+   "n": 72,
+   "c": "baw",
+   "de": "Jeden Stein umgedreht",
+   "en": "Turned Every Stone",
+   "d": "Alle Großmeister-Schemata jeder Hexerschule finden.",
+   "how": [
+    "Bei Lazare Lafargue in Beauclair nach jeder Hexerschule fragen – dann startet je eine Schatzsuche.",
+    "Zählen tun die fünf Schulen Katze, Greif, Mantikor, Bär und Wolf – je 6 Schemata, also 30. Viper und Vergessener Wolf zählen nicht."
+   ],
+   "w": "BaW",
+   "api": "EP2_7",
+   "p": 7.7
+  },
+  {
+   "id": "h73",
+   "n": 73,
+   "c": "baw",
+   "de": "Ein Gwint-Problem",
+   "en": "I Have a Gwent Problem",
+   "d": "Alle Karten des Skellige-Decks sammeln.",
+   "how": [
+    "Graf Monnier gibt dir das Starter-Deck der Skellige-Fraktion.",
+    "In Toussaint alle 19 markierten Gwint-Spieler besiegen – jeder gibt eine feste Karte.",
+    "Am besten vor dem Gwint-Turnier in Beauclair."
+   ],
+   "w": "BaW",
+   "api": "EP2_8",
+   "p": 7.2
+  },
+  {
+   "id": "h74",
+   "n": 74,
+   "c": "baw",
+   "de": "Blut und Wein",
+   "en": "The Grapes of Wrath Stomped",
+   "d": "Beim Vereinen der zerstrittenen Weingüter helfen und einen Wein nach dir benennen lassen.",
+   "how": [
+    "Beide Quests „Wine Wars“ annehmen. In den bewachten Schätzen bei Coronata und Vermentino die Sabotage-Briefe lesen.",
+    "Quest „The Deus in the Machina“ im verlassenen Lagerhaus machen und den Inventurbericht lesen.",
+    "Zurück zur Brücke Plegmund und Liam und Matilda versöhnen.",
+    "Alle fünf Probleme im Weingut Belgaard lösen, drei Tage warten, zurückkommen und den Wein benennen."
+   ],
+   "x": [
+    "Wenn du die Weingüter nicht versöhnst, ist der Erfolg weg."
+   ],
+   "w": "BaW",
+   "api": "EP2_9",
+   "p": 9.7,
+   "miss": true
+  },
+  {
+   "id": "h75",
+   "n": 75,
+   "c": "baw",
+   "de": "Volle Synergie",
+   "en": "Dressed to Kill",
+   "d": "Den Bonus freischalten, indem du alle Teile der Hexerausrüstung einer Schule trägst.",
+   "how": [
+    "Bei Lafargue alle 6 Großmeister-Teile einer Schule herstellen lassen.",
+    "Alle 4 Rüstungsteile und beide Schwerter der Schule gleichzeitig anlegen."
+   ],
+   "w": "BaW",
+   "api": "EP2_10",
+   "p": 9.8
+  },
+  {
+   "id": "h76",
+   "n": 76,
+   "c": "baw",
+   "de": "Waffe \"H\"",
+   "en": "Weapon \"W\"",
+   "d": "Eine Mutation entwickeln.",
+   "how": [
+    "Nach der Hauptquest „Blood Run“ kommt die Nebenquest „Turn and Face the Strange“. Im gefluteten Labor von Professor Moreau öffnest du das Mutationssystem.",
+    "Eine Mutation erforschen kostet Fähigkeitspunkte und Mutagene. Die günstigsten kosten 2 Punkte und 2 passende Große Mutagene."
+   ],
+   "w": "BaW",
+   "api": "EP2_11",
+   "p": 15.0
+  },
+  {
+   "id": "h77",
+   "n": 77,
+   "c": "baw",
+   "de": "Hasta la Vista™",
+   "en": "Hasta la Vista™",
+   "d": "Einen gefrorenen Gegner mit einem Armbrustbolzen töten.",
+   "how": [
+    "Bombe Nordwind und eine starke Armbrust ausrüsten.",
+    "Einen schwachen, einzelnen Gegner fast besiegen, mit Nordwind einfrieren und mit der Armbrust den letzten Treffer setzen, solange er gefroren ist.",
+    "Gift oder Feuer vorher weglassen, sonst stirbt er zu früh."
+   ],
+   "w": "Jederzeit",
+   "api": "EP2_12",
+   "p": 2.3
+  },
+  {
+   "id": "h78",
+   "n": 78,
+   "c": "baw",
+   "de": "David und Golyat",
+   "en": "David and Golyat",
+   "d": "Golyat mit einem Armbrustbolzen ins Auge töten.",
+   "how": [
+    "Hauptquest „The Beast of Toussaint“ gleich am Anfang. Speichere vor dem Kampf.",
+    "Golyat fast besiegen. Dann aus mittlerer Entfernung mit der Armbrust auf die Öffnung am linken Auge des Helms zielen – am besten, wenn er nach einem Angriff stillsteht.",
+    "Stirbt er anders, neu laden."
+   ],
+   "x": [
+    "Nur in diesem Kampf möglich."
+   ],
+   "w": "BaW-Start",
+   "api": "EP2_13",
+   "p": 3.3,
+   "miss": true
+  }
+ ]
+}
