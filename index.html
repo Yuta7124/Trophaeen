@@ -1102,7 +1102,9 @@ else{
     runsub=rcol.onSnapshot(s=>{regale=s.docs.map(d=>{const x=d.data()||{};return{id:d.id,name:String(x.name||"Regal").slice(0,40),color:WOODS[x.color]?x.color:"nuss",order:+x.order||0}}).sort((a,b)=>a.order-b.order);render()},()=>{});
     // shortcut: Cover liegen als kleine JPEGs direkt in den Dokumenten (wie in der Spiele-App); ab einigen hundert Spielen auf Firebase Storage umstellen.
     unsub=col.onSnapshot(s=>{games=s.docs.map(d=>norm(d.id,d.data()||{}));loaded=true;render()},e=>{loaded=true;dbErr=e.code;render()});
-    tunsub=tcol.onSnapshot(sn=>{
+    // includeMetadataChanges: Mit Offline-Speicher kommt zuerst der Stand aus dem Zwischenspeicher. Ohne diese Option
+    // meldet Firebase die Bestätigung vom Server nicht, wenn sich nichts geändert hat – dann würde Steam nie abgleichen.
+    tunsub=tcol.onSnapshot({includeMetadataChanges:true},sn=>{
       const np={};
       for(const x of sn.docs){const v=x.data()||{},g=typeof v.g==="string"?v.g:"",id=x.id.slice(g.length+1);if(!g||!id)continue;
         (np[g]??={})[id]=tm[x.id]?P[g]?.[id]||{}:{d:!!v.d,n:typeof v.n==="string"?v.n:""}}
