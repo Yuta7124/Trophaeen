@@ -223,7 +223,8 @@
     "In der Kapitelauswahl siehst du, wie viele dir pro Kapitel noch fehlen. Der Video-Button zeigt alle Fundorte."
    ],
    "api": "ach_13",
-   "p": 4.9
+   "p": 4.9,
+   "z": 50
   },
   {
    "id": "n14",
@@ -236,7 +237,8 @@
     "Laut PowerPyx gibt es 10 Briefe. Fehlende über die Kapitelauswahl nachholen."
    ],
    "api": "ach_14",
-   "p": 5.4
+   "p": 5.4,
+   "z": 10
   },
   {
    "id": "n15",

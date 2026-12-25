@@ -619,7 +619,8 @@
    ],
    "miss": true,
    "api": "ACH14",
-   "p": 18.3
+   "p": 18.3,
+   "z": 9
   },
   {
    "id": "e16",
@@ -640,7 +641,8 @@
     "Aschen können dir andere Spieler nicht geben – du musst sie selbst holen."
    ],
    "api": "ACH15",
-   "p": 17.7
+   "p": 17.7,
+   "z": 6
   },
   {
    "id": "e17",
@@ -662,7 +664,8 @@
     "Auch Zauber können dir andere Spieler nicht geben."
    ],
    "api": "ACH16",
-   "p": 17.2
+   "p": 17.2,
+   "z": 7
   },
   {
    "id": "e18",
@@ -682,7 +685,8 @@
     "Erdtree's Favor +2 – an einem toten Baum in Leyndell, Aschene Hauptstadt (erst ganz am Ende)."
    ],
    "api": "ACH17",
-   "p": 17.7
+   "p": 17.7,
+   "z": 8
   }
  ],
  "road": [

@@ -17,7 +17,7 @@
 <style>
 /* Trophäen-App: Bibliothek (Holzregal, gleiche Daten wie die Spiele-App in Alans-Turnier/spiele) und Trophäenlisten je Spiel.
    Daten: Firestore spiele/{uid}/games, spiele/{uid}/regale, spiele/{uid}/trophaeen/{liste}_{trophäe}.
-   Neue Trophäenliste: <id>.json wie gta6.json anlegen und in LISTS unten eintragen. */
+   Neue Trophäenliste: <id>.json wie gta6.json anlegen und in LISTS unten eintragen. Feld z bei einem Erfolg = Ziel für den Zähler (z. B. 50 Kopfschüsse). */
 :root{color-scheme:light dark;--bg:light-dark(#fff5ec,#140c14);--card:light-dark(#ffffff,#221521);--ink:light-dark(#1b0f1a,#f8eef3);--mute:light-dark(#6d5a66,#b9a5b1);--line:light-dark(#f0dcd2,#3a2836);--pink:#e5186b;--pinkt:light-dark(#c90f5b,#ff6aa5);--orng:#ff8a00;--warn:light-dark(#b8480a,#ffa94d);--teal:light-dark(#008f8c,#22b8ad);--acc:var(--pink);--onacc:#fff}
 *{box-sizing:border-box;min-width:0}
 html{scrollbar-gutter:stable}
@@ -229,6 +229,10 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .nt{grid-column:2/-1;display:none;width:100%;min-height:96px;margin-top:8px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;line-height:1.45;resize:vertical}
 .open .nt{display:block}
 .done .nm b{text-decoration:line-through;opacity:.6}.done .ds{opacity:.6}
+.zl{display:flex;align-items:center;gap:8px;margin-top:8px}
+.zl button{width:44px;height:36px;border:1.5px solid var(--line);border-radius:18px;background:var(--bg);color:var(--ink);font:800 20px/1 Archivo,sans-serif;cursor:pointer}
+.zl button:disabled{opacity:.35;cursor:default}
+.zv{min-width:70px;text-align:center;font-weight:800;font-variant-numeric:tabular-nums}
 #tnone{color:var(--mute);text-align:center;padding:30px 0}
 .tchips{display:flex;gap:6px}
 </style>
@@ -876,7 +880,7 @@ const trow=t=>`<article class="t" id="${t.id}">
 <label class="ck"><input type="checkbox" aria-label="${esc(t.de)} erledigt"><span></span></label>
 <div class="tx"><div class="nm">${cup(grade(t)[1])}<b>${t.de}</b>${ck(t)==="verp"?'<span class="vp">Verpassbar</span>':""}</div>
 <div class="en">${[grade(t)[0],t.n?"#"+t.n:"",t.de!==t.en?t.en:""].filter(Boolean).join(" · ")}</div>
-<p class="ds">${t.d}</p><p class="pv"></p></div>
+<p class="ds">${t.d}</p>${t.z?`<div class="zl"><button class="zm" type="button" aria-label="${esc(t.de)}: eins weniger">−</button><output class="zv" aria-live="polite"></output><button class="zp" type="button" aria-label="${esc(t.de)}: eins mehr">+</button></div>`:""}<p class="pv"></p></div>
 <button class="ib" type="button" aria-label="Infos zu ${esc(t.de)}"><b>i</b></button>
 <button class="nb" type="button" aria-label="Notiz zu ${esc(t.de)}">${pen}</button>
 <textarea class="nt" id="n-${t.id}" maxlength="2000" placeholder="Deine Notizen …" aria-label="Notiz zu ${esc(t.de)}"></textarea>
@@ -913,6 +917,14 @@ function tpatch(id){
   a.querySelector(".ck input").checked=!!s.d;a.classList.toggle("done",!!s.d);
   const ta=a.querySelector(".nt");if(document.activeElement!==ta)ta.value=s.n||"";
   a.querySelector(".pv").textContent=s.n||"";a.classList.toggle("hasn",!!(s.n||"").trim());
+  const z=byId[id]?.z;if(z){const v=s.d?z:zget(id);a.querySelector(".zv").textContent=v+" / "+z;a.querySelector(".zm").disabled=!v||!!s.d;a.querySelector(".zp").disabled=!!s.d}
+}
+// Zähler für Grind-Erfolge (Feld z in der Liste): liegt wie die Wünsche als _zahl_<liste>_<trophäe> bei den Trophäen, damit die Firebase-Regeln gleich bleiben.
+const zget=id=>+P._zahl?.[G.id+"_"+id]?.n||0;
+function zadd(id,by){
+  const z=byId[id].z,v=Math.max(0,Math.min(z,zget(id)+by)),k=G.id+"_"+id;
+  (P._zahl??={})[k]={d:false,n:String(v)};tcol?.doc("_zahl_"+k).set({g:"_zahl",d:false,n:String(v)}).catch(()=>{});
+  if(v>=z)setDone(id,true);else{tone(by>0?660:440,.06,.05);tpatch(id)}
 }
 // Erledigte wandern in den Abschnitt „Erledigt“ ganz unten, offene zurück in ihre Kategorie, jeweils in Spielreihenfolge.
 function tplace(){
@@ -1031,6 +1043,7 @@ TL.addEventListener("change",e=>{if(e.target.matches(".ck input"))setDone(e.targ
 TL.addEventListener("click",e=>{
   const a=e.target.closest(".t");if(!a)return;
   if(e.target.closest(".ib"))return tinfo(a.id);
+  if(e.target.closest(".zp,.zm"))return zadd(a.id,e.target.closest(".zp")?1:-1);
   if(e.target.closest(".nb")){a.classList.toggle("open");if(a.classList.contains("open"))a.querySelector(".nt").focus()}
 });
 TL.addEventListener("input",e=>{

@@ -316,7 +316,8 @@
     "Es gibt 80 Herausforderungen in 8 Kategorien – Fortschritt unter Fortschritt > Herausforderungen.",
     "Die meisten erledigen sich nebenbei, daher eher gegen Ende gezielt angehen.",
     "Für 100 % brauchst du 70 – die 10 schwersten kannst du auslassen."
-   ]
+   ],
+   "z": 50
   },
   {
    "id": "t35",
@@ -330,7 +331,8 @@
     "Fortschritt unter Touchpad > Fortschritt > Fahrzeuge.",
     "Am schnellsten: an einer belebten Straße stehen und den Verkehr mit der WAiNK-App scannen.",
     "Für 100 % brauchst du ohnehin 200 Scans – kommt also automatisch."
-   ]
+   ],
+   "z": 100
   },
   {
    "id": "t42",
@@ -357,7 +359,8 @@
     "Steuerkreuz oben + R1 halten, um mit der WAiNK-App zu scannen.",
     "Zählen: Wahrzeichen, Kuriositäten, Skulpturen, Peewees-Plakate und „No Flusher“-Tags.",
     "Es gibt mehr als 100 – beliebige 100 reichen."
-   ]
+   ],
+   "z": 100
   },
   {
    "id": "t28",
@@ -573,7 +576,8 @@
    "how": [
     "Es gibt 40 Rennstrecken – 20 verschiedene Siege reichen.",
     "Dasselbe Rennen mehrmals zu gewinnen zählt nicht doppelt."
-   ]
+   ],
+   "z": 20
   },
   {
    "id": "t21",
