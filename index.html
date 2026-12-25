@@ -981,8 +981,11 @@ function when(k,ts){if(ts)WANN[k]??=ts;else delete WANN[k];try{localStorage.setI
    Eine GitHub-Action holt alle 30 Minuten die freigeschalteten Erfolge (Steam Web API) und legt sie
    im Zweig "steam" als steam-progress.json ab: {t, games:{appid:{api_name:unlocktime}}}. */
 let STEAM=null,pLoaded=false;
+// Die GitHub-Action fragt Steam alle 30 Minuten ab; die offene Seite holt sich das Ergebnis alle 5 Minuten und beim Zurückkehren.
 // ?t= umgeht den 5-Minuten-Zwischenspeicher von GitHub, sonst kommt ein frischer Abgleich zu spät an.
-fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json?t="+Math.floor(Date.now()/6e4),{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{STEAM=j;steamSync()}).catch(()=>{});
+const steamLoad=()=>fetch("https://raw.githubusercontent.com/Yuta7124/Trophaeen/steam/steam-progress.json?t="+Math.floor(Date.now()/6e4),{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(j=>{if(j?.t&&j.t!==STEAM?.t){STEAM=j;steamSync()}}).catch(()=>{});
+steamLoad();setInterval(steamLoad,5*6e4);
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")steamLoad()});
 function steamSync(){
   if(!STEAM?.games||!pLoaded||!tcol)return;let n=0;
   for(const l of LISTS){const L=TRO[l.id],u=L?.app&&STEAM.games[L.app];if(!u)continue;
