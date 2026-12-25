@@ -1,0 +1,279 @@
+{
+ "title": "Portal Erfolge",
+ "sub": "Alle 15 Steam-Erfolge",
+ "yt": [
+  "Portal",
+  "achievement"
+ ],
+ "app": 400,
+ "cats": [
+  [
+   "story",
+   "Geschichte"
+  ],
+  [
+   "welt",
+   "Beim Spielen nebenbei"
+  ],
+  [
+   "bonus",
+   "Fortgeschrittene Karten"
+  ],
+  [
+   "chall",
+   "Herausforderungen"
+  ]
+ ],
+ "road": [
+  "Erster Durchgang: das Spiel ganz normal durchspielen und dabei alle 33 Kameras abwerfen. Den Stand im Hauptmenü unter Erfolge prüfen.",
+  "Unterwegs mitnehmen: Endlos-Fall in Testkammer 12, Weitsprung in Testkammer 13, Geschützturm auf Geschützturm ab Testkammer 16.",
+  "Nach dem Abspann: über die Kapitelauswahl die 26 Radios zu ihren Empfangsorten bringen.",
+  "Bonus-Karten: die 6 fortgeschrittenen Kammern spielen.",
+  "Zum Schluss die 18 Herausforderungen: erst Bronze, dann Silber, dann Gold mit YouTube-Videos."
+ ],
+ "tips": [
+  "<b>Kameras gleich im ersten Durchgang:</b> Wenn eine Kamera fehlt, musst du später wieder ab Kapitel 1 spielen.",
+  "<b>Stand prüfen:</b> Im Hauptmenü unter Erfolge zeigt Portal an, wie viele Kameras und Radios du schon hast.",
+  "<b>Radios erst danach:</b> Sie erscheinen erst, wenn du das Spiel einmal durchgespielt hast.",
+  "<b>Schnellspeichern:</b> Mit F6 speichern und F9 laden – praktisch bei Sprüngen und Herausforderungen."
+ ],
+ "trophies": [
+  {
+   "id": "p1",
+   "n": 1,
+   "c": "story",
+   "de": "Laborratte",
+   "en": "Lab Rat",
+   "d": "Das voll aufgeladene Portalgerät von Aperture Science holen.",
+   "how": [
+    "Kommt automatisch beim Durchspielen.",
+    "In Testkammer 11 bekommst du die Portalkanone, die beide Portale schießen kann."
+   ],
+   "w": "Testkammer 11",
+   "api": "PORTAL_GET_PORTALGUNS",
+   "p": 80.9
+  },
+  {
+   "id": "p2",
+   "n": 2,
+   "c": "story",
+   "de": "Brudermord",
+   "en": "Fratricide",
+   "d": "Den gewichteten Begleiterwürfel verbrennen.",
+   "how": [
+    "Kommt automatisch beim Durchspielen.",
+    "In Testkammer 17 musst du den Würfel am Ende in den Verbrennungsofen werfen, sonst geht es nicht weiter."
+   ],
+   "w": "Testkammer 17",
+   "api": "PORTAL_KILL_COMPANIONCUBE",
+   "p": 63.1
+  },
+  {
+   "id": "p3",
+   "n": 3,
+   "c": "story",
+   "de": "Richtige Eskorte",
+   "en": "Partygoer",
+   "d": "Am Ende der Tests aus dem Feuer fliehen.",
+   "how": [
+    "Kommt automatisch beim Durchspielen.",
+    "Nach Testkammer 19 fährt dich die Plattform ins Feuer. Schau dich auf der Plattform um: An den hellen Wänden über dem Feuer kannst du Portale setzen. Ein Portal neben dir, eins oben auf einen Vorsprung – dann durchgehen und weiterlaufen."
+   ],
+   "w": "Nach Testkammer 19",
+   "api": "PORTAL_ESCAPE_TESTCHAMBERS",
+   "p": 55.4
+  },
+  {
+   "id": "p4",
+   "n": 4,
+   "c": "story",
+   "de": "Herzensbrecher",
+   "en": "Heartbreaker",
+   "d": "Portal durchspielen.",
+   "how": [
+    "Kommt automatisch beim Durchspielen.",
+    "Kommt nach dem Endkampf gegen GLaDOS."
+   ],
+   "w": "Ende",
+   "api": "PORTAL_BEAT_GAME",
+   "p": 52.1
+  },
+  {
+   "id": "p5",
+   "n": 5,
+   "c": "welt",
+   "de": "Freier Fall",
+   "en": "Terminal Velocity",
+   "d": "9.000 Meter tief fallen.",
+   "how": [
+    "Ab Testkammer 11, wenn du beide Portale hast. Gut geht es in Testkammer 12.",
+    "Stell dich auf eine Stelle, wo Boden und Decke genau übereinander Portale annehmen. Schau nach oben und schieß ein Portal an die Decke, dann ohne einen Schritt nach unten und das zweite in den Boden.",
+    "Du fällst dann endlos durch beide Portale. Warte etwa 5 Minuten, bis der Erfolg kommt."
+   ],
+   "w": "Ab Testkammer 11",
+   "api": "PORTAL_INFINITEFALL",
+   "p": 9.0
+  },
+  {
+   "id": "p6",
+   "n": 6,
+   "c": "welt",
+   "de": "Weitsprung",
+   "en": "Long Jump",
+   "d": "90 Meter weit springen.",
+   "how": [
+    "Ab Testkammer 11. Am einfachsten gleich zu Beginn von Kapitel 5 in Testkammer 13.",
+    "Schieß ein Portal an eine Wand und das zweite darunter in den Boden. Spring in das Bodenportal.",
+    "Du fliegst aus der Wand. Schieß beim Landen immer wieder ein neues Portal in den Boden unter dir, bis der Erfolg kommt."
+   ],
+   "w": "Ab Testkammer 11",
+   "api": "PORTAL_LONGJUMP",
+   "p": 14.2
+  },
+  {
+   "id": "p13",
+   "n": 13,
+   "c": "welt",
+   "de": "Kamerascheu",
+   "en": "Camera Shy",
+   "d": "Alle 33 Sicherheitskameras von den Wänden lösen.",
+   "how": [
+    "Ab Testkammer 02 hängen Kameras an den Wänden. Schieß ein Portal direkt hinter oder neben eine Kamera – dann fällt sie herunter.",
+    "Den Stand siehst du im Spiel im Hauptmenü unter Erfolge (z. B. 26/33). Schau dort regelmäßig nach.",
+    "Achte besonders auf Kameras hoch oben und über Türen. Zur Not im YouTube-Video die Kammer nachschauen, bevor du weitergehst."
+   ],
+   "x": [
+    "Die Kameras müssen in einem Durchgang ab Kapitel 1 gezählt werden. Wenn eine fehlt, musst du ein neues Spiel ab Kapitel 1 starten."
+   ],
+   "w": "Ab Testkammer 02",
+   "api": "PORTAL_DETACH_ALL_CAMERAS",
+   "p": 4.1,
+   "miss": true,
+   "z": 33
+  },
+  {
+   "id": "p14",
+   "n": 14,
+   "c": "welt",
+   "de": "Beschuss eigener Truppen",
+   "en": "Friendly Fire",
+   "d": "Einen Geschützturm mit einem anderen umwerfen.",
+   "how": [
+    "Ab Testkammer 16 gibt es Geschütztürme. Heb einen Turm auf (Benutzen-Taste), lauf damit auf einen anderen zu und stoß ihn um.",
+    "Hinter einem Würfel oder um die Ecke bist du dabei sicher vor ihren Schüssen."
+   ],
+   "w": "Ab Testkammer 16",
+   "api": "PORTAL_HIT_TURRET_WITH_TURRET",
+   "p": 48.5
+  },
+  {
+   "id": "p15",
+   "n": 15,
+   "c": "welt",
+   "de": "Übermittlung empfangen",
+   "en": "Transmission Received",
+   "d": "Alle 26 versteckten Radios zu ihrem Empfangsort bringen.",
+   "how": [
+    "Die Radios gibt es erst, wenn du Portal einmal durchgespielt hast. Spiel dann die Kammern über „Neues Spiel“ und die Kapitelauswahl nochmal.",
+    "In jeder Kammer steht ein Radio. Heb es auf und trag es zu einer bestimmten Stelle in derselben Kammer. Dort ändert sich der Ton und das Licht am Radio wird grün.",
+    "Die Stellen sind gut versteckt – such dir ein YouTube-Video mit allen 26 Radios und geh Kammer für Kammer vor.",
+    "Die Radios kannst du in beliebiger Reihenfolge und über mehrere Durchgänge holen. Den Stand siehst du im Hauptmenü unter Erfolge."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "PORTAL_TRANSMISSION_RECEIVED",
+   "p": 4.4,
+   "z": 26
+  },
+  {
+   "id": "p7",
+   "n": 7,
+   "c": "bonus",
+   "de": "Törtchen",
+   "en": "Cupcake",
+   "d": "Zwei fortgeschrittene Karten durchspielen.",
+   "how": [
+    "Gibt es erst, wenn du das Spiel einmal durchgespielt hast – dann stehen im Hauptmenü die Bonus-Karten.",
+    "Unter „Bonus-Karten“ gibt es 6 fortgeschrittene Kammern. Das sind schwerere Versionen der Testkammern 13 bis 18. Spiel sie der Reihe nach."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "PORTAL_BEAT_2ADVANCEDMAPS",
+   "p": 18.1
+  },
+  {
+   "id": "p8",
+   "n": 8,
+   "c": "bonus",
+   "de": "Bienenstich",
+   "en": "Fruitcake",
+   "d": "Vier fortgeschrittene Karten durchspielen.",
+   "how": [
+    "Wie „Törtchen“: die nächsten zwei fortgeschrittenen Kammern schaffen."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "PORTAL_BEAT_4ADVANCEDMAPS",
+   "p": 12.0
+  },
+  {
+   "id": "p9",
+   "n": 9,
+   "c": "bonus",
+   "de": "Sacher-Torte",
+   "en": "Vanilla Crazy Cake",
+   "d": "Alle sechs fortgeschrittenen Karten durchspielen.",
+   "how": [
+    "Alle 6 fortgeschrittenen Kammern schaffen. Die letzten sind kniffelig – bei einem Hänger hilft ein YouTube-Video."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "PORTAL_BEAT_6ADVANCEDMAPS",
+   "p": 9.3,
+   "z": 6
+  },
+  {
+   "id": "p10",
+   "n": 10,
+   "c": "chall",
+   "de": "Ingenieur",
+   "en": "Basic Science",
+   "d": "Bei allen Herausforderungen Bronze holen.",
+   "how": [
+    "Gibt es erst, wenn du das Spiel einmal durchgespielt hast – dann stehen im Hauptmenü die Bonus-Karten.",
+    "Für die Testkammern 13 bis 18 gibt es je drei Herausforderungen: so wenig Portale wie möglich, so wenige Schritte wie möglich und so schnell wie möglich – also 18 Herausforderungen.",
+    "Bronze schaffst du meist schon, wenn du die Kammer sauber und zügig löst."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "PORTAL_GET_ALLBRONZE",
+   "p": 2.9
+  },
+  {
+   "id": "p11",
+   "n": 11,
+   "c": "chall",
+   "de": "Raketenwissenschaftler",
+   "en": "Rocket Science",
+   "d": "Bei allen Herausforderungen Silber holen.",
+   "how": [
+    "Wie Bronze, nur mit strengeren Grenzen. Schau dir für jede Herausforderung ein kurzes YouTube-Video an."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "PORTAL_GET_ALLSILVER",
+   "p": 2.9
+  },
+  {
+   "id": "p12",
+   "n": 12,
+   "c": "chall",
+   "de": "Aperture-Wissenschaftler",
+   "en": "Aperture Science",
+   "d": "Bei allen Herausforderungen Gold holen.",
+   "how": [
+    "Der schwerste Erfolg im Spiel. Für Gold brauchst du oft Tricks, z. B. Abkürzungen mit Schwung oder Würfel durch Portale werfen.",
+    "Nimm dir eine Herausforderung nach der anderen vor und mach die Bewegungen aus einem Gold-Video genau nach. Mit Gold gibt es auch Bronze und Silber.",
+    "Bei „Wenige Schritte“ zählt jeder Schritt – du kannst durch Springen und Rutschen sparen."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "PORTAL_GET_ALLGOLD",
+   "p": 2.8,
+   "z": 18
+  }
+ ]
+}
