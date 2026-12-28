@@ -1960,22 +1960,29 @@
  },
  {
   "match": [
-   "=attack on titan 3 a o t 3"
+   "attack on titan 3",
+   "a o t 3",
+   "aot 3",
+   "aot3"
   ],
-  "head": "Gegen die Titanen",
-  "acc": "#d26c4b",
-  "text": "Erlebe die ganze Geschichte von Attack on Titan von Anfang bis Ende. Mit der 3D-Manövrierausrüstung fliegst du durch die Luft und schneidest Titanen in den Nacken. Kämpfe an der Seite von Eren, Mikasa und Levi um die Freiheit der Menschheit.",
-  "art": "https://i.pinimg.com/736x/54/e3/d1/54e3d14b0ddfc320f6c0dcd46d805e3b.jpg",
+  "head": "Bis zum letzten Titanen",
+  "acc": "#e0392b",
+  "text": "Erlebe die ganze Geschichte von Attack on Titan – vom Fall der Mauer bis zum großen Finale. Als Truppführer im Kundschaftertrupp fliegst du mit der 3D-Manöverausrüstung durch Städte und Wälder, triffst Titanen im Nacken und stellst dich zum ersten Mal allen neun Titanen. Baue deinen Trupp auf und erkunde die Welt jenseits der Mauern.",
+  "art": "https://i.pinimg.com/736x/35/89/0b/35890b118ce5f1a4df936fcfbea9b9e1.jpg",
   "artpos": "50%",
-  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/871933580aa87f0a97a389df3f81d9cd4b734fa2/ss_871933580aa87f0a97a389df3f81d9cd4b734fa2.1920x1080.jpg?t=1798160410",
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/6b89028c6592cd95ecb9c63f8e3f1ea53371fa7f/ss_6b89028c6592cd95ecb9c63f8e3f1ea53371fa7f.1920x1080.jpg",
   "pos": "50%",
   "box": "bottom",
   "shots": [
-   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/73f0e21e129840eadfd5011743d79f146d6a0b77/ss_73f0e21e129840eadfd5011743d79f146d6a0b77.600x338.jpg?t=1798160410",
-   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/23f16e50fa96175b9d8065feb5ecc965f6b56438/ss_23f16e50fa96175b9d8065feb5ecc965f6b56438.600x338.jpg?t=1798160410",
-   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/e88098d7d6944a5c8d61068d87445ade1a4c2f5b/ss_e88098d7d6944a5c8d61068d87445ade1a4c2f5b.600x338.jpg?t=1798160410"
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/73f0e21e129840eadfd5011743d79f146d6a0b77/ss_73f0e21e129840eadfd5011743d79f146d6a0b77.600x338.jpg",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/0805d8497c080119833a4131e1e0a71c46330821/ss_0805d8497c080119833a4131e1e0a71c46330821.600x338.jpg",
+   "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2916700/e4641653e9cf09e180b0611a8f5314a9f927d3a5/ss_e4641653e9cf09e180b0611a8f5314a9f927d3a5.600x338.jpg"
   ],
-  "mc": null,
+  "mc": {
+   "s": 82,
+   "p": "PC",
+   "u": "https://www.metacritic.com/game/attack-on-titan-3/critic-reviews/?platform=pc"
+  },
   "gs": null,
   "app": 2916700
  },

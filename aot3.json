@@ -1,0 +1,741 @@
+{
+ "title": "Attack on Titan 3 Erfolge",
+ "sub": "Alle 43 Steam-Erfolge",
+ "yt": [
+  "Attack on Titan 3",
+  "achievement"
+ ],
+ "app": 2916700,
+ "cats": [
+  [
+   "platin",
+   "Alle Erfolge"
+  ],
+  [
+   "story",
+   "Geschichte"
+  ],
+  [
+   "welt",
+   "Jenseits der Mauern"
+  ],
+  [
+   "hq",
+   "Hauptquartier & Trupp"
+  ],
+  [
+   "ausr",
+   "Ausrüstung"
+  ],
+  [
+   "kampf",
+   "Kampf & Fortschritt"
+  ],
+  [
+   "nach",
+   "Nach dem Abspann"
+  ]
+ ],
+ "road": [
+  "Prolog: In der Abschlussprüfung der 104. Trainingseinheit Erster werden – Mikasa schlagen.",
+  "Gleich am Anfang eine Figur wählen und die Beziehung hochziehen (reden, Geschenke, Aufgaben).",
+  "Ab Kapitel 2 nach jeder Mission eine Runde durchs Lager: Kantine, Anfragen, Zimmer-Gespräche, Training und Entwicklungen des Trupps.",
+  "In der Außenwelt alle Basen bauen, Notizen und verlorene Gegenstände einsammeln, rote Rauchsignale beantworten und alle Prioritätsziele besiegen.",
+  "Vor Kapitel 9 einen extra Speicherstand anlegen und prüfen: alle Prioritätsziele, Notizen und verlorenen Gegenstände erledigt?",
+  "Die Geschichte beenden und dann im Pfade-Modus einen besonderen Titanen besiegen.",
+  "Aufräumen: 1.000 Titanen, 80 verschiedene Teile, ein Teil auf Stufe 50, alle Motivationen, Kampfkünste und Entwicklungen."
+ ],
+ "tips": [
+  "<b>Kapitel 9 ist ein Punkt ohne Rückkehr:</b> Prioritätsziele vorher besiegen, Notizen und verlorene Gegenstände vorher holen und einen extra Speicherstand anlegen.",
+  "<b>Schwierigkeit egal:</b> Kein Erfolg hängt am Schwierigkeitsgrad, keiner braucht Online-Spiel.",
+  "<b>Materialien zählen erst zu Hause:</b> Bring sie durch ein äußeres Tor oder in eine Basis. Wer eine Mission abbricht, verliert die Beute.",
+  "<b>Früh anfangen:</b> Kantine, Beziehungen und Entwicklungen des Trupps brauchen viel Zeit. Die seltensten Erfolge sind Kantine und 50 Rettungen.",
+  "<b>Kapitel 7:</b> Auf Steam steht der Name dieses Erfolgs falsch (Text von Kapitel 6). Das ist ein Fehler im Spiel, der Erfolg funktioniert trotzdem."
+ ],
+ "trophies": [
+  {
+   "id": "a1",
+   "n": 1,
+   "c": "platin",
+   "de": "Das ist Freiheit",
+   "en": "This Is Freedom",
+   "d": "Alle anderen 42 Erfolge freischalten.",
+   "how": [
+    "Kommt von selbst, sobald du alle anderen Erfolge hast.",
+    "Kein Erfolg braucht Online-Spiel oder einen bestimmten Schwierigkeitsgrad.",
+    "Rechne mit etwa 70 Stunden oder mehr. Die ersten Spieler mit 100 % auf Steam brauchten ungefähr so lange."
+   ],
+   "x": [
+    "Achte auf die verpassbaren Erfolge oben: Prüfung im Prolog und alles, was vor Kapitel 9 fertig sein muss."
+   ],
+   "w": "Ganz am Ende",
+   "api": "AllTrophiesEarned",
+   "p": 0.4
+  },
+  {
+   "id": "a2",
+   "n": 2,
+   "c": "story",
+   "de": "Der Tag, als die Menschheit sich erinnerte",
+   "en": "That Day Mankind Remembered",
+   "d": "Den Prolog „Nachdem die Träume geplatzt sind“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "w": "Prolog",
+   "api": "PrologueCleared",
+   "p": 82.2
+  },
+  {
+   "id": "a3",
+   "n": 3,
+   "c": "story",
+   "de": "Grausame und schöne Welt",
+   "en": "Cruel and Beautiful World",
+   "d": "Kapitel 1 „Beschützt die Heimat“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "w": "Kapitel 1",
+   "api": "Chapter1Cleared",
+   "p": 75.4
+  },
+  {
+   "id": "a4",
+   "n": 4,
+   "c": "story",
+   "de": "Toller Truppenführer",
+   "en": "Fine Squad Leader",
+   "d": "Kapitel 2 „Die Formierung des Kundschaftertrupps“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal.",
+    "In Kapitel 2 werden viele Dinge im Hauptquartier freigeschaltet, zum Beispiel die Kantine und die Werkbank. Ab hier lohnt sich nach jeder Mission eine Runde durchs Lager."
+   ],
+   "w": "Kapitel 2",
+   "api": "Chapter2Cleared",
+   "p": 49.1
+  },
+  {
+   "id": "a5",
+   "n": 5,
+   "c": "story",
+   "de": "Alles beginnt hier",
+   "en": "Everything Starts Here",
+   "d": "Kapitel 3 „Im Verborgenen“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "w": "Kapitel 3",
+   "api": "Chapter3Cleared",
+   "p": 42.8
+  },
+  {
+   "id": "a6",
+   "n": 6,
+   "c": "story",
+   "de": "Mit erhobenem Haupt",
+   "en": "Head Held High",
+   "d": "Kapitel 4 „Auf Leben und Tod im Mondschein“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "w": "Kapitel 4",
+   "api": "Chapter4Cleared",
+   "p": 40.3
+  },
+  {
+   "id": "a7",
+   "n": 7,
+   "c": "story",
+   "de": "Der Kampf beginnt",
+   "en": "The Fight Is Now",
+   "d": "Kapitel 5 „Der Feind ist offenbart“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "w": "Kapitel 5",
+   "api": "Chapter5Cleared",
+   "p": 33.6
+  },
+  {
+   "id": "a8",
+   "n": 8,
+   "c": "story",
+   "de": "Versklavt",
+   "en": "Slaves To Something",
+   "d": "Kapitel 6 „Wem die Krone zusteht“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "w": "Kapitel 6",
+   "api": "Chapter6Cleared",
+   "p": 32.6
+  },
+  {
+   "id": "a9",
+   "n": 9,
+   "c": "story",
+   "de": "Ein Grund weiterzumachen",
+   "en": "Reason to Go On",
+   "d": "Kapitel 7 „Rückeroberungen“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal.",
+    "Auf Steam steht bei diesem Erfolg aus Versehen der Text von Kapitel 6 als Name. Das ist ein Übersetzungsfehler im Spiel. Der englische Name ist „Reason to Go On“."
+   ],
+   "x": [
+    "Bevor du Kapitel 8 und 9 spielst: Prioritätsziele, Notizen und verlorene Gegenstände in der Außenwelt erledigen."
+   ],
+   "w": "Kapitel 7",
+   "api": "Chapter7Cleared",
+   "p": 22.2
+  },
+  {
+   "id": "a10",
+   "n": 10,
+   "c": "story",
+   "de": "Wenn wir sie alle töten ...",
+   "en": "If We Kill Them All...",
+   "d": "Kapitel 8 „Jenseits des Meeres“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "x": [
+    "Danach kommt Kapitel 9. Das ist ein Punkt ohne Rückkehr – vorher alle Prioritätsziele besiegen und einen extra Speicherstand anlegen."
+   ],
+   "w": "Kapitel 8",
+   "api": "Chapter8Cleared",
+   "p": 18.0
+  },
+  {
+   "id": "a11",
+   "n": 11,
+   "c": "story",
+   "de": "Zweitausend Jahre warten",
+   "en": "Waiting Two Thousand Years",
+   "d": "Kapitel 9 „Bis sie alle vernichtet sind“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal."
+   ],
+   "w": "Kapitel 9",
+   "api": "Chapter9Cleared",
+   "p": 15.8
+  },
+  {
+   "id": "a12",
+   "n": 12,
+   "c": "story",
+   "de": "Abschluss der ergebenen Herzen",
+   "en": "Conclusion Of Devoted Hearts",
+   "d": "Das letzte Kapitel „Der Untergang“ abschließen.",
+   "how": [
+    "Kommt automatisch, wenn du die Geschichte weiterspielst. Der Schwierigkeitsgrad ist egal.",
+    "Danach geht das Spiel weiter: Erst jetzt öffnet sich der Pfade-Modus für den Erfolg „Du hast mir Leben geschenkt“."
+   ],
+   "w": "Letztes Kapitel",
+   "api": "Chapter10Cleared",
+   "p": 14.6
+  },
+  {
+   "id": "a41",
+   "n": 41,
+   "c": "story",
+   "de": "Hartes Training",
+   "en": "Train Hard",
+   "d": "In der Abschlussprüfung der 104. Trainingseinheit den ersten Platz holen.",
+   "how": [
+    "Die Prüfung ist im Prolog während der Ausbildung. Du musst mehr Punkte holen als alle anderen.",
+    "Deine stärkste Gegnerin ist Mikasa. Triff die Übungs-Titanen sauber im Nacken und nimm möglichst Gruppen nacheinander mit.",
+    "Nutze den Fokus-Modus, damit du die Ziele schneller anvisierst. Fliege auf dem kürzesten Weg von Ziel zu Ziel."
+   ],
+   "x": [
+    "Gilt als einziger verpassbarer Story-Erfolg. Ob du den Prolog später noch einmal spielen kannst, ist nicht sicher – also gleich beim ersten Mal Erster werden."
+   ],
+   "w": "Prolog",
+   "api": "FinalExamFirstPlace",
+   "p": 71.2,
+   "miss": true
+  },
+  {
+   "id": "a43",
+   "n": 43,
+   "c": "story",
+   "de": "Gib dein Herz!",
+   "en": "Dedicate Your Heart!",
+   "d": "Einmal im Kampf sterben.",
+   "how": [
+    "Lass dich in einer Mission einfach von einem Titanen packen und fressen. Dann kommt der Erfolg.",
+    "Am besten in einer leichten, kurzen Mission, damit du nicht viel Fortschritt verlierst."
+   ],
+   "w": "Jederzeit",
+   "api": "PlayerDied",
+   "p": 62.1
+  },
+  {
+   "id": "a13",
+   "n": 13,
+   "c": "welt",
+   "de": "Aufruf zum Krieg",
+   "en": "The Call to War",
+   "d": "In einer Außenwelt-Spezialmission in Höchstform kommen.",
+   "how": [
+    "In den Spezialmissionen außerhalb der Mauern gibt es eine Anzeige für die Kampfmoral.",
+    "Besiege Titanen schnell hintereinander und pass auf, dass keine Kameraden sterben. Ist die Anzeige voll, kommst du in Höchstform und der Erfolg ist da."
+   ],
+   "w": "Außenwelt",
+   "api": "FirstFeverState",
+   "p": 48.6
+  },
+  {
+   "id": "a14",
+   "n": 14,
+   "c": "welt",
+   "de": "Dein Wille gibt mir Kraft",
+   "en": "Your Will Gives Me Strength",
+   "d": "Veteranenausrüstung erhalten.",
+   "how": [
+    "Kommt in der Außenwelt, kurz nachdem ihr das Schloss vor Trost erobert habt.",
+    "Halte auf der Karte nach Ausrüstung mit Stern Ausschau, zum Beispiel bei Trost, Shiganshina und im Wald der Riesenbäume."
+   ],
+   "w": "Außenwelt",
+   "api": "FirstVeteranArtifact",
+   "p": 63.6
+  },
+  {
+   "id": "a15",
+   "n": 15,
+   "c": "welt",
+   "de": "Die Welt außerhalb der Mauern",
+   "en": "World Outside The Walls",
+   "d": "Alle Basen in der Außenwelt freischalten.",
+   "how": [
+    "Erledige in jeder Gegend außerhalb der Mauern die Erkundungsaufgaben, bis die Meldung kommt, dass die Basis steht.",
+    "Normale Aussichtspunkte zählen nicht – es müssen richtige Basen sein.",
+    "Basen helfen auch bei anderen Erfolgen: Dort kannst du Materialien sicher abgeben."
+   ],
+   "w": "Außenwelt",
+   "api": "AllExteriorCampUnlocked",
+   "p": 18.4
+  },
+  {
+   "id": "a17",
+   "n": 17,
+   "c": "welt",
+   "de": "Kein Wandel ohne Opfer",
+   "en": "Cannot Change Without Sacrifice",
+   "d": "1.000 Materialien von jenseits der Mauern zurückbringen.",
+   "how": [
+    "Sammle unterwegs Materialien auf. Gezählt werden sie erst, wenn du sie durch ein äußeres Tor oder in einer fertigen Basis sicher zurückbringst.",
+    "Kommt meist von selbst, wenn du die Außenwelt gründlich erkundest."
+   ],
+   "x": [
+    "Wenn du eine Mission abbrichst, ist die Beute weg und zählt nicht."
+   ],
+   "w": "Außenwelt",
+   "api": "MaterialsReturnedTotal",
+   "p": 39.3
+  },
+  {
+   "id": "a18",
+   "n": 18,
+   "c": "welt",
+   "de": "Lern’s einfach",
+   "en": "Just Learn It",
+   "d": "Alle Notizen einsammeln, die außerhalb der Mauern liegen.",
+   "how": [
+    "Die Notizen sind Tagebücher und Aufzeichnungen gefallener Soldaten in den Gegenden außerhalb der Mauern.",
+    "Aufheben reicht, du musst sie nicht abgeben.",
+    "Jede Gegend hat einen eigenen Zähler. Schau nach jedem Ausflug in der Sammlung nach, wo noch welche fehlen.",
+    "Wenn du nicht weiterkommst, hilft ein YouTube-Video mit allen Fundorten pro Gegend."
+   ],
+   "x": [
+    "Kapitel 9 ist ein Punkt ohne Rückkehr. Erledige das vorher und leg vor Kapitel 9 einen extra Speicherstand an."
+   ],
+   "w": "Vor Kapitel 9",
+   "api": "AllMemoCollected",
+   "p": 4.0,
+   "miss": true
+  },
+  {
+   "id": "a19",
+   "n": 19,
+   "c": "welt",
+   "de": "Kämpfe für den Sieg",
+   "en": "Fight To Win",
+   "d": "Alle Prioritätsziele besiegen.",
+   "how": [
+    "Prioritätsziele sind besonders starke Titanen mit Namen, die einzeln in der Außenwelt und in Nebenmissionen auftauchen.",
+    "Am Auftragsbrett im Hauptquartier siehst du, welche es gibt und welche du schon besiegt hast.",
+    "Rüste vorher deine Klingen auf und nimm deinen Trupp mit."
+   ],
+   "x": [
+    "Alle Prioritätsziele müssen vor Kapitel 9 besiegt sein. Danach kommst du laut Guides nicht mehr an alle heran."
+   ],
+   "w": "Vor Kapitel 9",
+   "api": "AllBossDefeated",
+   "p": 4.0,
+   "miss": true
+  },
+  {
+   "id": "a20",
+   "n": 20,
+   "c": "welt",
+   "de": "Göttin sein – gar nicht so übel",
+   "en": "Being A Goddess Isn't All Bad",
+   "d": "Alle verlorenen Gegenstände zurückbringen.",
+   "how": [
+    "Verlorene Gegenstände liegen in den fünf Gegenden außerhalb der Mauern.",
+    "Aufheben reicht nicht: Bring jeden Gegenstand zurück ins Lager und gib ihn der Person, der er gehört.",
+    "Ein YouTube-Video mit allen Fundorten pro Gegend spart viel Suchen."
+   ],
+   "x": [
+    "Kapitel 9 ist ein Punkt ohne Rückkehr. Erledige das vorher und leg vor Kapitel 9 einen extra Speicherstand an."
+   ],
+   "w": "Vor Kapitel 9",
+   "api": "AllSearchItemsDelivered",
+   "p": 7.2,
+   "miss": true
+  },
+  {
+   "id": "a21",
+   "n": 21,
+   "c": "hq",
+   "de": "Furchtlos",
+   "en": "No Fear",
+   "d": "Die Beziehung zu mindestens einem Verbündeten auf die höchste Stufe bringen.",
+   "how": [
+    "Such dir früh eine Figur aus, die lange im Spiel bleibt, und kümmere dich vor allem um sie.",
+    "Rede bei jeder Gelegenheit mit ihr, wähle passende Antworten, mach ihre Aufgaben und schenke ihr Geschenke.",
+    "Die Gelegenheiten zum Reden und Schenken sind begrenzt. Darum gleich am Anfang damit anfangen."
+   ],
+   "x": [
+    "Wer zu spät anfängt, schafft die höchste Stufe vielleicht nicht mehr rechtzeitig. Manche Kampfkünste hängen auch an Beziehungsaufgaben."
+   ],
+   "w": "Früh anfangen",
+   "api": "MaxBondWithAlly",
+   "p": 14.8
+  },
+  {
+   "id": "a22",
+   "n": 22,
+   "c": "hq",
+   "de": "Du hast Fragen?",
+   "en": "You Wanted To Ask?",
+   "d": "Ein unterhaltsames Gespräch in deinem Zimmer führen.",
+   "how": [
+    "Nach Kapitel 2 besuchen dich Verbündete in deinem Zimmer.",
+    "Wähle dort die lockeren, lustigen Antworten. Sind die Antworten richtig, wird das Gespräch unterhaltsam und der Erfolg kommt.",
+    "Klappt es nicht, beim nächsten Besuch andere Antworten probieren."
+   ],
+   "w": "Ab Kapitel 2",
+   "api": "MaxRoomConversation",
+   "p": 28.3
+  },
+  {
+   "id": "a23",
+   "n": 23,
+   "c": "hq",
+   "de": "Die Pflicht eines Soldaten",
+   "en": "A Soldier's Responsibility",
+   "d": "Eine Anfrage erledigen.",
+   "how": [
+    "Im Hauptquartier haben Leute mit einem Symbol über dem Kopf eine Anfrage für dich.",
+    "Nimm eine an und erledige sie beim nächsten Ausflug. Kommt fast von selbst."
+   ],
+   "w": "Früh im Spiel",
+   "api": "FirstSubQuestCleared",
+   "p": 57.8
+  },
+  {
+   "id": "a24",
+   "n": 24,
+   "c": "hq",
+   "de": "Jenseits der Mauern des Herzens",
+   "en": "Beyond The Walls Of The Heart",
+   "d": "Jemandem eine Sorge nehmen.",
+   "how": [
+    "Freunde dich mit einer Figur an, bis sie dir ihre Sorge erzählt, und schließe ihre persönliche Aufgabe ab.",
+    "Kommt meist schon früh im Spiel."
+   ],
+   "w": "Früh im Spiel",
+   "api": "FirstCharacterQuestCleared",
+   "p": 69.7
+  },
+  {
+   "id": "a25",
+   "n": 25,
+   "c": "hq",
+   "de": "So lecker!",
+   "en": "So Good!",
+   "d": "Jedes Gericht auf der Kantinenkarte essen.",
+   "how": [
+    "Die Kantine im Hauptquartier öffnet in Kapitel 2.",
+    "Neue Gerichte kommen nach und nach dazu, wenn du die Versorgungsgruppe ausbaust. Für viele brauchst du bestimmte Zutaten aus der Außenwelt.",
+    "Geh nach jeder großen Mission in die Kantine und iss jedes Gericht, das du noch nicht hattest. Am besten merkst du dir hier, welche du schon gegessen hast."
+   ],
+   "x": [
+    "Einer der seltensten Erfolge. Früh anfangen, sonst fehlen am Ende Gerichte und Zutaten."
+   ],
+   "w": "Ab Kapitel 2",
+   "api": "AllMenuCompleted",
+   "p": 0.9
+  },
+  {
+   "id": "a26",
+   "n": 26,
+   "c": "hq",
+   "de": "Echter Salut",
+   "en": "Real Salute",
+   "d": "30 Soldaten, die du selbst angeworben hast, dem Kundschaftertrupp zuweisen.",
+   "how": [
+    "Wirb Soldaten unterwegs oder im Lager an und teile sie einer Abteilung im Kundschaftertrupp zu.",
+    "Soldaten, die durch die Geschichte von selbst dazukommen, zählen nicht."
+   ],
+   "w": "Ab Kapitel 2",
+   "api": "RecruitedSoldiersCount",
+   "p": 24.9,
+   "z": 30
+  },
+  {
+   "id": "a27",
+   "n": 27,
+   "c": "hq",
+   "de": "Für den Abteilungsführer",
+   "en": "For The Section Commander",
+   "d": "Eine Rolle im Kundschaftertrupp auf die höchste Stufe bringen.",
+   "how": [
+    "Lass zwischen den Ausflügen immer das Training des Trupps laufen.",
+    "Konzentriere dich auf eine Rolle, bis sie ganz oben ist."
+   ],
+   "w": "Nebenbei",
+   "api": "SquadRoleMaxLevel",
+   "p": 4.1
+  },
+  {
+   "id": "a28",
+   "n": 28,
+   "c": "hq",
+   "de": "Entwicklung abgeschlossen",
+   "en": "Development Complete",
+   "d": "Alle Entwicklungen des Kundschaftertrupps abschließen.",
+   "how": [
+    "Lass zwischen den Ausflügen immer Trainings und Entwicklungen laufen, damit jede Abteilung nach und nach voll wird.",
+    "Das braucht viel Zeit und Geld – darum früh anfangen und nie leerlaufen lassen."
+   ],
+   "w": "Nebenbei",
+   "api": "AllSquadPlansDone",
+   "p": 1.3
+  },
+  {
+   "id": "a32",
+   "n": 32,
+   "c": "hq",
+   "de": "Besser als Reeves",
+   "en": "Outdo Reeves",
+   "d": "Insgesamt mehr als 300.000 Geldmittel bekommen.",
+   "how": [
+    "Es zählt alles, was du insgesamt verdienst. Ausgeben bremst dich also nicht.",
+    "Handelsmaterialien verkaufen bringt zusätzlich Geld."
+   ],
+   "w": "Nebenbei",
+   "api": "FundsExceededCount",
+   "p": 44.5
+  },
+  {
+   "id": "a29",
+   "n": 29,
+   "c": "ausr",
+   "de": "Technik in der Praxis",
+   "en": "Technique In Practice",
+   "d": "Ein Ausrüstungsteil herstellen.",
+   "how": [
+    "Stell an der Werkbank im Hauptquartier ein beliebiges Teil her. Die Werkbank kommt in Kapitel 2."
+   ],
+   "w": "Kapitel 2",
+   "api": "FirstGearPartMade",
+   "p": 69.8
+  },
+  {
+   "id": "a30",
+   "n": 30,
+   "c": "ausr",
+   "de": "Meisterhafte Technik",
+   "en": "Mastered Technique",
+   "d": "80 verschiedene Teile herstellen.",
+   "how": [
+    "Es müssen 80 verschiedene Teile sein, nicht 80 Stück vom gleichen.",
+    "Stell jedes neue Rezept an der Werkbank her, sobald du die Materialien hast.",
+    "Viele Rezepte kommen erst spät – der Rest geht gut nach dem Abspann."
+   ],
+   "w": "Nebenbei",
+   "api": "GearPartsMadeCount",
+   "p": 5.0,
+   "z": 80
+  },
+  {
+   "id": "a31",
+   "n": 31,
+   "c": "ausr",
+   "de": "Ultimative Technik",
+   "en": "Ultimate Technical Skill",
+   "d": "Ein Teil auf Stufe 50 verbessern.",
+   "how": [
+    "Baue die Technikgruppe aus, damit die Werkbank höhere Stufen erlaubt.",
+    "Heb dir die besten Materialien für ein einziges Hauptteil auf und verbessere nur das."
+   ],
+   "w": "Nebenbei",
+   "api": "GearPartMaxLevel",
+   "p": 22.4
+  },
+  {
+   "id": "a16",
+   "n": 16,
+   "c": "kampf",
+   "de": "Es ist noch nicht vorbei",
+   "en": "It's Not Over Yet",
+   "d": "30 Mal Soldaten retten, die um Hilfe gerufen haben.",
+   "how": [
+    "Wenn in der Außenwelt rotes Rauchsignal aufsteigt, ruft jemand um Hilfe. Flieg hin, besiege die Titanen in der Nähe und schließe die Rettung ab.",
+    "Es zählen die beantworteten Rauchsignale – ein Signal kann mehrere Soldaten haben."
+   ],
+   "w": "Außenwelt",
+   "api": "EmergencyQuestCleared",
+   "p": 11.0,
+   "z": 30
+  },
+  {
+   "id": "a33",
+   "n": 33,
+   "c": "kampf",
+   "de": "Grausame Welt",
+   "en": "Cruel World",
+   "d": "Alle Motivationen meistern.",
+   "how": [
+    "Motivationen sind die Fähigkeiten in den drei Fertigkeitsbäumen.",
+    "Schalte zwischen den Missionen im Lager immer neue Punkte frei, bis alle drei Bäume voll sind."
+   ],
+   "w": "Nebenbei",
+   "api": "AllLifeNodesUnlocked",
+   "p": 4.1
+  },
+  {
+   "id": "a34",
+   "n": 34,
+   "c": "kampf",
+   "de": "Bis zum Letzten",
+   "en": "Every Last One",
+   "d": "Alle Kampfkünste erlernen.",
+   "how": [
+    "Neue Kampfkünste kommen mit deinem Soldatenrang und durch bestimmte Aufgaben.",
+    "Einige gibt es nur über Beziehungsaufgaben mit Verbündeten. Darum früh mit den Beziehungen anfangen."
+   ],
+   "w": "Nebenbei",
+   "api": "AllCombatArtsLearned",
+   "p": 4.4
+  },
+  {
+   "id": "a35",
+   "n": 35,
+   "c": "kampf",
+   "de": "Katastrophe verhindert",
+   "en": "Disaster Averted",
+   "d": "Mindestens 50 Mal Soldaten retten.",
+   "how": [
+    "Zählt alle Rettungen: rote Rauchsignale und auch Kameraden, die du aus dem Griff eines Titanen befreist.",
+    "Einer der seltensten Erfolge (unter 1 % auf Steam). Fang früh an und nutze jede Gelegenheit."
+   ],
+   "w": "Außenwelt",
+   "api": "AllyRescueCount",
+   "p": 0.8,
+   "z": 50
+  },
+  {
+   "id": "a36",
+   "n": 36,
+   "c": "kampf",
+   "de": "Ich bin richtig stark!",
+   "en": "I’m Really Strong!",
+   "d": "Kampfkünste über 300 Mal einsetzen.",
+   "how": [
+    "Rüste gleich zwei Kampfkünste aus und setz sie jedes Mal ein, wenn die Anzeige voll ist."
+   ],
+   "w": "Beim Spielen",
+   "api": "CombatArtsUsedCount",
+   "p": 24.0
+  },
+  {
+   "id": "a37",
+   "n": 37,
+   "c": "kampf",
+   "de": "Was jetzt ...?",
+   "en": "What To Do Now...?",
+   "d": "10 Titanen mit Hinterhalten besiegen.",
+   "how": [
+    "Schleich dich von hinten oder von einem Dach an einen Titanen, der dich noch nicht bemerkt hat, und greif ihn an.",
+    "Am leichtesten bei normalen Titanen, die herumlaufen."
+   ],
+   "w": "Beim Spielen",
+   "api": "SurpriseAttackCount",
+   "p": 29.8,
+   "z": 10
+  },
+  {
+   "id": "a38",
+   "n": 38,
+   "c": "kampf",
+   "de": "Vernichtet sie alle",
+   "en": "Exterminate Them All",
+   "d": "100 Titanen besiegen.",
+   "how": [
+    "Kommt beim normalen Durchspielen von selbst."
+   ],
+   "w": "Beim Spielen",
+   "api": "Titan100Defeated",
+   "p": 65.5
+  },
+  {
+   "id": "a39",
+   "n": 39,
+   "c": "kampf",
+   "de": "Die Titanen werden fallen",
+   "en": "Titans Will Fall",
+   "d": "1.000 Titanen besiegen.",
+   "how": [
+    "Nicht extra farmen am Anfang. Erledige zuerst die Geschichte, Prioritätsziele, Basen und Sammelsachen.",
+    "Den Rest holst du nach dem Abspann in Ausflügen oder im Pfade-Modus."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "Titan1000Defeated",
+   "p": 18.3
+  },
+  {
+   "id": "a40",
+   "n": 40,
+   "c": "kampf",
+   "de": "Sorry, ich bin ein Genie",
+   "en": "Sorry, I’m a Genius",
+   "d": "100 gegnerischen Angriffen ausweichen.",
+   "how": [
+    "Normales Herumfliegen zählt nicht. Du musst im richtigen Moment ausweichen, wenn ein Angriff aufblinkt oder rot angezeigt wird.",
+    "Auf der Tastatur ist Ausweichen laut Guide die Leertaste. Kommt mit der Zeit von selbst."
+   ],
+   "w": "Beim Spielen",
+   "api": "AttackEvadedCount",
+   "p": 44.5
+  },
+  {
+   "id": "a42",
+   "n": 42,
+   "c": "nach",
+   "de": "Du hast mir Leben geschenkt",
+   "en": "You Gave Me Life",
+   "d": "Einen besonderen Titanen in den Pfaden besiegen.",
+   "how": [
+    "Die Pfade öffnen sich erst, wenn du das letzte Kapitel geschafft hast.",
+    "Starte danach den Pfade-Modus (englisch „Traces of the Paths“) und besiege dort den besonderen Titanen."
+   ],
+   "w": "Nach dem Abspann",
+   "api": "FirstPathClear",
+   "p": 9.1
+  }
+ ]
+}
