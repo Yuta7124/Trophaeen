@@ -262,8 +262,15 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .tci{flex:1;display:flex;flex-direction:column;gap:6px}.tci b{font-size:18px;font-weight:900;line-height:1.15}.tci small{color:var(--mute);font-size:14px}
 .tci .bar{height:10px;background:var(--line)}.tci .btn{align-self:flex-start;min-height:40px}
 .tov0{color:var(--mute);text-align:center;padding:20px 0}
+#toq{display:block;width:100%;min-height:44px;font-size:16px;padding:0 16px;border:1.5px solid var(--line);border-radius:22px;background:var(--card);margin:0 0 14px}
+.tcl{flex-direction:column;align-items:stretch;gap:10px;cursor:default}.tcl.top{border-color:var(--pink)}
+.tcb{display:flex;gap:14px;align-items:flex-start;width:100%;padding:0;border:0;background:none;text-align:left;cursor:pointer}
+.tth{position:relative}.tpn{position:absolute;top:4px;left:4px;min-width:26px;height:26px;padding:0 6px;border-radius:13px;background:var(--pink);color:#fff;font-size:15px;font-weight:900;display:grid;place-items:center;box-shadow:0 2px 6px rgb(0 0 0/.4)}
+.tpr{display:flex;align-items:center;gap:8px;font-size:14px;font-weight:700;color:var(--mute)}
+.tpr select{min-height:40px;min-width:76px;padding:0 10px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);font-size:16px;font-weight:700}
+.tcl.top .tpr select{border-color:var(--pink);color:var(--pink)}
 </style>
-<section id="tov" hidden></section>
+<section id="tov" hidden><input id="toq" type="search" placeholder="Spiel suchen …" aria-label="Spiel suchen" autocomplete="off"><div id="tovl"></div><p class="tov0" id="toqn" hidden>Kein Spiel gefunden.</p></section>
 <section id="stat" hidden></section>
 <div id="tlv">
 <section class="tips road" id="roadsec"><details open><summary id="roadsum">Fahrplan</summary><ol id="road"></ol></details></section>
@@ -954,15 +961,39 @@ function showList(id){
   document.title=G.title;el("title").textContent=G.title;el("sub").textContent=G.sub||"";
   T.forEach(t=>tpatch(t.id));tstats();tfilt();
 }
-// Übersicht: erst die Spiele mit Liste, dann die angefragten ohne Liste.
-const thumb=(g,name)=>`<span class="tth">${g?.img?`<img src="${esc(g.img)}" alt="">`:esc(g?.name||name)}</span>`;
+// Übersicht: erst die Spiele mit Platz (1 ganz oben), dann die fast fertigen, ganz fertige unten; danach die angefragten ohne Liste.
+// Der Platz liegt wie die Wünsche als _prio_<liste> bei den Trophäen, damit die Firebase-Regeln gleich bleiben.
+const prio=id=>+P._prio?.[id]?.n||0;
+const thumb=(g,name,k)=>`<span class="tth">${g?.img?`<img src="${esc(g.img)}" alt="">`:esc(g?.name||name)}${k?`<span class="tpn" aria-hidden="true">${k}</span>`:""}</span>`;
 function tov(){
-  const own=games.filter(g=>g.owned),ls=LISTS.filter(l=>TRO[l.id]),p=ls.map(l=>prog(l.id));
+  const own=games.filter(g=>g.owned),ls=LISTS.filter(l=>TRO[l.id]);
   document.title="Trophäen";el("title").textContent="Trophäen";el("sub").textContent=`${ls.length} ${ls.length===1?"Spiel":"Spiele"} mit Trophäenliste`;
-  const cards=ls.map((l,i)=>{const g=own.find(x=>listFor(x)===l.id);return `<button type="button" class="tc" data-go="${l.id}">${thumb(g,l.name)}<span class="tci"><b>${esc(g?.name||l.name)}</b><small>${esc(TRO[l.id].title)}</small><span class="bar"><i style="width:${p[i].t?p[i].d/p[i].t*100:0}%"></i></span><span>${p[i].d} von ${p[i].t} geschafft</span></span></button>`}).join("");
-  const miss=sorted(own.filter(g=>wished(g)&&!listFor(g))).map(g=>`<div class="tc miss">${thumb(g)}<span class="tci"><b>${esc(g.name)}</b><small>${esc(g.plat)} · Liste fehlt noch</small><span class="hint">Claude sucht dir die Trophäen mit Anleitungen online raus. Kopier den Text und schick ihn im Chat.</span><button type="button" class="btn" data-ask="${esc(g.id)}">Text kopieren</button></span></div>`).join("");
-  el("tov").innerHTML=(cards?`<div class="tog">${cards}</div>`:"")+(miss?`<h2>Noch ohne Liste</h2><div class="tog">${miss}</div>`:"")+(loaded&&!miss?`<p class="tov0">Weitere Spiele kommen hierher, wenn du in der Bibliothek beim Spiel „Unter Trophäen anzeigen“ anhakst.</p>`:"");
+  const it=ls.map(l=>{const g=own.find(x=>listFor(x)===l.id),p=prog(l.id);return{l,g,p,r:prio(l.id),f:p.t?p.d/p.t:0,nm:g?.name||l.name}});
+  it.sort((a,b)=>(a.r||1e9)-(b.r||1e9)||(a.f===1)-(b.f===1)||b.f-a.f||(a.p.t-a.p.d)-(b.p.t-b.p.d)||a.nm.localeCompare(b.nm,"de"));
+  let n=0;it.forEach(x=>x.k=x.r?++n:0);
+  const opts=x=>`<option value="0">–</option>`+Array.from({length:n+(x.k?0:1)},(_,i)=>`<option value="${i+1}"${x.k===i+1?" selected":""}>${i+1}</option>`).join("");
+  const cards=it.map(x=>`<div class="tc tcl${x.k?" top":""}" data-q="${esc(nrm(x.nm+" "+x.l.name+" "+TRO[x.l.id].title))}"><button type="button" class="tcb" data-go="${x.l.id}">${thumb(x.g,x.l.name,x.k)}<span class="tci"><b>${esc(x.nm)}</b><small>${esc(TRO[x.l.id].title)}</small><span class="bar"><i style="width:${x.f*100}%"></i></span><span>${x.p.d} von ${x.p.t} geschafft · ${Math.round(x.f*100)} %</span></span></button><label class="tpr">Platz<select data-prio="${x.l.id}" aria-label="Platz für ${esc(x.nm)}">${opts(x)}</select></label></div>`).join("");
+  const miss=sorted(own.filter(g=>wished(g)&&!listFor(g))).map(g=>`<div class="tc miss" data-q="${esc(nrm(g.name))}">${thumb(g)}<span class="tci"><b>${esc(g.name)}</b><small>${esc(g.plat)} · Liste fehlt noch</small><span class="hint">Claude sucht dir die Trophäen mit Anleitungen online raus. Kopier den Text und schick ihn im Chat.</span><button type="button" class="btn" data-ask="${esc(g.id)}">Text kopieren</button></span></div>`).join("");
+  const fp=document.activeElement?.dataset?.prio;
+  el("tovl").innerHTML=(cards?`<div class="tog">${cards}</div>`:"")+(miss?`<div id="tmw"><h2>Noch ohne Liste</h2><div class="tog">${miss}</div></div>`:"")+(loaded&&!miss?`<p class="tov0">Weitere Spiele kommen hierher, wenn du in der Bibliothek beim Spiel „Unter Trophäen anzeigen“ anhakst.</p>`:"");
+  if(fp)el("tovl").querySelector(`[data-prio="${fp}"]`)?.focus();
+  tovf();
 }
+function tovf(){
+  const q=nrm(el("toq").value).trim();let any=0;
+  el("tovl").querySelectorAll(".tc").forEach(c=>{const ok=!q||c.dataset.q.includes(q);c.hidden=!ok;if(ok)any=1});
+  const w=el("tmw");if(w)w.hidden=!w.querySelector(".tc:not([hidden])");
+  el("toqn").hidden=!q||!!any;
+}
+// Platz setzen: einreihen, die anderen rutschen nach, dann wieder lückenlos 1, 2, 3 …
+function setPrio(id,k){
+  const pr=P._prio??={},ord=LISTS.filter(l=>TRO[l.id]&&prio(l.id)&&l.id!==id).sort((a,b)=>prio(a.id)-prio(b.id)).map(l=>l.id);
+  if(k)ord.splice(Math.min(k,ord.length+1)-1,0,id);else if(pr[id]){delete pr[id];tcol?.doc("_prio_"+id).delete().catch(()=>{})}
+  ord.forEach((x,i)=>{if(prio(x)!==i+1){pr[x]={d:false,n:String(i+1)};tcol?.doc("_prio_"+x).set({g:"_prio",d:false,n:String(i+1)}).catch(()=>{})}});
+  tov();
+}
+el("toq").addEventListener("input",tovf);
+el("tov").addEventListener("change",e=>{const x=e.target.closest("[data-prio]");if(x)setPrio(x.dataset.prio,+x.value)});
 el("tov").addEventListener("click",async e=>{
   const b=e.target.closest("[data-ask]"),g=b&&games.find(x=>x.id===b.dataset.ask);if(!g)return;
   try{await navigator.clipboard.writeText(`Such mir bitte die Trophäenliste für „${g.name}“ (${g.plat}) raus und trag sie in meine Trophäen-App ein.`);b.textContent="Kopiert – jetzt im Chat einfügen"}catch{b.textContent="Kopieren ging nicht"}
