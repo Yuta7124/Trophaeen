@@ -197,6 +197,21 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 .sgr{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:10px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
 .sgr small{grid-column:1;color:var(--mute)}.sgr em{grid-row:1/3;grid-column:2;align-self:center;font:900 18px/1 Archivo,sans-serif;font-style:normal;color:var(--pinkt);font-variant-numeric:tabular-nums}
 .st0{color:var(--mute);margin:2px 4px}
+.calw{display:flex;flex-direction:column;gap:12px;padding:14px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.cyr{display:flex;align-items:center;justify-content:center;gap:14px}.cyr b{font:900 22px/1 Archivo,sans-serif;font-variant-numeric:tabular-nums}
+.cyr button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font:800 22px/1 Archivo,sans-serif;cursor:pointer}.cyr button:disabled{opacity:.3;cursor:default}
+.ckp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.ckp div{display:flex;flex-direction:column;gap:2px;padding:8px 10px;border-radius:12px;background:var(--bg)}
+.ckp b{font:900 20px/1.1 Archivo,sans-serif;font-variant-numeric:tabular-nums}.ckp small{color:var(--mute);font-weight:700;font-size:12px}
+@media(max-width:520px){.ckp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 12px}@media(min-width:560px){.cal{grid-template-columns:repeat(4,minmax(0,1fr))}}@media(min-width:820px){.cal{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.mo>b{display:block;font-size:13px;font-weight:800;margin:0 0 4px 1px}
+.mg{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px}
+.mg>*{aspect-ratio:1;border-radius:3px;background:var(--line);border:0;padding:0;min-width:0}.mg>.e{background:none}
+.mg .l1{background:color-mix(in srgb,var(--teal) 42%,var(--card))}.mg .l2{background:color-mix(in srgb,var(--teal) 62%,var(--card))}.mg .l3{background:color-mix(in srgb,var(--teal) 84%,var(--card))}.mg .l4{background:var(--teal)}
+.mg button{cursor:pointer}.mg .td{box-shadow:inset 0 0 0 1.5px var(--ink)}.mg .on{outline:2.5px solid var(--ink);outline-offset:1px;position:relative;z-index:1}
+.clg{display:flex;align-items:center;justify-content:flex-end;gap:3px;color:var(--mute);font-size:12px;font-weight:700}.clg i{width:12px;height:12px;border-radius:3px;background:var(--line)}.clg i.l1,.clg i.l2,.clg i.l3,.clg i.l4{background:none}
+.clg .l1{background:color-mix(in srgb,var(--teal) 42%,var(--card))!important}.clg .l2{background:color-mix(in srgb,var(--teal) 62%,var(--card))!important}.clg .l3{background:color-mix(in srgb,var(--teal) 84%,var(--card))!important}.clg .l4{background:var(--teal)!important}
+.cdy h3{font-size:16px;font-weight:800;margin:0 2px 8px}
 .tips{max-width:860px;margin:14px auto 0;padding:0 12px}
 .tips details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:2px 14px}
 .tips summary{min-height:44px;display:flex;align-items:center;font-weight:800;cursor:pointer}
@@ -1022,18 +1037,64 @@ function steamSync(){
 }
 
 /* ---- Statistik ---- */
+// Alle abgehakten Erfolge mit Zeitpunkt (Steam liefert ihn; selbst abgehakte nur auf diesem Gerät, siehe WANN).
+const gotAll=()=>{const r=[];for(const l of LISTS)if(TRO[l.id])for(const t of TRO[l.id].trophies)if(P[l.id]?.[t.id]?.d)r.push({l,t,w:WANN[l.id+"_"+t.id]});return r};
+
+/* ---- Erfolgs-Kalender: ein Feld je Tag, je mehr Erfolge, desto kräftiger ---- */
+let CALY=null,CALD=null;
+const dkey=ts=>{const d=new Date(ts);return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const dnext=k=>{const[y,m,d]=k.split("-").map(Number);return dkey(new Date(y,m-1,d+1))};
+const lvl=n=>!n?"":n<2?"l1":n<4?"l2":n<7?"l3":"l4";
+function calData(){
+  const by={};for(const x of gotAll())if(x.w)(by[dkey(x.w)]??=[]).push(x);
+  const ks=Object.keys(by).sort();let best=0,run=0,prev=null,bd=null;
+  for(const k of ks){run=prev&&dnext(prev)===k?run+1:1;prev=k;if(run>best)best=run;if(!bd||by[k].length>by[bd].length)bd=k}
+  const today=dkey(Date.now()),yest=dkey(Date.now()-864e5);let cur=0;
+  if(prev===today||prev===yest){cur=1;for(let i=ks.length-1;i>0&&dnext(ks[i-1])===ks[i];i--)cur++}
+  return{by,ks,best,cur,bd,today};
+}
+const dlong=k=>{const[y,m,d]=k.split("-").map(Number);return new Date(y,m-1,d).toLocaleDateString("de-DE",{weekday:"short",day:"numeric",month:"long",year:"numeric"})};
+function calHtml(){
+  const C=calData(),now=new Date().getFullYear(),y0=C.ks.length?+C.ks[0].slice(0,4):now;
+  CALY??=now;CALY=Math.min(now,Math.max(y0,CALY));
+  const yk=C.ks.filter(k=>k.startsWith(CALY+"-"));
+  if(!CALD||!C.by[CALD]||!CALD.startsWith(CALY+"-"))CALD=yk.at(-1)||null;
+  const sum=yk.reduce((a,k)=>a+C.by[k].length,0),n=(v,a,b)=>v+" "+(v===1?a:b);
+  let mon="";
+  for(let m=0;m<12;m++){
+    const off=(new Date(CALY,m,1).getDay()+6)%7,len=new Date(CALY,m+1,0).getDate();let c="<i class='e'></i>".repeat(off);
+    for(let d=1;d<=len;d++){const k=CALY+"-"+String(m+1).padStart(2,"0")+"-"+String(d).padStart(2,"0"),v=C.by[k]?.length||0,cl=[lvl(v),k===C.today?"td":"",k===CALD?"on":""].filter(Boolean).join(" ");
+      c+=v?`<button type="button" class="${cl}" data-day="${k}" title="${dlong(k)}: ${n(v,"Erfolg","Erfolge")}" aria-label="${dlong(k)}: ${n(v,"Erfolg","Erfolge")}"${k===CALD?' aria-pressed="true"':""}></button>`:`<i class="${cl}"></i>`}
+    mon+=`<div class="mo"><b>${new Date(CALY,m,1).toLocaleDateString("de-DE",{month:"short"})}</b><div class="mg">${c}</div></div>`;
+  }
+  const day=CALD?C.by[CALD].slice().sort((a,b)=>a.w-b.w):[];
+  return `<div class="cyr"><button type="button" data-cy="-1" aria-label="Jahr davor"${CALY<=y0?" disabled":""}>‹</button><b>${CALY}</b><button type="button" data-cy="1" aria-label="Nächstes Jahr"${CALY>=now?" disabled":""}>›</button></div>`
+    +`<div class="ckp"><div><b>${sum}</b><small>Erfolge ${CALY}</small></div><div><b>${yk.length}</b><small>aktive Tage ${CALY}</small></div><div><b>${n(C.best,"Tag","Tage")}</b><small>längste Serie</small></div><div><b>${n(C.cur,"Tag","Tage")}</b><small>aktuelle Serie</small></div></div>`
+    +(C.bd?`<p class="st0">Dein bester Tag: <b>${dlong(C.bd)}</b> mit ${n(C.by[C.bd].length,"Erfolg","Erfolgen")}.</p>`:"")
+    +`<div class="cal">${mon}</div><div class="clg" aria-hidden="true">weniger <i></i><i class="l1"></i><i class="l2"></i><i class="l3"></i><i class="l4"></i> mehr</div>`
+    +(CALD?`<div class="cdy" aria-live="polite"><h3>${dlong(CALD)} – ${n(day.length,"Erfolg","Erfolge")}</h3><div class="sgl">${day.map(x=>`<div class="sgr"><b>${esc(x.t.de)}</b><small>${esc(TRO[x.l.id].title)}</small><em>${new Date(x.w).toLocaleTimeString("de-DE",{hour:"2-digit",minute:"2-digit"})}</em></div>`).join("")}</div></div>`
+      :`<p class="st0">${CALY===now?"Dieses Jahr hast du noch keine Erfolge geholt – sobald Steam einen meldet oder du einen abhakst, wird der Tag hier farbig.":"In diesem Jahr gibt es keine Erfolge mit Datum."}</p>`);
+}
+el("stat").addEventListener("click",e=>{
+  const y=e.target.closest("[data-cy]"),d=e.target.closest("[data-day]");if(!y&&!d)return;
+  if(y){CALY+=+y.dataset.cy;CALD=null}else CALD=d.dataset.day;
+  const w=el("stat").querySelector(".calw");w.innerHTML=calHtml();
+  (d?w.querySelector(`[data-day="${CALD}"]`):w.querySelector(`[data-cy="${y.dataset.cy}"]:not(:disabled)`)||w.querySelector(".cyr b"))?.focus?.();
+});
+
 function stat(){
   document.title="Statistik";el("title").textContent="Statistik";
   const ls=LISTS.filter(l=>TRO[l.id]),own=games.filter(g=>g.owned),fulls=own.filter(full);
   const pr=ls.map(l=>({l,g:own.find(x=>listFor(x)===l.id),...prog(l.id)})).sort((a,b)=>b.d/b.t-a.d/a.t||b.d-a.d);
   const D=pr.reduce((a,x)=>a+x.d,0),N=pr.reduce((a,x)=>a+x.t,0);
-  const got=[];for(const l of ls)for(const t of TRO[l.id].trophies)if(P[l.id]?.[t.id]?.d)got.push({l,t,w:WANN[l.id+"_"+t.id]});
+  const got=gotAll();
   const rare=got.filter(x=>x.t.p!=null).sort((a,b)=>a.t.p-b.t.p).slice(0,5);
   const last=got.filter(x=>x.w).sort((a,b)=>b.w-a.w).slice(0,6);
   const nm=x=>esc(x.g?.name||x.l.name),pc=v=>String(v).replace(".",",");
   el("sub").textContent=STEAM?.t?"Steam zuletzt abgeglichen: "+new Date(STEAM.t*1000).toLocaleString("de-DE",{dateStyle:"short",timeStyle:"short"}):"Dein Fortschritt über alle Spiele";
   const row=x=>`<div class="sgr"><b>${esc(x.t.de)}</b><small>${esc(TRO[x.l.id].title)}</small>`;
   el("stat").innerHTML=`<div class="stl"><div class="gd"><b>${fulls.length}</b><small>Spiele auf 100 %</small></div><div><b>${D}</b><small>Erfolge geholt</small></div><div><b>${N-D}</b><small>noch offen</small></div></div>`
+    +`<h2>Dein Erfolgs-Kalender</h2><section class="calw" aria-label="Erfolgs-Kalender">${calHtml()}</section><p class="st0">Steam-Erfolge stehen hier mit ihrem echten Datum. Selbst abgehakte (z. B. PS5) zählen nur auf dem Gerät, auf dem du sie abgehakt hast.</p>`
     +`<h2>Fortschritt je Spiel</h2><div class="sgl">${pr.map(x=>`<button type="button" class="sg${x.t&&x.d===x.t?" full":""}" data-go="${x.l.id}"><b>${nm(x)}</b><span>${x.d} / ${x.t} · ${Math.round(x.t?x.d/x.t*100:0)} %</span><span class="bar"><i style="width:${x.t?x.d/x.t*100:0}%"></i></span></button>`).join("")}</div>`
     +`<h2>Deine seltensten Erfolge</h2>`+(rare.length?`<div class="sgl">${rare.map(x=>row(x)+`<em>${pc(x.t.p)} %</em></div>`).join("")}</div><p class="st0">So viele Steam-Spieler haben ihn auch.</p>`:`<p class="st0">Sobald du Steam-Erfolge abhakst, stehen hier die seltensten.</p>`)
     +`<h2>Zuletzt geholt</h2>`+(last.length?`<div class="sgl">${last.map(x=>row(x)+`<em>${new Date(x.w).toLocaleDateString("de-DE",{day:"numeric",month:"short"})}</em></div>`).join("")}</div>`:`<p class="st0">Hier landen die Erfolge, die du ab jetzt abhakst oder die Steam meldet.</p>`)
