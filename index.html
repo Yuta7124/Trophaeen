@@ -117,7 +117,7 @@ h1{font-weight:900;font-size:clamp(34px,8vw,50px);letter-spacing:-.01em;margin-b
 <button type="button" class="chip" data-f="next" aria-pressed="false">Als Nächstes <span class="n" data-c="next">0</span></button>
 <span id="cch" style="display:contents"></span><button type="button" class="chip add" data-rnew>+ Regal</button>
 </div>
-<span class="find"><input id="q" type="search" placeholder="Spiel suchen …" aria-label="Spiel suchen" autocomplete="off"><select id="pf" aria-label="Plattform"><option value="">Alle Plattformen</option><option>Steam</option><option>Epic Games</option><option>Switch</option><option>Switch 2</option><option>PS3</option><option>PS4</option><option>PS5</option><option>Xbox Series</option></select><button type="button" class="btn pri" id="add">+ Spiel</button></span>
+<span class="find"><input id="q" type="search" placeholder="Spiel suchen …" aria-label="Spiel suchen" autocomplete="off"><select id="pf" aria-label="Plattform"><option value="">Alle Plattformen</option><option>Steam</option><option>Epic Games</option><option>Switch</option><option>Switch 2</option><option>PS3</option><option>PS4</option><option>PS5</option><option>Xbox Series</option></select><button type="button" class="btn pri" id="add">+ Spiel</button><button type="button" class="btn" id="simp">Steam-Import</button></span>
 </div>
 <p class="note" id="note" role="status"></p>
 <div class="hmiss" id="hmiss" hidden></div>
@@ -391,6 +391,8 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 /* Info-Fenster einer Trophäe */
 #tdlg{max-width:640px}
 .tdw{padding:18px 18px 26px}
+.sil{max-height:min(46vh,420px);overflow:auto;margin:10px 0 16px;padding:8px 12px;border-radius:12px;background:var(--bg);display:grid;gap:4px;font-weight:600}.sil small{color:var(--mute);font-weight:700}
+#sdlg progress{width:100%;height:12px;accent-color:var(--pink)}
 .tdh{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
 .tdh h2{margin:6px 0 2px;font-size:24px;font-weight:900}
 #tden{color:var(--mute);font-size:14px}
@@ -443,6 +445,10 @@ fieldset{border:0;padding:0;margin:0;display:flex;flex-direction:column;gap:8px}
 </form>
 </dialog>
 
+<dialog id="sdlg" aria-labelledby="sdt"><div class="tdw">
+<div class="tdh"><h2 id="sdt">Steam-Spiele übernehmen</h2><button type="button" class="x" data-sclose aria-label="Schließen">×</button></div>
+<div id="sbody" aria-live="polite"></div>
+</div></dialog>
 <dialog id="hdlg" aria-labelledby="hdt"><div class="tdw">
 <div class="tdh"><h2 id="hdt">Steam-Helfer</h2><button type="button" class="x" data-hclose aria-label="Schließen">×</button></div>
 <p>Der Steam-Helfer ist ein kleines Programm auf deinem PC. Er sagt dieser Seite, welche Steam-Spiele installiert sind – sonst nichts.</p>
@@ -826,6 +832,8 @@ document.addEventListener('click',e=>{
   const re=e.target.closest('[data-redit],[data-rnew]');if(re)return openShelf(re.dataset.redit||null);
   if(e.target.closest('[data-helfer]'))return el('hdlg').showModal();
   if(e.target.closest('[data-hclose]'))return el('hdlg').close();
+  if(e.target.closest('[data-sclose]'))return el('sdlg').close();
+  if(e.target.closest('[data-sgo]'))return simpRun();
   if(e.target.closest('[data-rclose]'))return rd.close();
   if(e.target.closest('[data-flip]')&&!flying)return setSt(el('vwc').dataset.st==='back'?'closed':'back');
   const bk=e.target.closest('.bk');if(bk&&el('vwc').dataset.st==='open'){
@@ -878,6 +886,34 @@ del.addEventListener('click',()=>{
   if(!cur)return;if(!armed){armed=true;del.textContent='Wirklich löschen?';return}
   col.doc(cur.id).delete().catch(saveErr);wish(cur.id,false);dlg.close();
 });
+/* ---- Steam-Import: alle Steam-Spiele aus steam-bibliothek.json (von Claude erstellt) mit Cover ins Regal ---- */
+// Schon vorhanden ist ein Spiel, wenn der Name gleich ist oder seine Hülle zur selben Steam-App gehört.
+let SLIB=null,SNEU=[],sbusy=false;
+async function simpOpen(){
+  const b=el('sbody');el('sdlg').showModal();if(sbusy)return;
+  if(!col){b.innerHTML='<p>Bitte zuerst anmelden.</p>';return}
+  b.innerHTML='<p>Lade deine Steam-Liste …</p>';
+  try{SLIB??=await fetch('steam-bibliothek.json',{cache:'no-cache'}).then(r=>r.ok?r.json():Promise.reject())}catch{b.innerHTML='<p>Die Liste ließ sich nicht laden. Versuch es gleich nochmal.</p>';return}
+  const H=await HUE,have=new Set(games.map(g=>nrm(g.name))),apps=new Set(games.map(g=>H.find(e=>nameHit(e.match,g.name))?.app).filter(Boolean));
+  SNEU=SLIB.filter(x=>!have.has(nrm(x.n))&&!apps.has(x.a));
+  b.innerHTML=SNEU.length?`<p><b>${SNEU.length} von ${SLIB.length}</b> Steam-Spielen sind noch nicht in deiner Bibliothek. Sie kommen mit Cover ins Regal, die Hüllen sind schon fertig. Trophäen und Bewertung trägst du selbst ein.</p><div class="sil">${SNEU.map(x=>`<span>${esc(x.n)}</span>`).join('')}</div><button type="button" class="btn pri" data-sgo>Alle ${SNEU.length} übernehmen</button>`
+    :`<p>Alle ${SLIB.length} Steam-Spiele aus deiner Liste sind schon in der Bibliothek.</p>`;
+}
+async function simpRun(){
+  if(sbusy||!SNEU.length||!col)return;sbusy=true;
+  const b=el('sbody'),list=SNEU.slice(),rev=Object.fromEntries(CATS.map(([k])=>[k,0]));let n=0,nocov=0,fail=0;
+  b.innerHTML=`<p id="sst">0 von ${list.length} übernommen …</p><progress id="spr" max="${list.length}" value="0"></progress><p class="hint">Du kannst das Fenster offen lassen, bis alles fertig ist.</p>`;
+  const one=async x=>{
+    let img=null;try{img=await toCover(await fetch(x.c).then(r=>r.ok?r.blob():Promise.reject()))}catch{nocov++}
+    try{await col.doc().set({name:x.n,regal:null,img,plat:'Steam',owned:true,goal:'play',next:false,got:null,total:null,rev,fazit:'',sales:[],cur:null,updated:Date.now()})}catch{fail++}
+    n++;el('spr').value=n;el('sst').textContent=`${n} von ${list.length} übernommen …`;
+  };
+  for(let i=0;i<list.length;i+=4)await Promise.all(list.slice(i,i+4).map(one));
+  sbusy=false;SNEU=[];
+  b.innerHTML=`<p><b>Fertig:</b> ${list.length-fail} Spiele sind jetzt in deiner Bibliothek.${nocov?` Bei ${nocov} kam kein Cover – das kannst du über „Bearbeiten“ nachtragen.`:''}${fail?` ${fail} ließen sich nicht speichern – starte den Import einfach nochmal.`:''}</p><button type="button" class="btn pri" data-sclose>Zum Regal</button>`;
+}
+el('simp').addEventListener('click',simpOpen);
+
 // „Unter Trophäen anzeigen“ für Spiele ohne Liste: liegt als _wunsch_<Spiel> bei den Trophäen, damit die Firebase-Regeln gleich bleiben.
 const W=()=>P._wunsch||{},wished=g=>!!W()[g.id]?.d;
 function wish(id,on){if(!tcol||on===!!W()[id]?.d)return;const r=tcol.doc('_wunsch_'+id);(on?r.set({g:'_wunsch',d:true,n:''}):r.delete()).catch(()=>{})}
