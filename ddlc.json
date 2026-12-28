@@ -29,7 +29,7 @@
  ],
  "app": 1388880,
  "road": [
-  "Akt 1 dreimal spielen – einmal für Sayori, einmal für Natsuki, einmal für Yuri. Schreib dabei an allen Tagen für dieselbe und mach jeweils ein perfektes Gedicht. Das bringt die drei „Perfekt!“-Erfolge und alle 9 Szenen fürs gute Ende.",
+  "Akt 1 dreimal spielen – einmal für Sayori, einmal für Natsuki, einmal für Yuri. Vor dem ersten Gedicht speichern, an allen Tagen nur ihre Wörter nehmen, am Ende von Tag 2 für sie entscheiden und am Sonntag „Ich liebe dich.“ wählen. In den ersten beiden Runden nach Sayoris Geständnis neu laden, nicht weiterspielen. Das bringt die drei „Perfekt!“-Erfolge und alle 9 Bilder fürs gute Ende.",
   "Nebenbei bei einem Gedicht einmal warten, bis die Musik neu startet, und einmal in unter 20 Sekunden fertig werden.",
   "Akt 2 einfach durchspielen – hier sind die Entscheidungen egal.",
   "Akt 3 mit Monika in dieser Reihenfolge: mindestens 15 ihrer Gespräche anhören, ihr Gedicht schreiben, „DDLC beenden“ → „Nein“. Erst dann monika.chr löschen.",
@@ -81,17 +81,30 @@
    "en": "Dan says hi",
    "d": "Dans besondere Nachricht finden.",
    "how": [
-    "Gibt es nur beim guten Ende.",
-    "Dafür brauchst du in Akt 1 alle 9 Szenen der Mädchen – je drei für Sayori, Natsuki und Yuri. Die bekommst du, wenn du an allen Tagen für dasselbe Mädchen schreibst. Also Akt 1 dreimal spielen, je einmal für jede.",
-    "Dazu in Akt 3 Monikas Szene: Erst ihr Gedicht schreiben, dann ihre Datei löschen.",
-    "Dann bis zum Abspann spielen – am Ende kommt Dans Nachricht."
+    "<b>Worum es geht:</b> Dans Nachricht kommt nur beim guten Ende. Dafür brauchst du alle 10 Bilder, die im Abspann gezeigt werden. Was dir fehlt, ist im Abspann grau – daran erkennst du auch, was beim letzten Mal gefehlt hat.",
+    "<b>Die 10 Bilder:</b> Sayori: 2 Extraszenen nach ihren Gedichten (Tag 2 und Tag 3) und die Umarmung, wenn du ihr am Sonntag „Ich liebe dich“ sagst. Natsuki: 2 Extraszenen (Tag 2 und Tag 3) und der Sonntag bei dir zu Hause. Yuri: genauso. Monika: ihr Bild in Akt 3. Die ersten 9 gibt es (fast) nur in Akt 1!",
+    "<b>So entscheidet das Spiel:</b> Wer dein Gedicht am meisten mag, „gewinnt“ es – das ist die Figur, die beim Schreiben am häufigsten hüpft. Gewinnt ein Mädchen das 1. Gedicht, kommt am nächsten Tag ihre 1. Extraszene. Gewinnt sie auch das 2., kommt am Tag danach ihre 2. Extraszene. Deshalb an allen Tagen nur ihre Wörter nehmen – die Wortlisten stehen bei „Perfekt! Sayori“, „Perfekt! Natsuki“ und „Perfekt! Yuri“.",
+    "<b>Die versteckte Falle am Tag 2:</b> Am Ende von Tag 2 streiten Natsuki und Yuri, und du sollst dich für eine entscheiden. Wen du wählst, die bekommt beim 2. Gedicht Extrapunkte – das kann deinem Mädchen den Sieg kosten. Wähl immer das Mädchen deiner Runde. In der Sayori-Runde nimmst du die dritte Antwort, mit der du Sayori um Hilfe rufst.",
+    "<b>Bei Sayori besonders wichtig:</b> Ihre beiden Extraszenen kommen nur, wenn sie das 1. UND das 2. Gedicht gewinnt. Ein einziges Gedicht, das jemand anders gewinnt, und eine Szene fehlt.",
+    "<b>Wochenende:</b> Am Ende von Tag 4 fragt Monika, wer dir beim Festival hilft. Wähl Natsuki in der Natsuki-Runde und Yuri in der Yuri-Runde. Sayori und Monika sagen hier ab – in der Sayori-Runde nimmst du einfach Natsuki oder Yuri.",
+    "<b>Sonntagabend:</b> Sayori kommt zu dir und gesteht dir ihre Gefühle. Wähl „Ich liebe dich.“, nicht die Antwort mit der besten Freundin. Das ist Sayoris drittes Bild. Wähl es am besten in jeder Runde.",
+    "<b>Speichern – so klappt es:</b> Leg am Tag 1 direkt vor dem ersten Gedicht einen eigenen Spielstand an (Spielstand A). Runde 1: Sayori bis nach ihrem Geständnis am Sonntag spielen, dann Spielstand A laden. Runde 2: Natsuki genauso bis nach dem Geständnis, dann wieder Spielstand A laden. Runde 3: Yuri – diese Runde spielst du einfach weiter.",
+    "<b>Die größte Falle:</b> In Runde 1 und 2 nie über den Sonntag hinaus spielen! Sobald am Festival-Tag (Montag) Akt 1 mit Sayori endet, beginnt Akt 2. Dann gehen die alten Spielstände nicht mehr („Datei beschädigt“) und die fehlenden Szenen sind für diesen Durchgang weg. Ab Akt 3 löscht das Spiel ohnehin alle Spielstände.",
+    "<b>Akt 2:</b> einfach durchspielen. Hier gibt es noch einmal Szenen mit Natsuki und Yuri. Laut dem Spielcode des Original-DDLC zählen sie als Ersatz für Natsukis 1. und Yuris beide Extraszenen – darauf verlassen solltest du dich aber nicht. Sayoris Bilder und die Wochenenden kannst du dort nicht nachholen.",
+    "<b>Akt 3 mit Monika:</b> Hör ihr zu, schreib ihr Gedicht (das bringt auch „Perfekt! Monika“) und warte, bis sie danach weiterredet. Erst dann über „DDLC beenden“ auf dem Desktop unter Dateien → characters die Datei monika.chr löschen.",
+    "<b>Ende:</b> Danach kommt Akt 4 mit Sayori. Wenn alle 10 Bilder da sind, bedankt sie sich bei dir und das Ende läuft anders. Ganz am Ende vom Abspann kommt Dans Brief – dann gibt es den Erfolg."
    ],
    "x": [
-    "Fehlt eine Szene, bekommst du nur das normale Ende. Gesammelte Szenen erscheinen im Abspann farbig."
+    "In Runde 1 und 2 nicht über den Sonntag hinaus spielen – sonst beginnt Akt 2 und die alten Spielstände sind weg.",
+    "Am Ende von Tag 2 nicht für ein anderes Mädchen entscheiden als das deiner Runde.",
+    "Am Sonntag nicht die Antwort mit der besten Freundin wählen, sondern „Ich liebe dich.“",
+    "Monikas Datei nicht löschen, bevor du in Akt 3 ihr Gedicht geschrieben hast.",
+    "Schon verpasst? Auf dem Desktop unter Dateien startet reset.sh das Spiel von vorn. Ob die schon gesammelten Abspann-Bilder danach erhalten bleiben, ist nicht sicher – am sichersten holst du alle 9 Bilder im neuen Akt 1 noch einmal."
    ],
-   "w": "Abspann",
+   "w": "Abspann – vorbereiten ab Akt 1, Tag 1",
    "api": "dan_message",
-   "p": 18.4
+   "p": 18.4,
+   "miss": true
   },
   {
    "id": "k15",
